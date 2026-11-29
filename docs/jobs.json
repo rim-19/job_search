@@ -1,6 +1,108 @@
 {
-  "generated": "2026-11-28",
+  "generated": "2026-11-29",
   "jobs": [
+    {
+      "url": "https://www.arbeitnow.fr/jobs/companies/bitstack/founders-associate-engineering-product-operations-internship-paris-195525",
+      "title": "Founder's Associate (Engineering, Product & Operations) - Internship",
+      "company": "Bitstack",
+      "location": "Paris",
+      "link": "https://www.arbeitnow.fr/jobs/companies/bitstack/founders-associate-engineering-product-operations-internship-paris-195525",
+      "score": 30,
+      "reason": "The role is located in Paris, France, and requires on-site presence, making the candidate geographically ineligible.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-11-29",
+      "source": "Arbeitnow",
+      "summary": "This is an internship role for a Founder's Associate at Bitstack in Paris, focusing on engineering, product, and operations. The role involves building internal tools, shipping features, and using AI. It is an on-site position.",
+      "date_posted": "1795902015",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Location is Paris, France, which requires EU work authorization, which the candidate does not have.",
+      "geographic_scope": "EUROPE",
+      "remote_type": "ONSITE",
+      "seniority": "INTERN",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [],
+      "recommended_project": "",
+      "application_url": "https://www.arbeitnow.fr/jobs/companies/bitstack/founders-associate-engineering-product-operations-internship-paris-195525",
+      "is_new": true
+    },
+    {
+      "url": "https://www.arbeitnow.com/jobs/companies/bunch/customer-success-internship-hamburg-292409",
+      "title": "Customer Success Internship (f/m/d)",
+      "company": "bunch",
+      "location": "Hamburg",
+      "link": "https://www.arbeitnow.com/jobs/companies/bunch/customer-success-internship-hamburg-292409",
+      "score": 10,
+      "reason": "This is a Customer Success Internship in Hamburg, Germany, which is not a technical role and requires on-site presence in a location the candidate cannot relocate to.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-11-29",
+      "source": "Arbeitnow",
+      "summary": "The candidate is an AI + Full-Stack Software Developer seeking technical roles. This internship is in Customer Success, not a development position, and requires on-site work in Hamburg, Germany, making it a poor fit.",
+      "date_posted": "1795902014",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Role is not technical and does not align with the candidate's AI + Full-Stack Software Developer profile.",
+      "geographic_scope": "EMEA",
+      "remote_type": "ONSITE",
+      "seniority": "INTERN",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "required",
+      "gaps": [
+        "Role is not technical",
+        "Requires on-site presence in Hamburg"
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.arbeitnow.com/jobs/companies/bunch/customer-success-internship-hamburg-292409",
+      "is_new": true
+    },
+    {
+      "url": "https://www.arbeitnow.nl/jobs/companies/my-jewellery/stage-international-accountmanagement-marketplaces-s-hertogenbosch-234297",
+      "title": "Stage International Accountmanagement & Marketplaces",
+      "company": "My Jewellery",
+      "location": "'s-Hertogenbosch, Noord-Brabant, Nederland",
+      "link": "https://www.arbeitnow.nl/jobs/companies/my-jewellery/stage-international-accountmanagement-marketplaces-s-hertogenbosch-234297",
+      "score": 0,
+      "reason": "This is an on-site internship in the Netherlands, which is geographically ineligible for the candidate who cannot relocate and has strict geographic restrictions.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-11-29",
+      "source": "Arbeitnow",
+      "summary": "The candidate is an AI + Full-Stack Software Developer seeking junior/entry-level roles. This internship is for International Account Management & Marketplaces, requiring on-site presence in the Netherlands, which is outside the candidate's geographic eligibility.",
+      "date_posted": "1795825888",
+      "days_since_posted": 1,
+      "freshness": "Fresh",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Location mismatch: Role is in the Netherlands, candidate cannot relocate and has strict geographic limitations.",
+      "geographic_scope": "OTHER",
+      "remote_type": "ONSITE",
+      "seniority": "INTERN",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [],
+      "recommended_project": "",
+      "application_url": "https://www.arbeitnow.nl/jobs/companies/my-jewellery/stage-international-accountmanagement-marketplaces-s-hertogenbosch-234297",
+      "is_new": true
+    },
     {
       "url": "https://weworkremotely.com/remote-jobs/beyondtrust-software-development-engineer",
       "title": "Software Development Engineer",
@@ -35,7 +137,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://weworkremotely.com/remote-jobs/beyondtrust-software-development-engineer",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/archive-gmbh/founders-associate-internship-or-working-student-munich-8493",
@@ -70,7 +172,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.com/jobs/companies/archive-gmbh/founders-associate-internship-or-working-student-munich-8493",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://weworkremotely.com/remote-jobs/airbnb-software-engineer-payments",
@@ -105,7 +207,7 @@
       ],
       "recommended_project": "Cupid",
       "application_url": "https://weworkremotely.com/remote-jobs/airbnb-software-engineer-payments",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/alpha-software-gmbh/software-engineer-backend-security-und-infrastruktur-100-remote-berlin-432356",
@@ -140,7 +242,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.com/jobs/companies/alpha-software-gmbh/software-engineer-backend-security-und-infrastruktur-100-remote-berlin-432356",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.ch/jobs/companies/sonarsource/cloud-platform-engineer-geneva-457427",
@@ -176,7 +278,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.ch/jobs/companies/sonarsource/cloud-platform-engineer-geneva-457427",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.fr/jobs/companies/intescia-group/intescia-data-scientist-h-f-stage-master-ii-6-mois-carquefou-238178",
@@ -209,7 +311,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.fr/jobs/companies/intescia-group/intescia-data-scientist-h-f-stage-master-ii-6-mois-carquefou-238178",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/164580-software-engineer-16",
@@ -242,7 +344,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/164580-software-engineer-16",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/stage-data-scientist-ai-engineer-genai-retail-nantes-loire-atlantique-paris-paris-villeneuve-dascq-nord-193620",
@@ -277,7 +379,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/stage-data-scientist-ai-engineer-genai-retail-nantes-loire-atlantique-paris-paris-villeneuve-dascq-nord-193620",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.co.uk/jobs/companies/elevenlabs/full-stack-engineer-backend-leaning-united-kingdom-267196",
@@ -310,7 +412,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.co.uk/jobs/companies/elevenlabs/full-stack-engineer-backend-leaning-united-kingdom-267196",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.co.uk/jobs/companies/teton/software-engineer-fleet-london-394979",
@@ -343,7 +445,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.co.uk/jobs/companies/teton/software-engineer-fleet-london-394979",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/bsi-software/web-frontend-developer-all-genders-de-hamburg-44672",
@@ -379,7 +481,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.com/jobs/companies/bsi-software/web-frontend-developer-all-genders-de-hamburg-44672",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/bsi-software/software-engineer-all-genders-de-darmstadt-127090",
@@ -412,7 +514,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.com/jobs/companies/bsi-software/software-engineer-all-genders-de-darmstadt-127090",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.nl/jobs/companies/dewarmte/embedded-controls-software-engineer-the-hague-233662",
@@ -449,7 +551,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.nl/jobs/companies/dewarmte/embedded-controls-software-engineer-the-hague-233662",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobspresso.co/job/people-team-internship-summer-2027-opensesame/",
@@ -485,7 +587,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobspresso.co/job/people-team-internship-summer-2027-opensesame/",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobspresso.co/job/customer-success-internship-summer-2027-opensesame/",
@@ -520,7 +622,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobspresso.co/job/customer-success-internship-summer-2027-opensesame/",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.co.uk/jobs/companies/wehrtyou/data-scientist-intern-2027-london-61925",
@@ -557,7 +659,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.co.uk/jobs/companies/wehrtyou/data-scientist-intern-2027-london-61925",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/lio/product-engineer-all-genders-munich-92316",
@@ -593,7 +695,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.com/jobs/companies/lio/product-engineer-all-genders-munich-92316",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/164663-ai-engineer-remote-contractor",
@@ -629,7 +731,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/164663-ai-engineer-remote-contractor",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.fr/jobs/companies/voodoo/product-data-analyst-midcore-puzzle-games-internship-paris-342759",
@@ -665,7 +767,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.fr/jobs/companies/voodoo/product-data-analyst-midcore-puzzle-games-internship-paris-342759",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://remoteOK.com/remote-jobs/remote-enterprise-sales-engineer-germany-datadog-1138184",
@@ -701,7 +803,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://remoteOK.com/remote-jobs/remote-enterprise-sales-engineer-germany-datadog-1138184",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://weworkremotely.com/remote-jobs/sardine-qa-automation-engineer",
@@ -737,7 +839,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://weworkremotely.com/remote-jobs/sardine-qa-automation-engineer",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/remote-processing-coordinator-entry-level-start-immediately-at-chad-s-portfolio-4493895914&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2ZxIMrkkJDFHNpcMwnJJrS",
@@ -773,7 +875,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/remote-processing-coordinator-entry-level-start-immediately-at-chad-s-portfolio-4493895914&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2ZxIMrkkJDFHNpcMwnJJrS",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://himalayas.app/companies/pavago/jobs/full-stack-developer-next-js-python-4022733262?utm_source=api",
@@ -808,7 +910,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://himalayas.app/companies/pavago/jobs/full-stack-developer-next-js-python-4022733262?utm_source=api",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.ch/jobs/companies/gravis-robotics/data-engineer-intern-zurich-496199",
@@ -843,7 +945,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.ch/jobs/companies/gravis-robotics/data-engineer-intern-zurich-496199",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-backend-sardine-1138211",
@@ -876,7 +978,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://remoteOK.com/remote-jobs/remote-software-engineer-backend-sardine-1138211",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.co.uk/jobs/companies/volta/specialist-business-process-sox-and-internal-controls-london-201369",
@@ -913,7 +1015,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.co.uk/jobs/companies/volta/specialist-business-process-sox-and-internal-controls-london-201369",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.ch/jobs/companies/swissborg/remote-accounts-payable-intern-268421",
@@ -949,7 +1051,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.ch/jobs/companies/swissborg/remote-accounts-payable-intern-268421",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/it-support-technician-entry-level-corporate-not-remote-at-jack-giambalvo-family-of-dealerships-4494214733&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2tIRo3sL9KFJhJfMiF3ia0",
@@ -985,7 +1087,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/it-support-technician-entry-level-corporate-not-remote-at-jack-giambalvo-family-of-dealerships-4494214733&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2tIRo3sL9KFJhJfMiF3ia0",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/164715-actuarial-associate-uk-4",
@@ -1022,7 +1124,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/164715-actuarial-associate-uk-4",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-life-insurance-sales-agent-at-bennetts-company-4495837201&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1MtSyWF1Mjwk92kse82Itw",
@@ -1057,7 +1159,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-life-insurance-sales-agent-at-bennetts-company-4495837201&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1MtSyWF1Mjwk92kse82Itw",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://himalayas.app/companies/tuxcare-inc/jobs/graduate-engineer-remote-work?utm_source=api",
@@ -158334,10 +158436,10 @@
       "is_new": false
     }
   ],
-  "count": 4670,
+  "count": 4673,
   "keepers": 631,
-  "fresh": 4054,
-  "new_today": 30,
+  "fresh": 4057,
+  "new_today": 3,
   "apply_now": 109,
   "apply": 99,
   "consider": 108,
