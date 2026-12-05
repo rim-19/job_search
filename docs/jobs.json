@@ -1,6 +1,143 @@
 {
-  "generated": "2026-12-04",
+  "generated": "2026-12-05",
   "jobs": [
+    {
+      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-development-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "title": "Sr Software Development Engineer",
+      "company": "BeyondTrust",
+      "location": "Anywhere in the World",
+      "link": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-development-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "score": 30,
+      "reason": "The role is for a Senior Software Development Engineer, which is beyond the candidate's early-career positioning. The technical requirements are also quite advanced and specific, not aligning with a junior profile.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-05",
+      "source": "WeWorkRemotely (Full-Stack)",
+      "summary": "This role is for a Senior Software Development Engineer, which is a mismatch for the candidate's early-career profile. The technical requirements are also advanced and specific, not aligning with a junior developer.",
+      "date_posted": "Sun, 29 Nov 2026 18:31:47 +0000",
+      "days_since_posted": 5,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Role requires Senior level experience and is not open to junior candidates.",
+      "geographic_scope": "WORLDWIDE",
+      "remote_type": "REMOTE",
+      "seniority": "SENIOR",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [],
+      "recommended_project": "",
+      "application_url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-development-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "is_new": true
+    },
+    {
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-training-associate-remote-flexible-schedule-at-talenthop-4495794378&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw33PsuEIboTxh6owTEnnpdR",
+      "title": "( Entry Level ) Training Associate - Remote - Flexible Schedule",
+      "company": "TalentHop - LinkedIn",
+      "location": "Remote",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-training-associate-remote-flexible-schedule-at-talenthop-4495794378&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw33PsuEIboTxh6owTEnnpdR",
+      "score": 10,
+      "reason": "The role is located in the United States, which is outside the candidate's geographic eligibility and likely requires work authorization she does not possess. Furthermore, the role title 'Training Associate' does not align with the candidate's technical skills and career aspirations as an AI + Full-",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-05",
+      "source": "Google Alert 8",
+      "summary": "This role is for an Entry Level Training Associate based in the United States. The candidate is an AI + Full-Stack Software Developer seeking technical roles.",
+      "date_posted": "2026-12-04T11:35:28Z",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Geographic mismatch: Role is in the United States and likely requires US work authorization, which the candidate does not have.",
+      "geographic_scope": "US_ONLY",
+      "remote_type": "REMOTE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Geographic eligibility",
+        "Role type mismatch"
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-training-associate-remote-flexible-schedule-at-talenthop-4495794378&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw33PsuEIboTxh6owTEnnpdR",
+      "is_new": true
+    },
+    {
+      "url": "https://weworkremotely.com/remote-jobs/g-p-software-engineer-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "title": "Software Engineer II",
+      "company": "G-P",
+      "location": "Asia Only",
+      "link": "https://weworkremotely.com/remote-jobs/g-p-software-engineer-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "score": 10,
+      "reason": "The job is restricted to 'Asia Only', which is not compatible with the candidate's location in Morocco and inability to relocate.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-05",
+      "source": "WeWorkRemotely (Full-Stack)",
+      "summary": "This role is geographically restricted to Asia, making it ineligible for the candidate who is based in Morocco and cannot relocate. The candidate's skills in AI and full-stack development are strong, but the location requirement is a hard blocker.",
+      "date_posted": "Wed, 18 Nov 2026 11:31:09 +0000",
+      "days_since_posted": 16,
+      "freshness": "",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Geographic location: Role is for Asia Only, candidate is based in Morocco and cannot relocate.",
+      "geographic_scope": "OTHER",
+      "remote_type": "UNKNOWN",
+      "seniority": "UNKNOWN",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Geographic ineligibility"
+      ],
+      "recommended_project": "",
+      "application_url": "https://weworkremotely.com/remote-jobs/g-p-software-engineer-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "is_new": true
+    },
+    {
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-customer-service-associate-at-neptune-technology-group-services-inc-4498553170&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw20OEAjROqPj9Ka-14PnTXZ",
+      "title": "Entry Level Customer Service Associate",
+      "company": "Neptune Technology Group Services Inc",
+      "location": "Remote",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-customer-service-associate-at-neptune-technology-group-services-inc-4498553170&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw20OEAjROqPj9Ka-14PnTXZ",
+      "score": 5,
+      "reason": "This role is for a Customer Service Associate, which is entirely unrelated to the candidate's specialization as an AI + Full-Stack Software Developer. The technical requirements and career path do not match.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-05",
+      "source": "Google Alert 8",
+      "summary": "The candidate is an AI + Full-Stack Software Developer seeking junior/entry-level technical roles. This position is for a Customer Service Associate, which does not align with her technical skills or career aspirations.",
+      "date_posted": "2026-12-04T15:35:27Z",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Role is not technical and does not align with candidate's skills or career goals.",
+      "geographic_scope": "UNKNOWN",
+      "remote_type": "REMOTE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [],
+      "recommended_project": "",
+      "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-customer-service-associate-at-neptune-technology-group-services-inc-4498553170&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw20OEAjROqPj9Ka-14PnTXZ",
+      "is_new": true
+    },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://ca.indeed.com/q-remote-junior-software-developer-engineer-jobs.html&ct=ga&cd=CAIyHDY0YjI5MDU5NTgxMzNlOGE6Y29tOmZyOlVTOkw&usg=AOvVaw2aopGe3op6dGfFwsgmAvCy",
       "title": "Remote junior software developer engineer jobs - Indeed",
@@ -32,7 +169,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://ca.indeed.com/q-remote-junior-software-developer-engineer-jobs.html&ct=ga&cd=CAIyHDY0YjI5MDU5NTgxMzNlOGE6Y29tOmZyOlVTOkw&usg=AOvVaw2aopGe3op6dGfFwsgmAvCy",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://weworkremotely.com/remote-jobs/gitlab-data-scientist-enterprise-analytics",
@@ -67,7 +204,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://weworkremotely.com/remote-jobs/gitlab-data-scientist-enterprise-analytics",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/bliro/internship-ai-operations-automation-munich-497827",
@@ -102,7 +239,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.com/jobs/companies/bliro/internship-ai-operations-automation-munich-497827",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8935315002",
@@ -135,7 +272,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://job-boards.greenhouse.io/gitlab/jobs/8935315002",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobs.lever.co/spotify/e7f1ad5a-0cde-4c1b-ba0b-b8fcbde00304",
@@ -171,7 +308,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobs.lever.co/spotify/e7f1ad5a-0cde-4c1b-ba0b-b8fcbde00304",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobspresso.co/job/curation-internship-summer-2027-opensesame/",
@@ -204,7 +341,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://jobspresso.co/job/curation-internship-summer-2027-opensesame/",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.nl/jobs/companies/lilt-production/ai-benchmark-engineer-native-language-specialist-dutch-remote-rotterdam-59741",
@@ -239,7 +376,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.nl/jobs/companies/lilt-production/ai-benchmark-engineer-native-language-specialist-dutch-remote-rotterdam-59741",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobspresso.co/job/ai-internship-summer-2027-opensesame/",
@@ -275,7 +412,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobspresso.co/job/ai-internship-summer-2027-opensesame/",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/netlight/software-engineering-consultant-2026-27-graduate-berlin-280120",
@@ -308,7 +445,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.com/jobs/companies/netlight/software-engineering-consultant-2026-27-graduate-berlin-280120",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/166921-sr-software-engineer-fullstack-backend",
@@ -344,7 +481,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/166921-sr-software-engineer-fullstack-backend",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/167184-ai-software-engineer-m-f-d",
@@ -380,7 +517,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/167184-ai-software-engineer-m-f-d",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobs.lever.co/spotify/a7434f24-4a92-4771-9a5e-82d3f73da02f",
@@ -416,7 +553,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobs.lever.co/spotify/a7434f24-4a92-4771-9a5e-82d3f73da02f",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-closer-at-averra-financial-inc-4497304126&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3VYzAqoS8QB-_f0M2_Dtfz",
@@ -452,7 +589,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-closer-at-averra-financial-inc-4497304126&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3VYzAqoS8QB-_f0M2_Dtfz",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/plunet-gmbh/professional-backend-developer-wurzburg-51375",
@@ -489,7 +626,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.com/jobs/companies/plunet-gmbh/professional-backend-developer-wurzburg-51375",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.fr/jobs/companies/we-are-social-1/stage-directeurtrice-artistique-junior-paris-91943",
@@ -525,7 +662,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.fr/jobs/companies/we-are-social-1/stage-directeurtrice-artistique-junior-paris-91943",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://uk.linkedin.com/jobs/view/entry-level-esol-online-remote-tutor-refedu3-26-at-etefl-training-recruitment-4498181840&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0nRDey9X7V6zyCyVFTQNEY",
@@ -561,7 +698,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://uk.linkedin.com/jobs/view/entry-level-esol-online-remote-tutor-refedu3-26-at-etefl-training-recruitment-4498181840&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0nRDey9X7V6zyCyVFTQNEY",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-clerk-entry-level-remote-at-mabo-automation-4497884458&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3Cp_elQc3KFh1WQTyuVcNC",
@@ -594,7 +731,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-clerk-entry-level-remote-at-mabo-automation-4497884458&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3Cp_elQc3KFh1WQTyuVcNC",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-specialist-entry-level-remote-at-reqtick-4498169473&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw16X-TjtiETCW4bf74Ug9IN",
@@ -630,7 +767,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-specialist-entry-level-remote-at-reqtick-4498169473&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw16X-TjtiETCW4bf74Ug9IN",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/remote-data-entry-clerk-entry-level-at-feitzinger-gmbh-kipper-fahrzeugbau-4497374547&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3GxQiZ66p4MNfJ3RoIhvKF",
@@ -666,7 +803,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/remote-data-entry-clerk-entry-level-at-feitzinger-gmbh-kipper-fahrzeugbau-4497374547&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3GxQiZ66p4MNfJ3RoIhvKF",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-typing-full-time-at-feitzinger-gmbh-kipper-fahrzeugbau-4497382227&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3Cs10E8_B9UM4-AP677S7m",
@@ -699,7 +836,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-typing-full-time-at-feitzinger-gmbh-kipper-fahrzeugbau-4497382227&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3Cs10E8_B9UM4-AP677S7m",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-insurance-sales-agent-at-salesdraft-careers-4497872120&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2t4duWt5i-XXHarnq5VHPx",
@@ -734,7 +871,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-insurance-sales-agent-at-salesdraft-careers-4497872120&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2t4duWt5i-XXHarnq5VHPx",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://uk.linkedin.com/jobs/view/entry-level-esl-online-remote-tutor-refedu04-26-at-etefl-training-recruitment-4498514028&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2uhYQ1bLXyGWvBMXHQF86W",
@@ -769,7 +906,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://uk.linkedin.com/jobs/view/entry-level-esl-online-remote-tutor-refedu04-26-at-etefl-training-recruitment-4498514028&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2uhYQ1bLXyGWvBMXHQF86W",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/remote-entry-level-sales-at-sandhills-financial-group-4497307838&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1soses6Gq0kAOuxQCakO4H",
@@ -805,7 +942,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/remote-entry-level-sales-at-sandhills-financial-group-4497307838&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1soses6Gq0kAOuxQCakO4H",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.rekrute.com/offre-emploi-stages-pfe-rabatcasablanca-recrutement-orange-business-rabat-189211.html",
@@ -161637,10 +161774,10 @@
       "is_new": false
     }
   ],
-  "count": 4765,
+  "count": 4769,
   "keepers": 645,
-  "fresh": 4137,
-  "new_today": 23,
+  "fresh": 4140,
+  "new_today": 4,
   "apply_now": 113,
   "apply": 104,
   "consider": 115,
