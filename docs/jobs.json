@@ -1,6 +1,384 @@
 {
-  "generated": "2026-12-07",
+  "generated": "2026-12-08",
   "jobs": [
+    {
+      "url": "https://jobspresso.co/job/intern-software-engineer-ai-rescale/",
+      "title": "Intern – Software Engineer, AI",
+      "company": "Rescale ⚲&nbsp;United States",
+      "location": "Remote",
+      "link": "https://jobspresso.co/job/intern-software-engineer-ai-rescale/",
+      "score": 35,
+      "reason": "The candidate is geographically ineligible for this role as it is with a US-based company and likely requires US work authorization, which she cannot provide.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-08",
+      "source": "Jobspresso",
+      "summary": "This is an internship role with Rescale, a US-based company. While the role is remote and involves AI, the company's location makes the candidate ineligible due to work authorization requirements.",
+      "date_posted": "Tue, 08 Dec 2026 05:22:17 +0000",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Company is based in the United States and the role likely requires US work authorization, which the candidate does not possess.",
+      "geographic_scope": "UNKNOWN",
+      "remote_type": "REMOTE",
+      "seniority": "INTERN",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Work authorization for the US"
+      ],
+      "recommended_project": "",
+      "application_url": "https://jobspresso.co/job/intern-software-engineer-ai-rescale/",
+      "is_new": true
+    },
+    {
+      "url": "https://www.arbeitnow.nl/jobs/companies/wypoon/ai-engineer-azure-generative-ai-relocation-provided-amsterdam-86584",
+      "title": "AI Engineer – Azure & Generative AI (Relocation Provided)",
+      "company": "Wypoon",
+      "location": "Amsterdam",
+      "link": "https://www.arbeitnow.nl/jobs/companies/wypoon/ai-engineer-azure-generative-ai-relocation-provided-amsterdam-86584",
+      "score": 15,
+      "reason": "The job requires relocation to Amsterdam and is on-site, which is not feasible for the candidate who cannot relocate and has specific geographic constraints.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-08",
+      "source": "Arbeitnow",
+      "summary": "This role is for an AI Engineer in Amsterdam, requiring relocation and on-site presence. The candidate is based in Morocco and cannot relocate, making this position geographically ineligible.",
+      "date_posted": "1796699321",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Geographic location (Amsterdam) and relocation requirement are not compatible with candidate's constraints.",
+      "geographic_scope": "COUNTRY_SPECIFIC",
+      "remote_type": "ONSITE",
+      "seniority": "UNKNOWN",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [],
+      "recommended_project": "",
+      "application_url": "https://www.arbeitnow.nl/jobs/companies/wypoon/ai-engineer-azure-generative-ai-relocation-provided-amsterdam-86584",
+      "is_new": true
+    },
+    {
+      "url": "https://jobicy.com/jobs/159623-entry-level-ai-data-rater-swedish-poland",
+      "title": "Entry-Level AI Data Rater - Swedish (Poland)",
+      "company": "Welo Global",
+      "location": "Poland",
+      "link": "https://jobicy.com/jobs/159623-entry-level-ai-data-rater-swedish-poland",
+      "score": 15,
+      "reason": "The job is located in Poland, which is outside the candidate's geographic eligibility criteria as they cannot relocate.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-08",
+      "source": "Jobicy",
+      "summary": "This role is for an Entry-Level AI Data Rater in Poland. The candidate is a Full-Stack Software Developer with AI/LLM experience based in Morocco and cannot relocate.",
+      "date_posted": "2026-12-08T03:07:48+00:00",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Location is Poland, candidate is based in Morocco and cannot relocate.",
+      "geographic_scope": "COUNTRY_SPECIFIC",
+      "remote_type": "REMOTE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [],
+      "recommended_project": "",
+      "application_url": "https://jobicy.com/jobs/159623-entry-level-ai-data-rater-swedish-poland",
+      "is_new": true
+    },
+    {
+      "url": "https://jobicy.com/jobs/159622-entry-level-ai-data-rater-swedish-latvia",
+      "title": "Entry-Level AI Data Rater - Swedish (Latvia)",
+      "company": "Welo Global",
+      "location": "Latvia",
+      "link": "https://jobicy.com/jobs/159622-entry-level-ai-data-rater-swedish-latvia",
+      "score": 15,
+      "reason": "The candidate is not eligible due to the job's location in Latvia, which requires EU work authorization and is outside her acceptable geographic scope.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-08",
+      "source": "Jobicy",
+      "summary": "This role is for an Entry-Level AI Data Rater in Latvia, requiring Swedish language skills and focusing on data annotation. The candidate is a full-stack developer with AI/LLM experience but is not eligible due to geographic restrictions and work authorization requirements.",
+      "date_posted": "2026-12-08T03:07:46+00:00",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "The job is located in Latvia, which is outside the candidate's acceptable geographic scope and requires work authorization in the EU.",
+      "geographic_scope": "COUNTRY_SPECIFIC",
+      "remote_type": "REMOTE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [],
+      "recommended_project": "",
+      "application_url": "https://jobicy.com/jobs/159622-entry-level-ai-data-rater-swedish-latvia",
+      "is_new": true
+    },
+    {
+      "url": "https://www.arbeitnow.com/jobs/companies/mendato-gmbh/product-engineer-berlin-209979",
+      "title": "Product Engineer (m/w/d)",
+      "company": "Mendato GmbH",
+      "location": "Berlin",
+      "link": "https://www.arbeitnow.com/jobs/companies/mendato-gmbh/product-engineer-berlin-209979",
+      "score": 15,
+      "reason": "The role is strictly on-site in Berlin, Germany, making the candidate geographically ineligible. While the technical and AI aspects align, the location is a hard reject.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-08",
+      "source": "Arbeitnow",
+      "summary": "This is an on-site Product Engineer role in Berlin, Germany. The candidate is based in Morocco and cannot relocate. Therefore, despite potential technical alignment, the geographic requirement makes this role ineligible.",
+      "date_posted": "1796677240",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "The job requires on-site presence in Berlin, Germany, which is outside the candidate's geographic constraints.",
+      "geographic_scope": "COUNTRY_SPECIFIC",
+      "remote_type": "ONSITE",
+      "seniority": "EARLY_CAREER",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [],
+      "recommended_project": "",
+      "application_url": "https://www.arbeitnow.com/jobs/companies/mendato-gmbh/product-engineer-berlin-209979",
+      "is_new": true
+    },
+    {
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://ca.linkedin.com/jobs/view/bilingual-associate-entry-level-qa-it-domain-at-yochana-4496480525&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2kNTiatyD_4YQVp2Kt470t",
+      "title": "Bilingual Associate / Entry level (QA)(IT Domain)",
+      "company": "Yochana — Canada | LinkedIn Jobs",
+      "location": "Remote",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://ca.linkedin.com/jobs/view/bilingual-associate-entry-level-qa-it-domain-at-yochana-4496480525&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2kNTiatyD_4YQVp2Kt470t",
+      "score": 10,
+      "reason": "The role is for a mid-senior level QA position in Canada, which does not align with the candidate's early-career AI/Full-Stack developer profile or geographic eligibility.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-08",
+      "source": "Google Alert 8",
+      "summary": "This role is for a mid-senior level QA position based in Canada. The candidate is an early-career AI + Full-Stack developer seeking junior roles and is geographically restricted to Morocco and specific remote regions.",
+      "date_posted": "2026-12-07T16:01:16Z",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Geographic and seniority mismatch.",
+      "geographic_scope": "CANADA_ONLY",
+      "remote_type": "REMOTE",
+      "seniority": "MID_SENIOR",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Geographic ineligibility (Canada)",
+        "Seniority mismatch (Mid-Senior vs. Junior/Entry-Level)",
+        "Role focus (QA vs. Development)"
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://ca.linkedin.com/jobs/view/bilingual-associate-entry-level-qa-it-domain-at-yochana-4496480525&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2kNTiatyD_4YQVp2Kt470t",
+      "is_new": true
+    },
+    {
+      "url": "https://jobicy.com/jobs/159621-entry-level-ai-data-rater-swedish-estonia",
+      "title": "Entry-Level AI Data Rater - Swedish (Estonia)",
+      "company": "Welo Global",
+      "location": "Estonia",
+      "link": "https://jobicy.com/jobs/159621-entry-level-ai-data-rater-swedish-estonia",
+      "score": 10,
+      "reason": "The job is located in Estonia, which is outside the candidate's acceptable geographic scope and likely requires EU work authorization. The role is also primarily data rating and not a development role.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-08",
+      "source": "Jobicy",
+      "summary": "This role is for an Entry-Level AI Data Rater in Estonia, requiring Swedish language skills. The candidate is based in Morocco and seeks development roles.",
+      "date_posted": "2026-12-08T03:06:56+00:00",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Location is Estonia, which is outside of the candidate's acceptable geographic scope and requires EU work authorization.",
+      "geographic_scope": "COUNTRY_SPECIFIC",
+      "remote_type": "REMOTE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Geographic mismatch",
+        "Role type mismatch (data rating vs. development)"
+      ],
+      "recommended_project": "",
+      "application_url": "https://jobicy.com/jobs/159621-entry-level-ai-data-rater-swedish-estonia",
+      "is_new": true
+    },
+    {
+      "url": "https://jobicy.com/jobs/159620-entry-level-ai-data-rater-swedish-bulgaria",
+      "title": "Entry-Level AI Data Rater - Swedish (Bulgaria)",
+      "company": "Welo Global",
+      "location": "Bulgaria",
+      "link": "https://jobicy.com/jobs/159620-entry-level-ai-data-rater-swedish-bulgaria",
+      "score": 10,
+      "reason": "The candidate is not eligible due to the geographic requirement of being based in Bulgaria, which contradicts their stated location in Morocco and inability to relocate.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-08",
+      "source": "Jobicy",
+      "summary": "This role is for an Entry-Level AI Data Rater requiring Swedish language skills and a base in Bulgaria. The candidate is an AI + Full-Stack Software Developer based in Morocco and cannot relocate.",
+      "date_posted": "2026-12-08T03:06:54+00:00",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Location mismatch: Role requires candidate to be based in Bulgaria, but candidate is based in Morocco and cannot relocate.",
+      "geographic_scope": "COUNTRY_SPECIFIC",
+      "remote_type": "REMOTE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [],
+      "recommended_project": "",
+      "application_url": "https://jobicy.com/jobs/159620-entry-level-ai-data-rater-swedish-bulgaria",
+      "is_new": true
+    },
+    {
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/virtual-assistant-and-junior-data-entry-full-time-at-zeynel-%25C5%259Fahin-call-center-4499267262&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw15O35o2_dIEbFgXYJP2UIX",
+      "title": "Virtual Assistant and Junior Data Entry (Full-Time)",
+      "company": "Zeynel Şahin Call Center - LinkedIn",
+      "location": "Remote",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/virtual-assistant-and-junior-data-entry-full-time-at-zeynel-%25C5%259Fahin-call-center-4499267262&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw15O35o2_dIEbFgXYJP2UIX",
+      "score": 10,
+      "reason": "This role is for a Virtual Assistant and Junior Data Entry position in the United States, which is outside the candidate's geographic eligibility and does not align with her AI and full-stack development specialization.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-08",
+      "source": "Google Alert 8",
+      "summary": "The candidate is an AI + Full-Stack Software Developer specializing in AI-first applications. This role is for a Virtual Assistant and Junior Data Entry position, which is not a technical fit.",
+      "date_posted": "2026-12-07T22:21:23Z",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Geographic mismatch: Role is in the United States, and the candidate cannot relocate or work in the US.",
+      "geographic_scope": "US_ONLY",
+      "remote_type": "REMOTE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Geographic Ineligibility",
+        "Technical Skill Mismatch"
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/virtual-assistant-and-junior-data-entry-full-time-at-zeynel-%25C5%259Fahin-call-center-4499267262&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw15O35o2_dIEbFgXYJP2UIX",
+      "is_new": true
+    },
+    {
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://uk.linkedin.com/jobs/view/entry-level-esol-remote-online-tutor-refedu7-26-at-etefl-training-recruitment-4499285037&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1ecHLTMnG5hTAPmphfYfnO",
+      "title": "Entry-Level ESOL Remote Online Tutor (REFEDU7/26)",
+      "company": "eTEFL Training &amp; Recruitment",
+      "location": "Remote",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://uk.linkedin.com/jobs/view/entry-level-esol-remote-online-tutor-refedu7-26-at-etefl-training-recruitment-4499285037&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1ecHLTMnG5hTAPmphfYfnO",
+      "score": 5,
+      "reason": "This role is for an ESOL tutor and does not align with the candidate's technical skills or career aspirations as an AI + Full-Stack Software Developer. Furthermore, the location in the United Kingdom makes the candidate ineligible.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-08",
+      "source": "Google Alert 8",
+      "summary": "The candidate is an AI + Full-Stack Software Developer seeking technical roles. This position as an ESOL tutor is not a technical fit. The role's location in the United Kingdom also makes the candidate ineligible due to work authorization requirements.",
+      "date_posted": "2026-12-07T17:22:30Z",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Role is in the UK and likely requires UK work authorization, which the candidate cannot obtain.",
+      "geographic_scope": "UK_ONLY",
+      "remote_type": "REMOTE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Technical skills mismatch",
+        "Geographic ineligibility (UK work authorization)"
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://uk.linkedin.com/jobs/view/entry-level-esol-remote-online-tutor-refedu7-26-at-etefl-training-recruitment-4499285037&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1ecHLTMnG5hTAPmphfYfnO",
+      "is_new": true
+    },
+    {
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-fully-remote-at-zeynel-%25C5%259Fahin-call-center-4499271137&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3REB6myt8Tvyg9dIyui7t3",
+      "title": "Entry Level Data Entry Clerk (Fully Remote )",
+      "company": "Zeynel Şahin Call Center - LinkedIn",
+      "location": "Remote",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-fully-remote-at-zeynel-%25C5%259Fahin-call-center-4499271137&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3REB6myt8Tvyg9dIyui7t3",
+      "score": 5,
+      "reason": "This role is for a Data Entry Clerk, which does not align with the candidate's specialization as an AI + Full-Stack Software Developer.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-08",
+      "source": "Google Alert 8",
+      "summary": "The candidate is an AI + Full-Stack Software Developer with a strong technical background in AI/LLM and full-stack development. This role is for a Data Entry Clerk and is not a technical match.",
+      "date_posted": "2026-12-08T02:12:23Z",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Role is not a technical fit for the candidate's specialization.",
+      "geographic_scope": "WORLDWIDE",
+      "remote_type": "REMOTE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [],
+      "recommended_project": "",
+      "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-fully-remote-at-zeynel-%25C5%259Fahin-call-center-4499271137&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3REB6myt8Tvyg9dIyui7t3",
+      "is_new": true
+    },
     {
       "url": "https://www.rekrute.com/offre-emploi-stagiaires-en-informatique-et-developpement-logiciel-pfe2027-recrutement-akkodis-maroc-casablanca-189335.html",
       "title": "Stagiaires En Informatique Et Developpement Logiciel Pfe2027",
@@ -32,7 +410,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.rekrute.com/offre-emploi-stagiaires-en-informatique-et-developpement-logiciel-pfe2027-recrutement-akkodis-maroc-casablanca-189335.html",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://weworkremotely.com/remote-jobs/elvoro-ai-creative-engineer-social-media?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
@@ -65,7 +443,7 @@
       "gaps": [],
       "recommended_project": "Nexus AI",
       "application_url": "https://weworkremotely.com/remote-jobs/elvoro-ai-creative-engineer-social-media?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/159374-sdk-engineer-python",
@@ -100,7 +478,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/159374-sdk-engineer-python",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/polara/founding-engineer-at-ai-legal-tech-berlin-327121",
@@ -136,7 +514,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.com/jobs/companies/polara/founding-engineer-at-ai-legal-tech-berlin-327121",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.fr/jobs/companies/jobgether/fde-ai-solutions-engineer-france-482167",
@@ -172,7 +550,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.fr/jobs/companies/jobgether/fde-ai-solutions-engineer-france-482167",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/159380-orioledb-deployment-engineer",
@@ -207,7 +585,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/159380-orioledb-deployment-engineer",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://in.linkedin.com/jobs/view/artificial-intelligence-intern-entry-level-freshers-welcome-at-medinex-workforce-4497789584%3FrefId%3DJ2zmGw%252BnLFtS0%252FupY0%252BceQ%253D%253D%26trackingId%3DnKAhR43PMqVhzuVJ0uCVcQ%253D%253D&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1ptcy1qN46oIqyyDwUNmyJ",
@@ -240,7 +618,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://in.linkedin.com/jobs/view/artificial-intelligence-intern-entry-level-freshers-welcome-at-medinex-workforce-4497789584%3FrefId%3DJ2zmGw%252BnLFtS0%252FupY0%252BceQ%253D%253D%26trackingId%3DnKAhR43PMqVhzuVJ0uCVcQ%253D%253D&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1ptcy1qN46oIqyyDwUNmyJ",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-developer-relations-vultr-1138556",
@@ -273,7 +651,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://remoteOK.com/remote-jobs/remote-software-engineer-developer-relations-vultr-1138556",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-bhg-financial-1138680",
@@ -306,7 +684,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://remoteOK.com/remote-jobs/remote-software-engineer-bhg-financial-1138680",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://himalayas.app/companies/omilia/jobs/solution-consultant-6414345514?utm_source=api",
@@ -342,7 +720,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://himalayas.app/companies/omilia/jobs/solution-consultant-6414345514?utm_source=api",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/167712-entrepreneur-in-residence-intern",
@@ -377,7 +755,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/167712-entrepreneur-in-residence-intern",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://weworkremotely.com/remote-jobs/sardine-qa-automation-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
@@ -410,7 +788,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://weworkremotely.com/remote-jobs/sardine-qa-automation-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-zeynel-%25C5%259Fahin-call-center-4498963956&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3OnvlVBaf-E4LEf0EW46Wn",
@@ -447,7 +825,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-zeynel-%25C5%259Fahin-call-center-4498963956&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3OnvlVBaf-E4LEf0EW46Wn",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/work-from-one-remote-insurance-consultant-entry-level-at-mansfield-agency-4498904704&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1ielAS1gcKdRFTYtGeOWUX",
@@ -483,7 +861,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/work-from-one-remote-insurance-consultant-entry-level-at-mansfield-agency-4498904704&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1ielAS1gcKdRFTYtGeOWUX",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/167885-backend-software-engineer-4",
@@ -519,7 +897,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/167885-backend-software-engineer-4",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/167816-growth-associate-intern",
@@ -555,7 +933,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/167816-growth-associate-intern",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/167792-backend-engineer-5",
@@ -590,7 +968,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/167792-backend-engineer-5",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/167801-actuarial-associate-uk-6",
@@ -627,7 +1005,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/167801-actuarial-associate-uk-6",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-fully-remote-at-jadelink-logistics-private-limited-4498038722&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw16q4zGltUn_0kAZN2M0uR1",
@@ -660,7 +1038,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-fully-remote-at-jadelink-logistics-private-limited-4498038722&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw16q4zGltUn_0kAZN2M0uR1",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://himalayas.app/companies/hexaware-technologies-limited/jobs/microsoft-full-stack-engineer-net-azure?utm_source=api",
@@ -693,7 +1071,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://himalayas.app/companies/hexaware-technologies-limited/jobs/microsoft-full-stack-engineer-net-azure?utm_source=api",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-specialist-entry-level-remote-at-breakwater-psychology-4498962974&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3h4SphKM74oNQaElyQj2v1",
@@ -729,7 +1107,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-specialist-entry-level-remote-at-breakwater-psychology-4498962974&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3h4SphKM74oNQaElyQj2v1",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.co.uk/jobs/companies/jensenhughes/fire-engineer-graduate-sydney-australia-318239",
@@ -762,7 +1140,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.co.uk/jobs/companies/jensenhughes/fire-engineer-graduate-sydney-australia-318239",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-life-insurance-sales-agent-at-bennetts-company-4498986054&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1gwT7SwqGmvv2XEPBZWQhB",
@@ -795,7 +1173,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-life-insurance-sales-agent-at-bennetts-company-4498986054&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1gwT7SwqGmvv2XEPBZWQhB",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/buying-labs/product-engineer-hamburg-65201",
@@ -163743,10 +164121,10 @@
       "is_new": false
     }
   ],
-  "count": 4826,
+  "count": 4837,
   "keepers": 656,
-  "fresh": 4185,
-  "new_today": 23,
+  "fresh": 4196,
+  "new_today": 11,
   "apply_now": 118,
   "apply": 109,
   "consider": 120,
