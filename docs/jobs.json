@@ -1,6 +1,419 @@
 {
-  "generated": "2026-12-08",
+  "generated": "2026-12-09",
   "jobs": [
+    {
+      "url": "https://www.arbeitnow.fr/jobs/companies/akur8/ai-engineer-internship-paris-191243",
+      "title": "AI Engineer Internship",
+      "company": "Akur8",
+      "location": "Paris",
+      "link": "https://www.arbeitnow.fr/jobs/companies/akur8/ai-engineer-internship-paris-191243",
+      "score": 35,
+      "reason": "The job is an internship located in Paris, France, which is outside the candidate's acceptable geographic scope and requires EU work authorization.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-09",
+      "source": "Arbeitnow",
+      "summary": "This is an AI Engineer Internship at Akur8, a fast-growing Insurtech scale-up. The role focuses on transforming insurance pricing and reserving with transparent machine learning.",
+      "date_posted": "1796798413",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Location is Paris, France, which requires EU work authorization and is outside of acceptable geographic scope.",
+      "geographic_scope": "EUROPE",
+      "remote_type": "ONSITE",
+      "seniority": "INTERN",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [],
+      "recommended_project": "",
+      "application_url": "https://www.arbeitnow.fr/jobs/companies/akur8/ai-engineer-internship-paris-191243",
+      "is_new": true
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8955474002",
+      "title": "Associate Backend Engineer",
+      "company": "GitLab",
+      "location": "Remote, United Kingdom",
+      "link": "https://job-boards.greenhouse.io/gitlab/jobs/8955474002",
+      "score": 30,
+      "reason": "The role is remote in the UK, but the candidate cannot relocate and does not have UK work authorization.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-09",
+      "source": "GitLab (careers)",
+      "summary": "This is an Associate Backend Engineer role at GitLab. The candidate is an AI + Full-Stack Software Developer with experience in relevant backend technologies. However, the location requirement makes them ineligible.",
+      "date_posted": "2026-12-08T19:03:42-05:00",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Requires UK work authorization, which the candidate does not have.",
+      "geographic_scope": "UK_ONLY",
+      "remote_type": "REMOTE",
+      "seniority": "EARLY_CAREER",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Geographic eligibility (UK work authorization required)"
+      ],
+      "recommended_project": "",
+      "application_url": "https://job-boards.greenhouse.io/gitlab/jobs/8955474002",
+      "is_new": true
+    },
+    {
+      "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-ai-experiences?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "title": "Software Engineer - AI Experiences",
+      "company": "Mercury",
+      "location": "Anywhere in the World",
+      "link": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-ai-experiences?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "score": 20,
+      "reason": "The job is geographically ineligible as it is restricted to Canada or the United States, while the candidate is based in Morocco and cannot relocate.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-09",
+      "source": "WeWorkRemotely (Full-Stack)",
+      "summary": "This role focuses on building LLM-powered financial assistant capabilities. While the candidate has strong AI/LLM and full-stack skills, the geographic restrictions make them ineligible.",
+      "date_posted": "Wed, 09 Dec 2026 06:02:04 +0000",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Location is restricted to Canada or United States.",
+      "geographic_scope": "US_ONLY",
+      "remote_type": "REMOTE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Geographic Ineligibility"
+      ],
+      "recommended_project": "",
+      "application_url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-ai-experiences?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "is_new": true
+    },
+    {
+      "url": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/process-optimization-intern-munich-48941",
+      "title": "Process Optimization Intern (f/m/d)",
+      "company": "Quantumdiamonds",
+      "location": "Munich HQ",
+      "link": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/process-optimization-intern-munich-48941",
+      "score": 15,
+      "reason": "The candidate is not eligible due to the on-site requirement in Munich, Germany, which conflicts with their inability to relocate.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-09",
+      "source": "Arbeitnow",
+      "summary": "This is an on-site internship role in Munich, Germany, focused on process optimization within an ERP system (Odoo). The candidate's skills and experience are not aligned with the core requirements of this specific role, and they are geographically ineligible.",
+      "date_posted": "1796766009",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Location mismatch: Role is on-site in Munich, Germany, and the candidate cannot relocate.",
+      "geographic_scope": "COUNTRY_SPECIFIC",
+      "remote_type": "ONSITE",
+      "seniority": "INTERN",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [],
+      "recommended_project": "",
+      "application_url": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/process-optimization-intern-munich-48941",
+      "is_new": true
+    },
+    {
+      "url": "https://jobspresso.co/job/applied-research-intern-proactive-intelligence-and-customer-world-models-phd-graduate-co-op-afterpay/",
+      "title": "Applied Research Intern, Proactive Intelligence & Customer World Models (PhD / Graduate Co-op)",
+      "company": "Afterpay ⚲&nbsp;United States, Canada",
+      "location": "Remote",
+      "link": "https://jobspresso.co/job/applied-research-intern-proactive-intelligence-and-customer-world-models-phd-graduate-co-op-afterpay/",
+      "score": 15,
+      "reason": "The role is explicitly for US/Canada residents and requires work authorization in those countries, making the candidate geographically ineligible.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-09",
+      "source": "Jobspresso",
+      "summary": "This is an Applied Research Intern position at Afterpay, focusing on Proactive Intelligence and Customer World Models. It is a graduate co-op role for 8 months, requiring the candidate to be a current MS or PhD student returning to their program afterward.",
+      "date_posted": "Wed, 09 Dec 2026 05:20:25 +0000",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Requires US/Canada work authorization, which the candidate does not have.",
+      "geographic_scope": "US_ONLY",
+      "remote_type": "REMOTE",
+      "seniority": "INTERN",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "required",
+      "gaps": [],
+      "recommended_project": "",
+      "application_url": "https://jobspresso.co/job/applied-research-intern-proactive-intelligence-and-customer-world-models-phd-graduate-co-op-afterpay/",
+      "is_new": true
+    },
+    {
+      "url": "https://jobicy.com/jobs/159624-entry-level-ai-data-rater-swedish-romania",
+      "title": "Entry-Level AI Data Rater - Swedish (Romania)",
+      "company": "Welo Global",
+      "location": "Romania",
+      "link": "https://jobicy.com/jobs/159624-entry-level-ai-data-rater-swedish-romania",
+      "score": 15,
+      "reason": "The job is located in Romania, which is outside the candidate's geographic eligibility for remote work or relocation.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-09",
+      "source": "Jobicy",
+      "summary": "This role is for an Entry-Level AI Data Rater in Romania. The candidate is based in Morocco and cannot relocate, making them geographically ineligible for this position.",
+      "date_posted": "2026-12-09T03:28:26+00:00",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Location is Romania, candidate is based in Morocco and cannot relocate.",
+      "geographic_scope": "COUNTRY_SPECIFIC",
+      "remote_type": "REMOTE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [],
+      "recommended_project": "",
+      "application_url": "https://jobicy.com/jobs/159624-entry-level-ai-data-rater-swedish-romania",
+      "is_new": true
+    },
+    {
+      "url": "https://www.arbeitnow.fr/jobs/companies/wppmedia/stage-consultant-media-international-f-h-paris-186546",
+      "title": "Stage Consultant Média International F/H",
+      "company": "wppmedia",
+      "location": "Paris",
+      "link": "https://www.arbeitnow.fr/jobs/companies/wppmedia/stage-consultant-media-international-f-h-paris-186546",
+      "score": 15,
+      "reason": "The role is an internship in Paris, France, which is not geographically eligible for the candidate and does not align with their stated career goals in AI/Full-Stack development.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-09",
+      "source": "Arbeitnow",
+      "summary": "This is an internship role at WPP Media in Paris, France. The candidate is a full-stack developer with AI/LLM specialization but is geographically ineligible for this position.",
+      "date_posted": "1796777721",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Location is Paris, France, which requires EU work authorization and is outside the candidate's acceptable geographic scope.",
+      "geographic_scope": "COUNTRY_SPECIFIC",
+      "remote_type": "ONSITE",
+      "seniority": "INTERN",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [],
+      "recommended_project": "",
+      "application_url": "https://www.arbeitnow.fr/jobs/companies/wppmedia/stage-consultant-media-international-f-h-paris-186546",
+      "is_new": true
+    },
+    {
+      "url": "https://himalayas.app/companies/iconit-nextgen-solutions/jobs/desenvolvedor-fullstack-react-web-mobile-senior-remoto?utm_source=api",
+      "title": "Desenvolvedor Fullstack React Web & Mobile - Sênior (Remoto)",
+      "company": "Iconit Nextgen Solutions",
+      "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+      "link": "https://himalayas.app/companies/iconit-nextgen-solutions/jobs/desenvolvedor-fullstack-react-web-mobile-senior-remoto?utm_source=api",
+      "score": 10,
+      "reason": "The candidate is not eligible due to geographic restrictions and the role's seniority level. The job requires residency in Latin America and specifies a Senior level with a minimum of 5 years of experience, which does not align with the candidate's early-career profile.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-09",
+      "source": "Himalayas",
+      "summary": "This Senior Fullstack React Web & Mobile Developer role is remote but requires residency in Latin America, making the candidate ineligible. Additionally, the role specifies a Senior level with 5+ years of experience, which is beyond the candidate's current career stage.",
+      "date_posted": "1796804653",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Geographic ineligibility: Role requires residency in Latin America, candidate is based in Morocco.",
+      "geographic_scope": "COUNTRY_SPECIFIC",
+      "remote_type": "REMOTE",
+      "seniority": "SENIOR",
+      "min_years": 5,
+      "max_years": null,
+      "education_requirement": "required",
+      "gaps": [
+        "Geographic mismatch",
+        "Seniority mismatch"
+      ],
+      "recommended_project": "",
+      "application_url": "https://himalayas.app/companies/iconit-nextgen-solutions/jobs/desenvolvedor-fullstack-react-web-mobile-senior-remoto?utm_source=api",
+      "is_new": true
+    },
+    {
+      "url": "https://www.arbeitnow.nl/jobs/companies/optiverus/graduate-fpga-engineer-2027-start-amsterdam-467154",
+      "title": "Graduate FPGA Engineer (2027 Start)",
+      "company": "Optiverus",
+      "location": "Amsterdam",
+      "link": "https://www.arbeitnow.nl/jobs/companies/optiverus/graduate-fpga-engineer-2027-start-amsterdam-467154",
+      "score": 10,
+      "reason": "The role is for an FPGA Engineer in Amsterdam, which is not a geographic fit for the candidate and requires EU work authorization. The technical focus on FPGA is also not aligned with the candidate's full-stack and AI/LLM development background.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-09",
+      "source": "Arbeitnow",
+      "summary": "This role is for a Graduate FPGA Engineer based in Amsterdam. The candidate is a full-stack developer specializing in AI/LLM applications and is not eligible due to location and work authorization requirements.",
+      "date_posted": "1796799332",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Location is Amsterdam, which is outside of candidate's acceptable geographic scope and requires EU work authorization.",
+      "geographic_scope": "EUROPE",
+      "remote_type": "ONSITE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Geographic Ineligibility",
+        "Technical Mismatch (FPGA vs. Full-Stack/AI)"
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.arbeitnow.nl/jobs/companies/optiverus/graduate-fpga-engineer-2027-start-amsterdam-467154",
+      "is_new": true
+    },
+    {
+      "url": "https://www.arbeitnow.com/jobs/companies/lio/founders-associate-internship-coo-office-product-change-communication-all-genders-munich-443286",
+      "title": "Founders Associate Internship - COO Office, Product & Change Communication (all genders)",
+      "company": "Lio",
+      "location": "Munich Office",
+      "link": "https://www.arbeitnow.com/jobs/companies/lio/founders-associate-internship-coo-office-product-change-communication-all-genders-munich-443286",
+      "score": 10,
+      "reason": "The role is an on-site internship in Munich, Germany, which is outside the candidate's geographic constraints. While the role is an internship, the location makes it ineligible.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-09",
+      "source": "Arbeitnow",
+      "summary": "This is an on-site Founders Associate Internship at Lio in Munich, Germany. The role focuses on product communication and change management, supporting the COO. It requires interest in product communication and content creation, with potential experience in related fields.",
+      "date_posted": "1796787613",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Location mismatch: Role is on-site in Munich, Germany, and the candidate cannot relocate.",
+      "geographic_scope": "OTHER",
+      "remote_type": "ONSITE",
+      "seniority": "INTERN",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Geographic ineligibility"
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.arbeitnow.com/jobs/companies/lio/founders-associate-internship-coo-office-product-change-communication-all-genders-munich-443286",
+      "is_new": true
+    },
+    {
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-remote-sales-at-globe-life-american-income-division-fisher-organization-4499051018&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0fiNahc7-cJ_bhIk4Twu8M",
+      "title": "Entry Level Remote Sales",
+      "company": "Globe Life American Income Division - LinkedIn",
+      "location": "Remote",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-remote-sales-at-globe-life-american-income-division-fisher-organization-4499051018&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0fiNahc7-cJ_bhIk4Twu8M",
+      "score": 5,
+      "reason": "This role is for Entry Level Sales, which is not aligned with the candidate's profile as an AI + Full-Stack Software Developer. Additionally, the location implies a need for US work authorization, which the candidate does not meet.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-09",
+      "source": "Google Alert 8",
+      "summary": "This role is in sales and does not align with the candidate's technical skills and career aspirations as a software developer. The location also suggests a requirement for US work authorization, making the candidate ineligible.",
+      "date_posted": "2026-12-08T21:20:54Z",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "The role is in Sales, not Software Development, and requires US work authorization.",
+      "geographic_scope": "US_ONLY",
+      "remote_type": "REMOTE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Role type mismatch (Sales vs. Software Development)",
+        "Geographic/Work Authorization mismatch (US required)"
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-remote-sales-at-globe-life-american-income-division-fisher-organization-4499051018&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0fiNahc7-cJ_bhIk4Twu8M",
+      "is_new": true
+    },
+    {
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-griin-4499888078%3Fposition%3D11%26pageNum%3D0%26refId%3Dk63ujPeofe%252Bna0%252B91rY55Q%253D%253D%26trackingId%3Drm%252Fh%252FyVvsE3KCSNMmaJvMw%253D%253D&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1yPVZ53kcrDM0ZBgFiB7X0",
+      "title": "Entry-Level Virtual Data Entry Clerk ( Remote )",
+      "company": "Griin — Boston, MA | LinkedIn Jobs",
+      "location": "Remote",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-griin-4499888078%3Fposition%3D11%26pageNum%3D0%26refId%3Dk63ujPeofe%252Bna0%252B91rY55Q%253D%253D%26trackingId%3Drm%252Fh%252FyVvsE3KCSNMmaJvMw%253D%253D&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1yPVZ53kcrDM0ZBgFiB7X0",
+      "score": 5,
+      "reason": "This role is for a Virtual Data Entry Clerk and does not align with the candidate's specialization as an AI + Full-Stack Software Developer.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-09",
+      "source": "Google Alert 8",
+      "summary": "The candidate is an AI + Full-Stack Software Developer. This role is for a Data Entry Clerk, which is not a technical development position.",
+      "date_posted": "2026-12-08T18:54:31Z",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Role is for Data Entry Clerk, not a software development role.",
+      "geographic_scope": "UNKNOWN",
+      "remote_type": "REMOTE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Role mismatch"
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-griin-4499888078%3Fposition%3D11%26pageNum%3D0%26refId%3Dk63ujPeofe%252Bna0%252B91rY55Q%253D%253D%26trackingId%3Drm%252Fh%252FyVvsE3KCSNMmaJvMw%253D%253D&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1yPVZ53kcrDM0ZBgFiB7X0",
+      "is_new": true
+    },
     {
       "url": "https://www.arbeitnow.co.uk/jobs/companies/hsogroupbv/forward-deployed-engineer-185893",
       "title": "Forward Deployed Engineer",
@@ -34,7 +447,7 @@
       ],
       "recommended_project": "Nexus AI",
       "application_url": "https://www.arbeitnow.co.uk/jobs/companies/hsogroupbv/forward-deployed-engineer-185893",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobspresso.co/job/intern-software-engineer-ai-rescale/",
@@ -69,7 +482,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobspresso.co/job/intern-software-engineer-ai-rescale/",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/fb-answers/entry-level-salesforce-developer-jobs-no-experience/&ct=ga&cd=CAIyHDY0YjI5MDU5NTgxMzNlOGE6Y29tOmZyOlVTOkw&usg=AOvVaw3xmp9UAdk8epGtTeesogjo",
@@ -104,7 +517,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/fb-answers/entry-level-salesforce-developer-jobs-no-experience/&ct=ga&cd=CAIyHDY0YjI5MDU5NTgxMzNlOGE6Y29tOmZyOlVTOkw&usg=AOvVaw3xmp9UAdk8epGtTeesogjo",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://remoteOK.com/remote-jobs/remote-product-designer-integrations-flow-studios-intermedia-1138705",
@@ -137,7 +550,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://remoteOK.com/remote-jobs/remote-product-designer-integrations-flow-studios-intermedia-1138705",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.nl/jobs/companies/wypoon/ai-engineer-azure-generative-ai-relocation-provided-amsterdam-86584",
@@ -170,7 +583,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.nl/jobs/companies/wypoon/ai-engineer-azure-generative-ai-relocation-provided-amsterdam-86584",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/159623-entry-level-ai-data-rater-swedish-poland",
@@ -203,7 +616,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/159623-entry-level-ai-data-rater-swedish-poland",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/159622-entry-level-ai-data-rater-swedish-latvia",
@@ -236,7 +649,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/159622-entry-level-ai-data-rater-swedish-latvia",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/mendato-gmbh/product-engineer-berlin-209979",
@@ -269,7 +682,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.com/jobs/companies/mendato-gmbh/product-engineer-berlin-209979",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.rekrute.com/offre-emploi-stage-pfe-marketing-strategique-etude-de-marche-remunere---6-mois-recrutement-vinci-energies-afrique-de-louest-casablanca-189412.html",
@@ -302,7 +715,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.rekrute.com/offre-emploi-stage-pfe-marketing-strategique-etude-de-marche-remunere---6-mois-recrutement-vinci-energies-afrique-de-louest-casablanca-189412.html",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://th.linkedin.com/jobs/view/entry-level-remote-job-generative-ai-content-reviewer-at-rise-data-labs-4489376641&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0U5x1ilysO4V8AdsNAEEAE",
@@ -335,7 +748,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://th.linkedin.com/jobs/view/entry-level-remote-job-generative-ai-content-reviewer-at-rise-data-labs-4489376641&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0U5x1ilysO4V8AdsNAEEAE",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://ca.linkedin.com/jobs/view/bilingual-associate-entry-level-qa-it-domain-at-yochana-4496480525&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2kNTiatyD_4YQVp2Kt470t",
@@ -372,7 +785,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://ca.linkedin.com/jobs/view/bilingual-associate-entry-level-qa-it-domain-at-yochana-4496480525&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2kNTiatyD_4YQVp2Kt470t",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/159621-entry-level-ai-data-rater-swedish-estonia",
@@ -408,7 +821,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/159621-entry-level-ai-data-rater-swedish-estonia",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/159620-entry-level-ai-data-rater-swedish-bulgaria",
@@ -441,7 +854,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/159620-entry-level-ai-data-rater-swedish-bulgaria",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/virtual-assistant-and-junior-data-entry-full-time-at-zeynel-%25C5%259Fahin-call-center-4499267262&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw15O35o2_dIEbFgXYJP2UIX",
@@ -477,7 +890,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/virtual-assistant-and-junior-data-entry-full-time-at-zeynel-%25C5%259Fahin-call-center-4499267262&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw15O35o2_dIEbFgXYJP2UIX",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://remoteOK.com/remote-jobs/remote-junior-talent-recruiter-spiralyze-1138709",
@@ -513,7 +926,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://remoteOK.com/remote-jobs/remote-junior-talent-recruiter-spiralyze-1138709",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://uk.linkedin.com/jobs/view/entry-level-esol-remote-online-tutor-refedu7-26-at-etefl-training-recruitment-4499285037&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1ecHLTMnG5hTAPmphfYfnO",
@@ -549,7 +962,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://uk.linkedin.com/jobs/view/entry-level-esol-remote-online-tutor-refedu7-26-at-etefl-training-recruitment-4499285037&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1ecHLTMnG5hTAPmphfYfnO",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-fully-remote-at-zeynel-%25C5%259Fahin-call-center-4499271137&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3REB6myt8Tvyg9dIyui7t3",
@@ -582,7 +995,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-fully-remote-at-zeynel-%25C5%259Fahin-call-center-4499271137&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3REB6myt8Tvyg9dIyui7t3",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-operator-junior-remote-at-torentify-4499874333&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0f5aU3BmGrzhjRfIKLm5db",
@@ -615,7 +1028,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-operator-junior-remote-at-torentify-4499874333&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0f5aU3BmGrzhjRfIKLm5db",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/remote-data-entry-clerk-entry-level-at-hellenic-register-of-shipping-s-a-4499882246%3Fposition%3D19%26pageNum%3D0%26refId%3DP2imeuU1wb3D4lxOTIdK9Q%253D%253D%26trackingId%3D4P3qjYrNHojt%252Bje1P2wjrQ%253D%253D&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0KeV4X5HFvwCrSI6ZQSBTf",
@@ -651,7 +1064,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/remote-data-entry-clerk-entry-level-at-hellenic-register-of-shipping-s-a-4499882246%3Fposition%3D19%26pageNum%3D0%26refId%3DP2imeuU1wb3D4lxOTIdK9Q%253D%253D%26trackingId%3D4P3qjYrNHojt%252Bje1P2wjrQ%253D%253D&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0KeV4X5HFvwCrSI6ZQSBTf",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-remote-data-entry-clerk-full-time-at-aethvora-4499868960&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2f1NJVTHS0dvXIB9rhjBZv",
@@ -687,7 +1100,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-remote-data-entry-clerk-full-time-at-aethvora-4499868960&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2f1NJVTHS0dvXIB9rhjBZv",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-remote-data-entry-clerk-full-time-at-zeynel-%25C5%259Fahin-call-center-4499875762&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3W_G66k-FykfKS_yFwbq6Q",
@@ -722,7 +1135,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-remote-data-entry-clerk-full-time-at-zeynel-%25C5%259Fahin-call-center-4499875762&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3W_G66k-FykfKS_yFwbq6Q",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-admin-fully-remote-at-aethvora-4499877684&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1BYZuBBeXE9703yQtkTaT1",
@@ -758,7 +1171,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-admin-fully-remote-at-aethvora-4499877684&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1BYZuBBeXE9703yQtkTaT1",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.rekrute.com/offre-emploi-stagiaires-en-informatique-et-developpement-logiciel-pfe2027-recrutement-akkodis-maroc-casablanca-189335.html",
@@ -164502,10 +164915,10 @@
       "is_new": false
     }
   ],
-  "count": 4848,
+  "count": 4860,
   "keepers": 657,
-  "fresh": 4206,
-  "new_today": 22,
+  "fresh": 4218,
+  "new_today": 12,
   "apply_now": 118,
   "apply": 110,
   "consider": 120,
