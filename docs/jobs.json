@@ -1,6 +1,278 @@
 {
-  "generated": "2026-12-09",
+  "generated": "2026-12-10",
   "jobs": [
+    {
+      "url": "https://www.arbeitnow.ch/jobs/companies/swiss-photonic-integration-center-swiss-pic/internship-lab-automation-for-test-and-measurement-villigen-465626",
+      "title": "Internship: Lab automation for test and measurement",
+      "company": "Swiss Photonic Integration Center (Swiss PIC)",
+      "location": "Villigen",
+      "link": "https://www.arbeitnow.ch/jobs/companies/swiss-photonic-integration-center-swiss-pic/internship-lab-automation-for-test-and-measurement-villigen-465626",
+      "score": 35,
+      "reason": "The role is an on-site internship in Switzerland, which is geographically ineligible for the candidate. While the technical skills overlap with Python for lab automation, the location and on-site requirement are disqualifying.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-10",
+      "source": "Arbeitnow",
+      "summary": "This is an on-site internship opportunity in Switzerland focused on lab automation for test and measurement. The candidate is geographically ineligible for this role.",
+      "date_posted": "1796806868",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Location is Villigen, Switzerland, which is outside of the candidate's acceptable geographic scope (Morocco, EMEA remote without EU work authorization).",
+      "geographic_scope": "COUNTRY_SPECIFIC",
+      "remote_type": "ONSITE",
+      "seniority": "INTERN",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "required",
+      "gaps": [
+        "Geographic ineligibility"
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.arbeitnow.ch/jobs/companies/swiss-photonic-integration-center-swiss-pic/internship-lab-automation-for-test-and-measurement-villigen-465626",
+      "is_new": true
+    },
+    {
+      "url": "https://www.arbeitnow.fr/jobs/companies/alan/cto-founder-associate-internship-paris-france-409754",
+      "title": "CTO Founder Associate - internship",
+      "company": "Alan",
+      "location": "Paris, France",
+      "link": "https://www.arbeitnow.fr/jobs/companies/alan/cto-founder-associate-internship-paris-france-409754",
+      "score": 30,
+      "reason": "The role is an internship located in Paris, France, which is not geographically eligible for the candidate. While the technical aspects align with an internship, the location is a hard reject.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-10",
+      "source": "Arbeitnow",
+      "summary": "This is a six-month internship in Paris, France, focused on building internal tools and AI agents, shipping features, and running technical projects. It is a hands-on engineering role with the CTO.",
+      "date_posted": "1796830814",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Location is Paris, France, which requires EU work authorization and is outside of the candidate's acceptable geographic scope.",
+      "geographic_scope": "EUROPE",
+      "remote_type": "ONSITE",
+      "seniority": "INTERN",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [],
+      "recommended_project": "",
+      "application_url": "https://www.arbeitnow.fr/jobs/companies/alan/cto-founder-associate-internship-paris-france-409754",
+      "is_new": true
+    },
+    {
+      "url": "https://www.arbeitnow.com/jobs/companies/bliro/founders-associate-intern-product-munich-108689",
+      "title": "Founder's Associate Intern - Product (f/m/d)",
+      "company": "Bliro",
+      "location": "Munich Office",
+      "link": "https://www.arbeitnow.com/jobs/companies/bliro/founders-associate-intern-product-munich-108689",
+      "score": 30,
+      "reason": "The candidate is not geographically eligible for this on-site role in Munich, Germany, as they are based in Morocco and cannot relocate.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-10",
+      "source": "Arbeitnow",
+      "summary": "This is an internship role focused on product development, requiring on-site presence in Munich. The candidate's skills in AI and full-stack development are relevant, but the location and on-site requirement make them ineligible.",
+      "date_posted": "1796830812",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Location mismatch: The job is based in Munich, Germany, and requires on-site presence, which is not compatible with the candidate's geographic constraints.",
+      "geographic_scope": "COUNTRY_SPECIFIC",
+      "remote_type": "ONSITE",
+      "seniority": "INTERN",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Geographic ineligibility"
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.arbeitnow.com/jobs/companies/bliro/founders-associate-intern-product-munich-108689",
+      "is_new": true
+    },
+    {
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://uk.indeed.com/q-junior-javascript-developer-l-fareham-jobs.html&ct=ga&cd=CAIyHDY0YjI5MDU5NTgxMzNlOGE6Y29tOmZyOlVTOkw&usg=AOvVaw1-BEoSKDC9y3BHa5TR5oPn",
+      "title": "Junior Javascript Developer Jobs in Fareham (with Salaries) | Indeed United Kingdom",
+      "company": "",
+      "location": "Remote",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://uk.indeed.com/q-junior-javascript-developer-l-fareham-jobs.html&ct=ga&cd=CAIyHDY0YjI5MDU5NTgxMzNlOGE6Y29tOmZyOlVTOkw&usg=AOvVaw1-BEoSKDC9y3BHa5TR5oPn",
+      "score": 30,
+      "reason": "The job is located in the UK, which is outside the candidate's geographic eligibility. While remote, the listing implies a UK focus and potential work authorization requirements.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-10",
+      "source": "Google Alert 1",
+      "summary": "This role is for a Junior Javascript Developer in the UK. The candidate is based in Morocco and cannot relocate or work without UK authorization, making this position ineligible.",
+      "date_posted": "2026-12-09T10:15:25Z",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Location is UK-based, and the candidate cannot relocate or work without UK authorization.",
+      "geographic_scope": "UK_ONLY",
+      "remote_type": "REMOTE",
+      "seniority": "JUNIOR",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Geographic Ineligibility"
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://uk.indeed.com/q-junior-javascript-developer-l-fareham-jobs.html&ct=ga&cd=CAIyHDY0YjI5MDU5NTgxMzNlOGE6Y29tOmZyOlVTOkw&usg=AOvVaw1-BEoSKDC9y3BHa5TR5oPn",
+      "is_new": true
+    },
+    {
+      "url": "https://www.dreamjob.ma/emploi/docaposte-recrute-3-profils-it-en-cdi-et-des-stagiaires-pfe-a-casablanca/",
+      "title": "Docaposte recrute 3 profils IT en CDI et des stagiaires PFE à Casablanca",
+      "company": "Dreamjob.ma",
+      "location": "Remote",
+      "link": "https://www.dreamjob.ma/emploi/docaposte-recrute-3-profils-it-en-cdi-et-des-stagiaires-pfe-a-casablanca/",
+      "score": 30,
+      "reason": "The role is for an entry-level IT profile in Casablanca, which aligns with the candidate's location and desired seniority. However, the specific technical requirements of the 'Ingénieur d'exploitation Run / Support N1-N2' role are not detailed enough to assess a strong technical fit.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-10",
+      "source": "Dreamjob.ma (IT)",
+      "summary": "This role is for an entry-level IT position in Casablanca, Morocco, offered on a permanent contract (CDI). The candidate is based in Casablanca and seeks junior/entry-level roles.",
+      "date_posted": "Wed, 09 Dec 2026 16:45:50 +0000",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "priority": "CONSIDER",
+      "eligible_for_rim": "true",
+      "eligibility_reason": "Candidate is based in Morocco and the role is in Casablanca.",
+      "geographic_scope": "MOROCCO",
+      "remote_type": "ONSITE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Specific technical requirements for the 'Ingénieur d'exploitation Run / Support N1-N2' role are not provided, making a precise technical fit assessment difficult."
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.dreamjob.ma/emploi/docaposte-recrute-3-profils-it-en-cdi-et-des-stagiaires-pfe-a-casablanca/",
+      "is_new": true
+    },
+    {
+      "url": "https://remoteOK.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770",
+      "title": "Entry Level Market Specialist ( Full Training Provide",
+      "company": "HILLSIDE ASSETS LIMITED",
+      "location": "Remote",
+      "link": "https://remoteOK.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770",
+      "score": 15,
+      "reason": "This role is for a Market Specialist and does not align with the candidate's technical skills in AI and full-stack development.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-10",
+      "source": "RemoteOK",
+      "summary": "This role is not a technical position and does not match the candidate's specialization as an AI + Full-Stack Software Developer. The candidate is seeking roles in software development, AI, and web development.",
+      "date_posted": "2026-12-08T15:23:45+00:00",
+      "days_since_posted": 1,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "The role is not technical and does not align with the candidate's AI + Full-Stack Software Developer profile.",
+      "geographic_scope": "WORLDWIDE",
+      "remote_type": "REMOTE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [],
+      "recommended_project": "",
+      "application_url": "https://remoteOK.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770",
+      "is_new": true
+    },
+    {
+      "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "title": "Software Engineer - Product",
+      "company": "Mercury",
+      "location": "Anywhere in the World",
+      "link": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "score": 15,
+      "reason": "The role is remote within Canada or the United States, which requires work authorization the candidate does not have.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-10",
+      "source": "WeWorkRemotely (Full-Stack)",
+      "summary": "This role is for a backend and full-stack engineer at Mercury, focusing on building a banking experience for startups. It emphasizes product ownership and working in an autonomous, close-knit team environment.",
+      "date_posted": "Wed, 09 Dec 2026 18:32:26 +0000",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Location requires work authorization in Canada or the United States, which the candidate does not possess.",
+      "geographic_scope": "WORLDWIDE",
+      "remote_type": "REMOTE",
+      "seniority": "JUNIOR",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [],
+      "recommended_project": "",
+      "application_url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "is_new": true
+    },
+    {
+      "url": "https://www.dreamjob.ma/stage/akkodis-morocco-recrute-des-stagiaires-pfe-dans-4-domaines-a-casablanca-et-tanger/",
+      "title": "Akkodis Morocco recrute des stagiaires PFE dans 4 domaines à Casablanca et Tanger",
+      "company": "Dreamjob.ma",
+      "location": "Remote",
+      "link": "https://www.dreamjob.ma/stage/akkodis-morocco-recrute-des-stagiaires-pfe-dans-4-domaines-a-casablanca-et-tanger/",
+      "score": 10,
+      "reason": "This internship is not relevant to the candidate's AI and Full-Stack Software Developer profile, focusing instead on non-technical business areas.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-10",
+      "source": "Dreamjob.ma (IT)",
+      "summary": "The job is for PFE internships at Akkodis Morocco, located in Casablanca and Tangier. The available domains are Purchasing, Training Design, Administrative Assistance, and Customer Relationship Management.",
+      "date_posted": "Wed, 09 Dec 2026 14:30:59 +0000",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "The role is for internships in specific non-AI/development domains (Purchasing, Training Design, Administrative Assistance, CRM) and is not a technical role.",
+      "geographic_scope": "MOROCCO",
+      "remote_type": "ONSITE",
+      "seniority": "INTERN",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [],
+      "recommended_project": "",
+      "application_url": "https://www.dreamjob.ma/stage/akkodis-morocco-recrute-des-stagiaires-pfe-dans-4-domaines-a-casablanca-et-tanger/",
+      "is_new": true
+    },
     {
       "url": "https://www.arbeitnow.fr/jobs/companies/akur8/ai-engineer-internship-paris-191243",
       "title": "AI Engineer Internship",
@@ -32,7 +304,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.fr/jobs/companies/akur8/ai-engineer-internship-paris-191243",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8955474002",
@@ -67,7 +339,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://job-boards.greenhouse.io/gitlab/jobs/8955474002",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-ai-experiences?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
@@ -102,7 +374,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-ai-experiences?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/process-optimization-intern-munich-48941",
@@ -135,7 +407,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/process-optimization-intern-munich-48941",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobspresso.co/job/applied-research-intern-proactive-intelligence-and-customer-world-models-phd-graduate-co-op-afterpay/",
@@ -168,7 +440,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://jobspresso.co/job/applied-research-intern-proactive-intelligence-and-customer-world-models-phd-graduate-co-op-afterpay/",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/159624-entry-level-ai-data-rater-swedish-romania",
@@ -201,7 +473,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/159624-entry-level-ai-data-rater-swedish-romania",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.fr/jobs/companies/wppmedia/stage-consultant-media-international-f-h-paris-186546",
@@ -234,7 +506,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.fr/jobs/companies/wppmedia/stage-consultant-media-international-f-h-paris-186546",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://himalayas.app/companies/iconit-nextgen-solutions/jobs/desenvolvedor-fullstack-react-web-mobile-senior-remoto?utm_source=api",
@@ -270,7 +542,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://himalayas.app/companies/iconit-nextgen-solutions/jobs/desenvolvedor-fullstack-react-web-mobile-senior-remoto?utm_source=api",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.nl/jobs/companies/optiverus/graduate-fpga-engineer-2027-start-amsterdam-467154",
@@ -306,7 +578,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.nl/jobs/companies/optiverus/graduate-fpga-engineer-2027-start-amsterdam-467154",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/lio/founders-associate-internship-coo-office-product-change-communication-all-genders-munich-443286",
@@ -341,7 +613,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.com/jobs/companies/lio/founders-associate-internship-coo-office-product-change-communication-all-genders-munich-443286",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-remote-sales-at-globe-life-american-income-division-fisher-organization-4499051018&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0fiNahc7-cJ_bhIk4Twu8M",
@@ -377,7 +649,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-remote-sales-at-globe-life-american-income-division-fisher-organization-4499051018&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0fiNahc7-cJ_bhIk4Twu8M",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-griin-4499888078%3Fposition%3D11%26pageNum%3D0%26refId%3Dk63ujPeofe%252Bna0%252B91rY55Q%253D%253D%26trackingId%3Drm%252Fh%252FyVvsE3KCSNMmaJvMw%253D%253D&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1yPVZ53kcrDM0ZBgFiB7X0",
@@ -412,7 +684,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-griin-4499888078%3Fposition%3D11%26pageNum%3D0%26refId%3Dk63ujPeofe%252Bna0%252B91rY55Q%253D%253D%26trackingId%3Drm%252Fh%252FyVvsE3KCSNMmaJvMw%253D%253D&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1yPVZ53kcrDM0ZBgFiB7X0",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.co.uk/jobs/companies/hsogroupbv/forward-deployed-engineer-185893",
@@ -164915,13 +165187,13 @@
       "is_new": false
     }
   ],
-  "count": 4860,
+  "count": 4868,
   "keepers": 657,
-  "fresh": 4218,
-  "new_today": 12,
+  "fresh": 4226,
+  "new_today": 8,
   "apply_now": 118,
   "apply": 110,
-  "consider": 120,
-  "morocco": 49,
-  "eligible": 337
+  "consider": 121,
+  "morocco": 51,
+  "eligible": 338
 }
