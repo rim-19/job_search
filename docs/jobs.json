@@ -1,6 +1,176 @@
 {
-  "generated": "2026-12-11",
+  "generated": "2026-12-12",
   "jobs": [
+    {
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-fullstack-engineer-typescript-ai-engineering-duo-client-sdk?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "title": "Fullstack Engineer (Typescript), AI Engineering: Duo Client SDK",
+      "company": "GitLab",
+      "location": "Anywhere in the World",
+      "link": "https://weworkremotely.com/remote-jobs/gitlab-fullstack-engineer-typescript-ai-engineering-duo-client-sdk?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "score": 78,
+      "reason": "This role aligns well with the candidate's full-stack and AI/LLM interests, and the 'Anywhere in the World' location is geographically eligible. The 'Engineer' title is acceptable given the junior focus.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-12",
+      "source": "WeWorkRemotely (Full-Stack)",
+      "summary": "This is a Fullstack Engineer role at GitLab, focusing on AI Engineering for their Duo Client SDK. The position is remote worldwide and emphasizes AI integration into daily workflows.",
+      "date_posted": "Fri, 11 Dec 2026 18:34:43 +0000",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "priority": "APPLY",
+      "eligible_for_rim": "true",
+      "eligibility_reason": "Geographically eligible and seniority aligns with junior/entry-level.",
+      "geographic_scope": "WORLDWIDE",
+      "remote_type": "REMOTE",
+      "seniority": "JUNIOR",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [],
+      "recommended_project": "Nexus AI",
+      "application_url": "https://weworkremotely.com/remote-jobs/gitlab-fullstack-engineer-typescript-ai-engineering-duo-client-sdk?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "is_new": true
+    },
+    {
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/junior-llm-application-engineer-entry-level-generative-ai-engineer-at-emonics-llc-4499697643&ct=ga&cd=CAIyHDE5NmZlZGE2ODk1NDRkN2Y6Y29tOmZyOlVTOkw&usg=AOvVaw2P-ZfEhsVd9PF7lOovNt8m",
+      "title": "Junior LLM Application Engineer / Entry-Level Generative AI Engineer",
+      "company": "Emonics LLC",
+      "location": "Remote",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/junior-llm-application-engineer-entry-level-generative-ai-engineer-at-emonics-llc-4499697643&ct=ga&cd=CAIyHDE5NmZlZGE2ODk1NDRkN2Y6Y29tOmZyOlVTOkw&usg=AOvVaw2P-ZfEhsVd9PF7lOovNt8m",
+      "score": 30,
+      "reason": "The role is explicitly for a US-based candidate requiring US work authorization, making the candidate geographically ineligible.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-12",
+      "source": "Google Alert 10",
+      "summary": "This role is for a Junior LLM Application Engineer / Entry-Level Generative AI Engineer. While the technical focus aligns well with the candidate's AI/LLM and full-stack skills, the requirement for US work authorization makes it ineligible.",
+      "date_posted": "2026-12-10T16:18:40Z",
+      "days_since_posted": 1,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Requires US work authorization/residency.",
+      "geographic_scope": "US_ONLY",
+      "remote_type": "REMOTE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Geographic ineligibility due to US work authorization requirement."
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/junior-llm-application-engineer-entry-level-generative-ai-engineer-at-emonics-llc-4499697643&ct=ga&cd=CAIyHDE5NmZlZGE2ODk1NDRkN2Y6Y29tOmZyOlVTOkw&usg=AOvVaw2P-ZfEhsVd9PF7lOovNt8m",
+      "is_new": true
+    },
+    {
+      "url": "https://jobicy.com/jobs/161438-full-stack-ai-engineer",
+      "title": "Full Stack AI Engineer",
+      "company": "3Y Health",
+      "location": "Argentina",
+      "link": "https://jobicy.com/jobs/161438-full-stack-ai-engineer",
+      "score": 25,
+      "reason": "The job is located in Argentina, which is outside the candidate's geographic eligibility. The candidate cannot relocate from Morocco.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-12",
+      "source": "Jobicy",
+      "summary": "The candidate is an AI + Full-Stack Software Developer specializing in AI-first applications with experience in RAG, LLM agents, and fine-tuned models. They are seeking junior/entry-level developer roles globally or within Morocco.",
+      "date_posted": "2026-12-12T03:48:26+00:00",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Location is Argentina, candidate is based in Morocco and cannot relocate.",
+      "geographic_scope": "COUNTRY_SPECIFIC",
+      "remote_type": "UNKNOWN",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [],
+      "recommended_project": "",
+      "application_url": "https://jobicy.com/jobs/161438-full-stack-ai-engineer",
+      "is_new": true
+    },
+    {
+      "url": "https://www.arbeitnow.nl/jobs/companies/gradematch/full-stack-developer-eindhoven-23195",
+      "title": "Full Stack Developer",
+      "company": "GradeMatch",
+      "location": "Eindhoven, Noord-Brabant, Nederland",
+      "link": "https://www.arbeitnow.nl/jobs/companies/gradematch/full-stack-developer-eindhoven-23195",
+      "score": 20,
+      "reason": "The job is located in the Netherlands, which requires EU work authorization. The candidate is based in Morocco and cannot relocate or obtain this authorization.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-12",
+      "source": "Arbeitnow",
+      "summary": "The candidate is an AI + Full-Stack Software Developer with experience in Python, JavaScript, React, Node.js, and FastAPI. They are seeking junior/entry-level roles worldwide or in Morocco.",
+      "date_posted": "1797025902",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Location requires EU work authorization, which the candidate does not possess.",
+      "geographic_scope": "EUROPE",
+      "remote_type": "UNKNOWN",
+      "seniority": "JUNIOR",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [],
+      "recommended_project": "",
+      "application_url": "https://www.arbeitnow.nl/jobs/companies/gradematch/full-stack-developer-eindhoven-23195",
+      "is_new": true
+    },
+    {
+      "url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/software-engineer-repair-engineering-paris-paris-115330",
+      "title": "Software Engineer - REPAIR [Engineering] (f/m/d)",
+      "company": "Decathlontechnology",
+      "location": "Paris, Paris",
+      "link": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/software-engineer-repair-engineering-paris-paris-115330",
+      "score": 15,
+      "reason": "The role is an 'alternance' (apprenticeship/internship) based in Paris, France, which is not geographically eligible for the candidate and requires EU work authorization.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-12",
+      "source": "Arbeitnow",
+      "summary": "This is an apprenticeship role for a Software Engineer at Decathlon in Paris. The candidate is not eligible due to the location and work authorization requirements.",
+      "date_posted": "1797015329",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Location is Paris, France, which requires EU work authorization and is outside the candidate's eligible geographic scope.",
+      "geographic_scope": "COUNTRY_SPECIFIC",
+      "remote_type": "ONSITE",
+      "seniority": "INTERN",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Geographic ineligibility",
+        "Work authorization requirement"
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/software-engineer-repair-engineering-paris-paris-115330",
+      "is_new": true
+    },
     {
       "url": "https://www.arbeitnow.fr/jobs/companies/scality/software-engineer-object-storage-ring-adi-artesca-paris-france-470393",
       "title": "Software Engineer, Object storage (RING, ADI, ARTESCA)",
@@ -35,7 +205,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.fr/jobs/companies/scality/software-engineer-object-storage-ring-adi-artesca-paris-france-470393",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.nl/jobs/companies/swisscom/it-internship-ai-engineer-ip-networks-routing-rotterdam-293992",
@@ -68,7 +238,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.nl/jobs/companies/swisscom/it-internship-ai-engineer-ip-networks-routing-rotterdam-293992",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.co.uk/jobs/companies/lyrebird-health/software-engineer-test-ai-and-automation-united-kingdom-31324",
@@ -101,7 +271,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.co.uk/jobs/companies/lyrebird-health/software-engineer-test-ai-and-automation-united-kingdom-31324",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/168456-actuarial-associate-uk-7",
@@ -139,7 +309,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/168456-actuarial-associate-uk-7",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/online-customer-service-hospitality-%25E2%2580%2593-reservations-entry-level-at-the-flexibility-collective-4500874812&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3vVhnaL1Hwqoowzr0U758e",
@@ -175,7 +345,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/online-customer-service-hospitality-%25E2%2580%2593-reservations-entry-level-at-the-flexibility-collective-4500874812&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3vVhnaL1Hwqoowzr0U758e",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/remote-travel-scheduling-assistant-entry-level-at-work-from-home-careers-4498773681&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3cpt3XE1e0-aW0ofHkx9yj",
@@ -211,7 +381,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/remote-travel-scheduling-assistant-entry-level-at-work-from-home-careers-4498773681&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3cpt3XE1e0-aW0ofHkx9yj",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-fully-remote-at-second-language-design-4501092389&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2Rw6kG69itJsKmoDdr8iUL",
@@ -247,7 +417,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-fully-remote-at-second-language-design-4501092389&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2Rw6kG69itJsKmoDdr8iUL",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-fully-remote-at-second-language-design-4501082996&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1upMpk3zm-632DtyL5pcJ6",
@@ -283,7 +453,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-fully-remote-at-second-language-design-4501082996&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1upMpk3zm-632DtyL5pcJ6",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-admin-fully-remote-at-ocean-grove-rv-resort-4501302069&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw37iHZc64i8lbf4-0aNnSww",
@@ -318,7 +488,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-admin-fully-remote-at-ocean-grove-rv-resort-4501302069&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw37iHZc64i8lbf4-0aNnSww",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-part-time-remote-at-griin-4501092388&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1PSaC1CFMX4kX-08rSv0GK",
@@ -354,7 +524,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-part-time-remote-at-griin-4501092388&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1PSaC1CFMX4kX-08rSv0GK",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-ocean-grove-rv-resort-4501305005&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2nqIPND4Q1sM9VB-iBVd1K",
@@ -390,7 +560,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-ocean-grove-rv-resort-4501305005&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2nqIPND4Q1sM9VB-iBVd1K",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-griin-4501085707&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw33NtEP62LY2Ft1HXcGgi-q",
@@ -426,7 +596,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-griin-4501085707&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw33NtEP62LY2Ft1HXcGgi-q",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-part-time-remote-at-ocean-grove-rv-resort-4501098195&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0YazFH7evIgFvLW5gzVsR-",
@@ -462,7 +632,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-part-time-remote-at-ocean-grove-rv-resort-4501098195&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0YazFH7evIgFvLW5gzVsR-",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/remote-resort-coordinator-%25E2%2580%2593-entry-level-at-work-from-home-careers-4498779851&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1Q3ESTfNIWjP48hQa48ykU",
@@ -498,7 +668,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/remote-resort-coordinator-%25E2%2580%2593-entry-level-at-work-from-home-careers-4498779851&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1Q3ESTfNIWjP48hQa48ykU",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-clerk-remote-entry-level-at-propwise-realty-llc-4501093368&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2gC2-l06gsHeHP3mohK_zf",
@@ -534,7 +704,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-clerk-remote-entry-level-at-propwise-realty-llc-4501093368&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2gC2-l06gsHeHP3mohK_zf",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-clerk-entry-level-remote-at-second-language-design-4501099145&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0xmwpC2BSbFNL8KXUP34AS",
@@ -569,7 +739,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-clerk-entry-level-remote-at-second-language-design-4501099145&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0xmwpC2BSbFNL8KXUP34AS",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-fully-remote-at-griin-4501087505&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw01mXQFrj_Kb11qjNnILIh6",
@@ -605,7 +775,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-fully-remote-at-griin-4501087505&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw01mXQFrj_Kb11qjNnILIh6",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-fully-remote-at-hellenic-register-of-shipping-s-a-4501096230&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0Mphjx5fySQyuMNA_GlQC3",
@@ -638,7 +808,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-fully-remote-at-hellenic-register-of-shipping-s-a-4501096230&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0Mphjx5fySQyuMNA_GlQC3",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-clerk-entry-level-remote-at-hellenic-register-of-shipping-s-a-4501089424&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3ArhJW6wyxO91mrC68VPns",
@@ -674,7 +844,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-clerk-entry-level-remote-at-hellenic-register-of-shipping-s-a-4501089424&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3ArhJW6wyxO91mrC68VPns",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-associate-backend-engineer-381608",
@@ -166248,13 +166418,13 @@
       "is_new": false
     }
   ],
-  "count": 4898,
-  "keepers": 658,
-  "fresh": 4256,
-  "new_today": 19,
+  "count": 4903,
+  "keepers": 659,
+  "fresh": 4261,
+  "new_today": 5,
   "apply_now": 118,
-  "apply": 111,
+  "apply": 112,
   "consider": 121,
   "morocco": 51,
-  "eligible": 339
+  "eligible": 340
 }
