@@ -1,6 +1,358 @@
 {
-  "generated": "2026-12-16",
+  "generated": "2026-12-17",
   "jobs": [
+    {
+      "url": "https://jobicy.com/jobs/169475-full-stack-engineer-frontend-leaning-elevenai",
+      "title": "Full-Stack Engineer (Frontend Leaning) - ElevenAI",
+      "company": "Elevenlabs",
+      "location": "Bulgaria,  Czechia,  Denmark,  Germany,  Hungary,  Ireland,  Sweden,  Switzerland,  UAE,  UK",
+      "link": "https://jobicy.com/jobs/169475-full-stack-engineer-frontend-leaning-elevenai",
+      "score": 30,
+      "reason": "Geographically ineligible due to location requirements and work authorization constraints.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-17",
+      "source": "Jobicy",
+      "summary": "The candidate is an AI + Full-Stack Software Developer with experience in modern web technologies and AI/LLM applications. However, the job's specified locations in Europe do not align with the candidate's geographic constraints.",
+      "date_posted": "2026-12-16T10:47:36+00:00",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Geographic mismatch: The role requires presence in Bulgaria, Czechia, Denmark, Germany, Hungary, Ireland, Sweden, or the UK, none of which align with the candidate's location constraints (Morocco) or ",
+      "geographic_scope": "COUNTRY_SPECIFIC",
+      "remote_type": "REMOTE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [],
+      "recommended_project": "",
+      "application_url": "https://jobicy.com/jobs/169475-full-stack-engineer-frontend-leaning-elevenai",
+      "is_new": true
+    },
+    {
+      "url": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/software-engineer-net-veenendaal-235808",
+      "title": "Software Engineer (.NET)",
+      "company": "Friday Recruitment",
+      "location": "Veenendaal, Utrecht, Nederland",
+      "link": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/software-engineer-net-veenendaal-235808",
+      "score": 15,
+      "reason": "The role requires 3 years of experience in C#/.NET Core and fluent Dutch language skills, which the candidate does not possess. Additionally, there is a preference for local residency.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-17",
+      "source": "Arbeitnow",
+      "summary": "This role is for a Software Engineer with 3 years of experience in C#/.NET Core, React, and Azure. It requires fluent Dutch language skills and a preference for local residency in the Netherlands.",
+      "date_posted": "1797456710",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Requires Dutch language fluency and preference for local residency, making it a poor fit.",
+      "geographic_scope": "COUNTRY_SPECIFIC",
+      "remote_type": "HYBRID",
+      "seniority": "JUNIOR",
+      "min_years": 3,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Requires 3 years of experience in C#/.NET Core",
+        "Requires fluent Dutch language skills",
+        "Preference for local residency"
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/software-engineer-net-veenendaal-235808",
+      "is_new": true
+    },
+    {
+      "url": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/medior-software-developer-harderwijk-93148",
+      "title": "Medior Software Developer",
+      "company": "Friday Recruitment",
+      "location": "Harderwijk, Gelderland, Nederland",
+      "link": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/medior-software-developer-harderwijk-93148",
+      "score": 15,
+      "reason": "The candidate is geographically ineligible for this on-site role in the Netherlands and the role requires 3 years of experience, exceeding the candidate's early-career profile.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-17",
+      "source": "Arbeitnow",
+      "summary": "This is an on-site Medior Software Developer role in the Netherlands, requiring at least three years of experience and an ICT degree. The candidate is based in Morocco and cannot relocate, making them ineligible.",
+      "date_posted": "1797456710",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Geographic ineligibility: Role is on-site in the Netherlands, and the candidate cannot relocate or work in the EU.",
+      "geographic_scope": "EUROPE",
+      "remote_type": "ONSITE",
+      "seniority": "MID",
+      "min_years": 3,
+      "max_years": null,
+      "education_requirement": "required",
+      "gaps": [],
+      "recommended_project": "",
+      "application_url": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/medior-software-developer-harderwijk-93148",
+      "is_new": true
+    },
+    {
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/olo/remote-security-engineer-blue-team-164219",
+      "title": "Security Engineer - Blue Team",
+      "company": "Olo",
+      "location": "United Kingdom, Remote",
+      "link": "https://www.arbeitnow.co.uk/jobs/companies/olo/remote-security-engineer-blue-team-164219",
+      "score": 10,
+      "reason": "The role is for a Security Engineer in the UK, which is geographically and thematically misaligned with the candidate's profile as an AI + Full-Stack Developer seeking junior roles.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-17",
+      "source": "Arbeitnow",
+      "summary": "This role is not a good fit due to geographic restrictions and a focus on security engineering rather than full-stack or AI development. The candidate's skills and experience are not aligned with the requirements of this position.",
+      "date_posted": "1797456452",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Geographic mismatch: Role requires UK residency/work authorization, candidate is based in Morocco and cannot relocate.",
+      "geographic_scope": "UK_ONLY",
+      "remote_type": "REMOTE",
+      "seniority": "UNKNOWN",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Technical focus mismatch (Security vs. Full-Stack/AI)",
+        "Geographic ineligibility (UK requirement)"
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.arbeitnow.co.uk/jobs/companies/olo/remote-security-engineer-blue-team-164219",
+      "is_new": true
+    },
+    {
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-operator-junior-remote-at-torentify-4503222985&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3Cp4pjtcA6UPe93HM0yfLM",
+      "title": "Data Entry Operator | Junior ( Remote )",
+      "company": "Torentify — United States | LinkedIn Jobs",
+      "location": "Remote",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-operator-junior-remote-at-torentify-4503222985&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3Cp4pjtcA6UPe93HM0yfLM",
+      "score": 5,
+      "reason": "This role is for a Data Entry Operator and does not align with the candidate's profile as an AI + Full-Stack Software Developer.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-17",
+      "source": "Google Alert 8",
+      "summary": "The candidate is an AI + Full-Stack Software Developer seeking junior development roles. This position is for a Data Entry Operator, which is not a technical development role.",
+      "date_posted": "2026-12-16T17:19:43Z",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Role is for Data Entry Operator, not a software development role.",
+      "geographic_scope": "US_ONLY",
+      "remote_type": "REMOTE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Technical skill mismatch"
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-operator-junior-remote-at-torentify-4503222985&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3Cp4pjtcA6UPe93HM0yfLM",
+      "is_new": true
+    },
+    {
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://uk.linkedin.com/jobs/view/entry-level-esol-online-remote-tutor-refedu16-26-at-etefl-training-recruitment-4503224014&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0D3woHkXLDOQEIMQ8T-Rot",
+      "title": "Entry-Level ESOL Online Remote Tutor (REFEDU16/26)**",
+      "company": "eTEFL Training &amp; Recruitment",
+      "location": "Remote",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://uk.linkedin.com/jobs/view/entry-level-esol-online-remote-tutor-refedu16-26-at-etefl-training-recruitment-4503224014&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0D3woHkXLDOQEIMQ8T-Rot",
+      "score": 5,
+      "reason": "This role is for an ESOL tutor and does not align with the candidate's technical skills or career aspirations as an AI + Full-Stack Software Developer. Furthermore, the location requirement (United Kingdom) makes the candidate ineligible.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-17",
+      "source": "Google Alert 8",
+      "summary": "The candidate is an AI + Full-Stack Software Developer seeking junior roles. This position is for an ESOL tutor, which is a completely different field. The role also requires UK work authorization, which the candidate does not possess.",
+      "date_posted": "2026-12-16T16:24:53Z",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "The role is based in the United Kingdom and requires UK work authorization, which the candidate does not have.",
+      "geographic_scope": "UK_ONLY",
+      "remote_type": "REMOTE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Technical skills mismatch",
+        "Geographic ineligibility (UK work authorization required)"
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://uk.linkedin.com/jobs/view/entry-level-esol-online-remote-tutor-refedu16-26-at-etefl-training-recruitment-4503224014&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0D3woHkXLDOQEIMQ8T-Rot",
+      "is_new": true
+    },
+    {
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/search-quality-rater-entry-level-at-solutionaid-4503210156&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1iz0Uljt69hlC8I18us_KD",
+      "title": "Search Quality Rater ( Entry Level )",
+      "company": "SolutionAid — United States | LinkedIn Jobs",
+      "location": "Remote",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/search-quality-rater-entry-level-at-solutionaid-4503210156&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1iz0Uljt69hlC8I18us_KD",
+      "score": 5,
+      "reason": "This role is for a Search Quality Rater, which is not a software development or AI role and does not align with the candidate's technical skills or career aspirations. Furthermore, the job is based in the United States, making the candidate geographically ineligible.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-17",
+      "source": "Google Alert 8",
+      "summary": "The candidate is an AI + Full-Stack Software Developer seeking junior/entry-level developer roles. This position is for a Search Quality Rater, which is unrelated to their technical background. The role is also geographically restricted to the United States.",
+      "date_posted": "2026-12-16T16:54:25Z",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "The job is located in the United States and requires US work authorization, which the candidate does not have.",
+      "geographic_scope": "US_ONLY",
+      "remote_type": "REMOTE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Role type mismatch",
+        "Geographic ineligibility"
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/search-quality-rater-entry-level-at-solutionaid-4503210156&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1iz0Uljt69hlC8I18us_KD",
+      "is_new": true
+    },
+    {
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-associate-attorney-remote-at-ternium-revenue-cycle-management-4502125920&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1tq7zki7rAn6oElBE5yP8Y",
+      "title": "Entry Level - Associate Attorney ( Remote )",
+      "company": "Ternium Revenue Cycle Management",
+      "location": "Remote",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-associate-attorney-remote-at-ternium-revenue-cycle-management-4502125920&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1tq7zki7rAn6oElBE5yP8Y",
+      "score": 0,
+      "reason": "This role is for an Associate Attorney and is not a technical software development position, making it an unsuitable match for the candidate's profile.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-17",
+      "source": "Google Alert 8",
+      "summary": "The candidate is an AI + Full-Stack Software Developer. This job posting is for an Associate Attorney, which is a legal role and not related to software development. Therefore, this is not a suitable opportunity.",
+      "date_posted": "2026-12-16T17:31:26Z",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "The role is for an Associate Attorney, which is not a technical role and does not align with the candidate's skills as an AI + Full-Stack Software Developer.",
+      "geographic_scope": "US_ONLY",
+      "remote_type": "REMOTE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "required",
+      "gaps": [
+        "Role type mismatch (Legal vs. Software Development)"
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-associate-attorney-remote-at-ternium-revenue-cycle-management-4502125920&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1tq7zki7rAn6oElBE5yP8Y",
+      "is_new": true
+    },
+    {
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/fully-remote-office-admin-entry-level-data-entry-at-solutionaid-4503206295&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3rcbbQ7V_vIWkQ75XZUOaI",
+      "title": "Fully Remote Office Admin - Entry-Level Data Entry",
+      "company": "SolutionAid — United States | LinkedIn Jobs",
+      "location": "Remote",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/fully-remote-office-admin-entry-level-data-entry-at-solutionaid-4503206295&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3rcbbQ7V_vIWkQ75XZUOaI",
+      "score": 0,
+      "reason": "This role is for an Office Admin with data entry responsibilities and is located in the United States, making it a poor technical and geographic fit for the candidate.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-17",
+      "source": "Google Alert 8",
+      "summary": "The candidate is an AI + Full-Stack Software Developer seeking technical roles. This position is for an entry-level office administrator with data entry tasks, which does not align with the candidate's skills or career aspirations.",
+      "date_posted": "2026-12-16T14:43:54Z",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Geographic mismatch: Role is US-only and requires US work authorization, which the candidate does not have.",
+      "geographic_scope": "US_ONLY",
+      "remote_type": "REMOTE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Technical skills mismatch",
+        "Geographic ineligibility"
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/fully-remote-office-admin-entry-level-data-entry-at-solutionaid-4503206295&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3rcbbQ7V_vIWkQ75XZUOaI",
+      "is_new": true
+    },
+    {
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/fully-remote-beginner-clerk-for-data-entry-at-metropolitan-and-crown-estate-agent-ltd-4503014548&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1MLcazMOwML88hW0jDfkZX",
+      "title": "Fully Remote Beginner Clerk for Data Entry",
+      "company": "Metropolitan and Crown Estate Agent Ltd",
+      "location": "Remote",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/fully-remote-beginner-clerk-for-data-entry-at-metropolitan-and-crown-estate-agent-ltd-4503014548&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1MLcazMOwML88hW0jDfkZX",
+      "score": 0,
+      "reason": "The candidate is not eligible for this role due to strict geographic restrictions, as the position is based in the United States and the candidate cannot relocate or work there.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-17",
+      "source": "Google Alert 8",
+      "summary": "This role is for a Fully Remote Beginner Clerk for Data Entry in the United States. The candidate is based in Morocco and cannot relocate or work in the US.",
+      "date_posted": "2026-12-16T09:58:05Z",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Geographic mismatch: Role is in the United States, candidate cannot relocate and does not meet US work authorization requirements.",
+      "geographic_scope": "US_ONLY",
+      "remote_type": "REMOTE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Geographic ineligibility"
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/fully-remote-beginner-clerk-for-data-entry-at-metropolitan-and-crown-estate-agent-ltd-4503014548&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1MLcazMOwML88hW0jDfkZX",
+      "is_new": true
+    },
     {
       "url": "https://www.arbeitnow.nl/jobs/companies/pluxbox-bv/web-developer-intern-hilversum-438175",
       "title": "Web developer intern",
@@ -32,7 +384,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.nl/jobs/companies/pluxbox-bv/web-developer-intern-hilversum-438175",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/bsteuern/product-engineer-berlin-306164",
@@ -65,7 +417,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.com/jobs/companies/bsteuern/product-engineer-berlin-306164",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.co.uk/jobs/companies/elevenlabs/safety-engineer-backend-leaning-united-kingdom-56172",
@@ -98,7 +450,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.co.uk/jobs/companies/elevenlabs/safety-engineer-backend-leaning-united-kingdom-56172",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/doctario-gmbh/software-engineering-intern-ai-fullstack-munich-440810",
@@ -131,7 +483,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.com/jobs/companies/doctario-gmbh/software-engineering-intern-ai-fullstack-munich-440810",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.fr/jobs/companies/sifflet/internship-product-designer-intern-stage-de-fin-detudes-france-490035",
@@ -167,7 +519,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.fr/jobs/companies/sifflet/internship-product-designer-intern-stage-de-fin-detudes-france-490035",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/jobgether/ai-systems-automation-engineer-germany-309152",
@@ -200,7 +552,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.com/jobs/companies/jobgether/ai-systems-automation-engineer-germany-309152",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/sereact-gmbh/internship-g2m-stuttgart-139678",
@@ -236,7 +588,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.com/jobs/companies/sereact-gmbh/internship-g2m-stuttgart-139678",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.co.uk/jobs/companies/zoominfo/graduate-content-producer-organic-social-london-147352",
@@ -269,7 +621,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.co.uk/jobs/companies/zoominfo/graduate-content-producer-organic-social-london-147352",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/hiserv-gmbh/junior-associate-to-the-ceo-schonefeld-202217",
@@ -302,7 +654,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.com/jobs/companies/hiserv-gmbh/junior-associate-to-the-ceo-schonefeld-202217",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/professional-fullstack-entwickler-angular-php-ux-ui-80-refnr-48599-bern-203857",
@@ -338,7 +690,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/professional-fullstack-entwickler-angular-php-ux-ui-80-refnr-48599-bern-203857",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/169478-full-stack-engineer-poland",
@@ -371,7 +723,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/169478-full-stack-engineer-poland",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.ch/jobs/companies/paretolabs/ai-engineering-internship-zurich-112395",
@@ -404,7 +756,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.ch/jobs/companies/paretolabs/ai-engineering-internship-zurich-112395",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.co.uk/jobs/companies/elevenlabs/engineering-internal-ai-transformation-united-kingdom-425636",
@@ -437,7 +789,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.co.uk/jobs/companies/elevenlabs/engineering-internal-ai-transformation-united-kingdom-425636",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/169120-secops-engineer-new-zealand-australia-japan",
@@ -472,7 +824,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/169120-secops-engineer-new-zealand-australia-japan",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-online-data-entry-clerk-virtual-at-ph-attention-4503018437&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1GLfO6yuZg8dXU3uT_iIus",
@@ -507,7 +859,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-online-data-entry-clerk-virtual-at-ph-attention-4503018437&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1GLfO6yuZg8dXU3uT_iIus",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/junior-data-entry-clerk-fully-remote-at-solutionaid-4503024224&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0_FmnnC6jnDQZzjM9kbkP9",
@@ -543,7 +895,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/junior-data-entry-clerk-fully-remote-at-solutionaid-4503024224&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0_FmnnC6jnDQZzjM9kbkP9",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/full-time-remote-data-entry-clerk-entry-level-at-solutionaid-4503022271&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3cDhkED7xGWXmqNh2lAR33",
@@ -579,7 +931,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/full-time-remote-data-entry-clerk-entry-level-at-solutionaid-4503022271&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3cDhkED7xGWXmqNh2lAR33",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/planet-a/brand-and-communications-associate-berlin-9856",
@@ -614,7 +966,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.com/jobs/companies/planet-a/brand-and-communications-associate-berlin-9856",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-clerk-entry-level-remote-at-solutionaid-4503093894&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0e7aAgsHyp9WFt6OmM0m6D",
@@ -650,7 +1002,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-clerk-entry-level-remote-at-solutionaid-4503093894&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0e7aAgsHyp9WFt6OmM0m6D",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/full-time-remote-data-entry-clerk-entry-level-at-metropolitan-and-crown-estate-agent-ltd-4503097844&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2zwhiHEnvkV98l2pTp6q0o",
@@ -686,7 +1038,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/full-time-remote-data-entry-clerk-entry-level-at-metropolitan-and-crown-estate-agent-ltd-4503097844&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2zwhiHEnvkV98l2pTp6q0o",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://remoteOK.com/remote-jobs/remote-ai-software-engineer-ensono-1138911",
@@ -168531,10 +168883,10 @@
       "is_new": false
     }
   ],
-  "count": 4964,
+  "count": 4974,
   "keepers": 666,
-  "fresh": 4320,
-  "new_today": 20,
+  "fresh": 4330,
+  "new_today": 10,
   "apply_now": 119,
   "apply": 114,
   "consider": 125,
