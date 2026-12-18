@@ -1,6 +1,75 @@
 {
-  "generated": "2026-12-17",
+  "generated": "2026-12-18",
   "jobs": [
+    {
+      "url": "https://www.arbeitnow.fr/jobs/companies/scoreplay/junior-forward-deployed-engineer-paris-77284",
+      "title": "Junior Forward Deployed Engineer",
+      "company": "Scoreplay",
+      "location": "Paris office",
+      "link": "https://www.arbeitnow.fr/jobs/companies/scoreplay/junior-forward-deployed-engineer-paris-77284",
+      "score": 35,
+      "reason": "The candidate is not eligible for this role due to the on-site requirement in Paris, as they cannot relocate from Morocco.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-18",
+      "source": "Arbeitnow",
+      "summary": "This role is for a Junior Forward Deployed Engineer in Paris, focusing on client implementations for ScorePlay's AI-powered sports media infrastructure. The candidate is an AI + Full-Stack Software Developer based in Morocco.",
+      "date_posted": "1797554428",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Geographic mismatch: Role is Paris office-based, candidate cannot relocate.",
+      "geographic_scope": "COUNTRY_SPECIFIC",
+      "remote_type": "ONSITE",
+      "seniority": "JUNIOR",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [],
+      "recommended_project": "",
+      "application_url": "https://www.arbeitnow.fr/jobs/companies/scoreplay/junior-forward-deployed-engineer-paris-77284",
+      "is_new": true
+    },
+    {
+      "url": "https://www.arbeitnow.nl/jobs/companies/davinciderivatives/graduate-trading-investigations-analyst-amsterdam-27256",
+      "title": "Graduate Trading Investigations Analyst",
+      "company": "Davinciderivatives",
+      "location": "Amsterdam",
+      "link": "https://www.arbeitnow.nl/jobs/companies/davinciderivatives/graduate-trading-investigations-analyst-amsterdam-27256",
+      "score": 10,
+      "reason": "This role is an on-site position in Amsterdam, which is geographically ineligible for the candidate. Furthermore, the role is in finance compliance and does not align with the candidate's AI and full-stack development specialization.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-18",
+      "source": "Arbeitnow",
+      "summary": "The candidate is an AI + Full-Stack Software Developer specializing in LLM applications. This role is for a Graduate Trading Investigations Analyst in Amsterdam, requiring on-site presence and focusing on financial compliance rather than software development.",
+      "date_posted": "1797544533",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Location mismatch: The job is in Amsterdam, and the candidate cannot relocate. The role also likely requires EU work authorization, which is a rejection criterion.",
+      "geographic_scope": "EUROPE",
+      "remote_type": "ONSITE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "required",
+      "gaps": [
+        "Geographic ineligibility",
+        "Role specialization mismatch"
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.arbeitnow.nl/jobs/companies/davinciderivatives/graduate-trading-investigations-analyst-amsterdam-27256",
+      "is_new": true
+    },
     {
       "url": "https://www.arbeitnow.fr/jobs/companies/alma/software-frontend-engineer-payment-lifecycle-paris-or-full-remote-france-216450",
       "title": "Software Frontend Engineer - Payment Lifecycle (Paris or Full Remote France)",
@@ -34,7 +103,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.fr/jobs/companies/alma/software-frontend-engineer-payment-lifecycle-paris-or-full-remote-france-216450",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/1komma50/praktikantin-ai-automation-operations-berlin-380283",
@@ -67,7 +136,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.com/jobs/companies/1komma50/praktikantin-ai-automation-operations-berlin-380283",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/tekkr/product-engineer-tekkr-network-berlin-351488",
@@ -103,7 +172,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.com/jobs/companies/tekkr/product-engineer-tekkr-network-berlin-351488",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.co.uk/jobs/companies/datacamp/ai-engineer-sales-and-marketing-london-46224",
@@ -136,7 +205,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.co.uk/jobs/companies/datacamp/ai-engineer-sales-and-marketing-london-46224",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/169475-full-stack-engineer-frontend-leaning-elevenai",
@@ -169,7 +238,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/169475-full-stack-engineer-frontend-leaning-elevenai",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/169229-fuse-ai-engineer-people-operations",
@@ -205,7 +274,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/169229-fuse-ai-engineer-people-operations",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.co.uk/jobs/companies/wizinc/expert-backend-engineer-london-394646",
@@ -242,7 +311,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.co.uk/jobs/companies/wizinc/expert-backend-engineer-london-394646",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/software-engineer-net-veenendaal-235808",
@@ -279,7 +348,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/software-engineer-net-veenendaal-235808",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/medior-software-developer-harderwijk-93148",
@@ -312,7 +381,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/medior-software-developer-harderwijk-93148",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/remote-processing-coordinator-entry-level-start-immediately-at-palate-4501614442&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0iOj2df3qPgrEBOcDq3Ea-",
@@ -348,7 +417,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/remote-processing-coordinator-entry-level-start-immediately-at-palate-4501614442&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0iOj2df3qPgrEBOcDq3Ea-",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/169599-qa-engineer-7",
@@ -384,7 +453,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/169599-qa-engineer-7",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/169664-full-stack-engineer-mid-level-product-application-team",
@@ -420,7 +489,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/169664-full-stack-engineer-mid-level-product-application-team",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.fr/jobs/companies/cesi/stage-integration-de-la-dynamique-de-lenvironnement-pour-la-cartographie-semantique-h-f-labege-465227",
@@ -453,7 +522,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.fr/jobs/companies/cesi/stage-integration-de-la-dynamique-de-lenvironnement-pour-la-cartographie-semantique-h-f-labege-465227",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.co.uk/jobs/companies/olo/remote-security-engineer-blue-team-164219",
@@ -489,7 +558,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.co.uk/jobs/companies/olo/remote-security-engineer-blue-team-164219",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://careers.datadoghq.com/detail/8443478/?gh_jid=8443478",
@@ -522,7 +591,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://careers.datadoghq.com/detail/8443478/?gh_jid=8443478",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://careers.datadoghq.com/detail/8414434/?gh_jid=8414434",
@@ -558,7 +627,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://careers.datadoghq.com/detail/8414434/?gh_jid=8414434",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/169620-sr-software-engineer-7",
@@ -594,7 +663,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/169620-sr-software-engineer-7",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-operator-junior-remote-at-torentify-4503222985&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3Cp4pjtcA6UPe93HM0yfLM",
@@ -629,7 +698,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-operator-junior-remote-at-torentify-4503222985&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3Cp4pjtcA6UPe93HM0yfLM",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://uk.linkedin.com/jobs/view/entry-level-esol-online-remote-tutor-refedu16-26-at-etefl-training-recruitment-4503224014&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0D3woHkXLDOQEIMQ8T-Rot",
@@ -665,7 +734,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://uk.linkedin.com/jobs/view/entry-level-esol-online-remote-tutor-refedu16-26-at-etefl-training-recruitment-4503224014&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0D3woHkXLDOQEIMQ8T-Rot",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/search-quality-rater-entry-level-at-solutionaid-4503210156&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1iz0Uljt69hlC8I18us_KD",
@@ -701,7 +770,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/search-quality-rater-entry-level-at-solutionaid-4503210156&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1iz0Uljt69hlC8I18us_KD",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/remote-sales-representative-training-provided-entry-level-at-the-wayland-agency-4502158742&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0WuA357kYNPjJjUGB-AMOE",
@@ -736,7 +805,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/remote-sales-representative-training-provided-entry-level-at-the-wayland-agency-4502158742&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0WuA357kYNPjJjUGB-AMOE",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/live-chat-support-agent-%25E2%2580%2594-entry-level-at-torentify-4503455011&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1SbJvO5GhgGKtSan7Pl8kW",
@@ -769,7 +838,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/live-chat-support-agent-%25E2%2580%2594-entry-level-at-torentify-4503455011&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1SbJvO5GhgGKtSan7Pl8kW",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/remote-entry-level-sales-agent-at-salesdraft-careers-4503266365&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3jNdbTlnhcauJmZxngTYRd",
@@ -804,7 +873,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/remote-entry-level-sales-agent-at-salesdraft-careers-4503266365&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3jNdbTlnhcauJmZxngTYRd",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/search-quality-rater-entry-level-at-metropolitan-and-crown-estate-agent-ltd-4503201508%3Fposition%3D34%26pageNum%3D0%26refId%3DCfio0V2WnATJs3B2Dt6x6Q%253D%253D%26trackingId%3DiPIm7VOBmE6Jp3Yk80N8Fg%253D%253D&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1qxwYH2yhTVEb0n4wujTwp",
@@ -837,7 +906,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/search-quality-rater-entry-level-at-metropolitan-and-crown-estate-agent-ltd-4503201508%3Fposition%3D34%26pageNum%3D0%26refId%3DCfio0V2WnATJs3B2Dt6x6Q%253D%253D%26trackingId%3DiPIm7VOBmE6Jp3Yk80N8Fg%253D%253D&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1qxwYH2yhTVEb0n4wujTwp",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-clerk-entry-level-remote-at-calla-lily-quilts-4503204474&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1TdBR2MdQVnZu6LjXl1KVW",
@@ -873,7 +942,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-clerk-entry-level-remote-at-calla-lily-quilts-4503204474&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1TdBR2MdQVnZu6LjXl1KVW",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-management-trainee-at-pointhaus-group-4502182712&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0ie0YNvHVxHb8cfIS5obqZ",
@@ -909,7 +978,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-management-trainee-at-pointhaus-group-4502182712&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0ie0YNvHVxHb8cfIS5obqZ",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://ca.linkedin.com/jobs/view/financial-services-representative-entry-level-training-provided-at-front-line-financial-team-zdb-4503293589&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw13k64K-7zhOcTXphEYZ3he",
@@ -942,7 +1011,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://ca.linkedin.com/jobs/view/financial-services-representative-entry-level-training-provided-at-front-line-financial-team-zdb-4503293589&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw13k64K-7zhOcTXphEYZ3he",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://uk.linkedin.com/jobs/view/entry-level-business-operations-executive-at-lawinds-4503257078&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0Fd1s6jRynasWHjRMfjxVN",
@@ -977,7 +1046,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://uk.linkedin.com/jobs/view/entry-level-business-operations-executive-at-lawinds-4503257078&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0Fd1s6jRynasWHjRMfjxVN",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-associate-attorney-remote-at-ternium-revenue-cycle-management-4502125920&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1tq7zki7rAn6oElBE5yP8Y",
@@ -1012,7 +1081,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-associate-attorney-remote-at-ternium-revenue-cycle-management-4502125920&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1tq7zki7rAn6oElBE5yP8Y",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/fully-remote-office-admin-entry-level-data-entry-at-solutionaid-4503206295&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3rcbbQ7V_vIWkQ75XZUOaI",
@@ -1048,7 +1117,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/fully-remote-office-admin-entry-level-data-entry-at-solutionaid-4503206295&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3rcbbQ7V_vIWkQ75XZUOaI",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/fully-remote-beginner-clerk-for-data-entry-at-metropolitan-and-crown-estate-agent-ltd-4503014548&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1MLcazMOwML88hW0jDfkZX",
@@ -1083,7 +1152,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/fully-remote-beginner-clerk-for-data-entry-at-metropolitan-and-crown-estate-agent-ltd-4503014548&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1MLcazMOwML88hW0jDfkZX",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-sales-representative-jn-122026-184731-at-goodwin-recruiting-4502303379&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw03zfVRatoCJzMv5anIgZCQ",
@@ -1116,7 +1185,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-sales-representative-jn-122026-184731-at-goodwin-recruiting-4502303379&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw03zfVRatoCJzMv5anIgZCQ",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.nl/jobs/companies/pluxbox-bv/web-developer-intern-hilversum-438175",
@@ -169648,10 +169717,10 @@
       "is_new": false
     }
   ],
-  "count": 4996,
+  "count": 4998,
   "keepers": 666,
-  "fresh": 4352,
-  "new_today": 32,
+  "fresh": 4354,
+  "new_today": 2,
   "apply_now": 119,
   "apply": 114,
   "consider": 125,
