@@ -1,6 +1,469 @@
 {
-  "generated": "2026-12-18",
+  "generated": "2026-12-19",
   "jobs": [
+    {
+      "url": "https://www.arbeitnow.com/jobs/companies/cow-dao/remote-junior-software-data-engineer-288655",
+      "title": "Junior Software/Data Engineer",
+      "company": "CoW DAO",
+      "location": "Remote",
+      "link": "https://www.arbeitnow.com/jobs/companies/cow-dao/remote-junior-software-data-engineer-288655",
+      "score": 70,
+      "reason": "The role is a good technical and seniority fit, but the EMEA timezone preference requires confirmation of candidate's willingness to work within +/- 5 hours CEST.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-19",
+      "source": "Arbeitnow",
+      "summary": "This is a Junior Software/Data Engineer role at CoW DAO, a fully remote position focused on building critical DeFi infrastructure. The candidate's full-stack and AI/LLM skills align well with the generalist software engineering requirements, particularly in building automations and backend systems.",
+      "date_posted": "1797630012",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "priority": "APPLY",
+      "eligible_for_rim": "true",
+      "eligibility_reason": "Geographic rules met, but timezone preference requires verification.",
+      "geographic_scope": "EMEA",
+      "remote_type": "REMOTE",
+      "seniority": "JUNIOR",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "The job prefers candidates within +/- 5 hours CEST, which needs to be confirmed with the candidate's UTC+0/+1 timezone."
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.arbeitnow.com/jobs/companies/cow-dao/remote-junior-software-data-engineer-288655",
+      "is_new": true
+    },
+    {
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8493942&gh_jid=8493942",
+      "title": "Backend Software Engineer - Response Ops (Application Experience)",
+      "company": "Elastic",
+      "location": "Spain",
+      "link": "https://jobs.elastic.co/jobs?gh_jid=8493942&gh_jid=8493942",
+      "score": 35,
+      "reason": "The candidate is geographically ineligible as the role is based in Spain, and they cannot relocate or work in that region.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-19",
+      "source": "Elastic (careers)",
+      "summary": "This role is for a Backend Software Engineer at Elastic, focusing on NodeJS and TypeScript for Alerting and Reporting tools. The candidate has relevant technical skills in Node.js and TypeScript, but the location is a hard disqualifier.",
+      "date_posted": "2026-12-18T14:51:21-05:00",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Location is Spain, which is not within the candidate's acceptable geographic scope for remote work or on-site/hybrid roles.",
+      "geographic_scope": "EUROPE",
+      "remote_type": "REMOTE",
+      "seniority": "JUNIOR",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Geographic Ineligibility"
+      ],
+      "recommended_project": "",
+      "application_url": "https://jobs.elastic.co/jobs?gh_jid=8493942&gh_jid=8493942",
+      "is_new": true
+    },
+    {
+      "url": "https://www.arbeitnow.fr/jobs/companies/makipeople/security-engineer-final-year-intern-paris-130727",
+      "title": "Security Engineer - Final year Intern",
+      "company": "MakiPeople",
+      "location": "Paris",
+      "link": "https://www.arbeitnow.fr/jobs/companies/makipeople/security-engineer-final-year-intern-paris-130727",
+      "score": 30,
+      "reason": "The candidate is not eligible due to geographic restrictions as the role requires on-site presence in Paris, France.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-19",
+      "source": "Arbeitnow",
+      "summary": "This is an internship role for a Security Engineer in Paris. The candidate is a full-stack developer with AI/LLM experience, but the role's location and focus on security engineering are not a strong match.",
+      "date_posted": "1797640815",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Geographic mismatch: Role is in Paris, France, requiring on-site presence, which is not within the candidate's acceptable locations (Casablanca/Rabat).",
+      "geographic_scope": "COUNTRY_SPECIFIC",
+      "remote_type": "ONSITE",
+      "seniority": "INTERN",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "required",
+      "gaps": [
+        "Geographic mismatch",
+        "Role focus mismatch (Security vs. Full-Stack/AI)"
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.arbeitnow.fr/jobs/companies/makipeople/security-engineer-final-year-intern-paris-130727",
+      "is_new": true
+    },
+    {
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/constructor/remote-sales-engineer-emea-439093",
+      "title": "Sales Engineer (EMEA)",
+      "company": "Constructor",
+      "location": "Remote",
+      "link": "https://www.arbeitnow.co.uk/jobs/companies/constructor/remote-sales-engineer-emea-439093",
+      "score": 25,
+      "reason": "The role is for a Sales Engineer, which is a client-facing technical consulting position and not a direct software development role. The candidate's profile is focused on hands-on development and AI/LLM product building.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-19",
+      "source": "Arbeitnow",
+      "summary": "This role is for a Sales Engineer, which requires a different skill set than the candidate's AI + Full-Stack Software Developer profile. The candidate's strengths lie in building LLM products and full-stack applications, not in technical sales consulting.",
+      "date_posted": "1797662412",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Role is Sales Engineer, not a development role, and requires significant customer-facing technical consulting experience.",
+      "geographic_scope": "EMEA",
+      "remote_type": "REMOTE",
+      "seniority": "MID",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Sales Engineering experience",
+        "Technical consulting experience"
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.arbeitnow.co.uk/jobs/companies/constructor/remote-sales-engineer-emea-439093",
+      "is_new": true
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/resend/2e0dc09e-72be-4f3f-add3-769a43537ab8",
+      "title": "Software Engineer",
+      "company": "Resend",
+      "location": "Americas",
+      "link": "https://jobs.ashbyhq.com/resend/2e0dc09e-72be-4f3f-add3-769a43537ab8",
+      "score": 25,
+      "reason": "The candidate is geographically ineligible as the role requires presence in Americas or European timezones, and the candidate cannot relocate outside of Morocco. While the technical stack has some overlap, the location is a hard constraint.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-19",
+      "source": "Resend (careers)",
+      "summary": "This role is for a Software Engineer at Resend, a fast-growing company focused on developer experience for email services. The position is fully remote, but requires candidates to be based in the Americas or European timezones. The candidate is based in Morocco and cannot relocate outside of specific regions, making them ineligible.",
+      "date_posted": "",
+      "days_since_posted": null,
+      "freshness": "",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Location mismatch: Role requires Americas or European timezones, candidate is in Morocco and cannot relocate outside of specific regions.",
+      "geographic_scope": "UNKNOWN",
+      "remote_type": "REMOTE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Geographic Ineligibility"
+      ],
+      "recommended_project": "",
+      "application_url": "https://jobs.ashbyhq.com/resend/2e0dc09e-72be-4f3f-add3-769a43537ab8",
+      "is_new": true
+    },
+    {
+      "url": "https://www.arbeitnow.nl/jobs/companies/optiverus/graduate-asic-physical-design-engineer-amsterdam-467152",
+      "title": "Graduate ASIC Physical Design Engineer",
+      "company": "Optiverus",
+      "location": "Amsterdam",
+      "link": "https://www.arbeitnow.nl/jobs/companies/optiverus/graduate-asic-physical-design-engineer-amsterdam-467152",
+      "score": 10,
+      "reason": "The candidate is geographically ineligible for this on-site role in Amsterdam and lacks the required EU work authorization. Furthermore, the role is in ASIC Physical Design, which is outside the candidate's stated technical focus and experience.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-19",
+      "source": "Arbeitnow",
+      "summary": "This role is for a Graduate ASIC Physical Design Engineer in Amsterdam. It requires on-site presence and focuses on semiconductor design, which does not align with the candidate's AI and Full-Stack development profile.",
+      "date_posted": "1797620145",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Geographic mismatch: Role is in Amsterdam, requiring EU work authorization which the candidate does not possess. Also, the role is not remote and requires on-site presence in a location outside of Cas",
+      "geographic_scope": "EUROPE",
+      "remote_type": "ONSITE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "required",
+      "gaps": [
+        "Geographic Ineligibility",
+        "Technical Mismatch"
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.arbeitnow.nl/jobs/companies/optiverus/graduate-asic-physical-design-engineer-amsterdam-467152",
+      "is_new": true
+    },
+    {
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-quist-isolatie-4503318522&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw05ucR8ZGd4rEYHj4I9teEW",
+      "title": "Entry-Level Virtual Data Entry Clerk ( Remote )",
+      "company": "Quist Isolatie — Greensboro, NC - LinkedIn",
+      "location": "Remote",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-quist-isolatie-4503318522&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw05ucR8ZGd4rEYHj4I9teEW",
+      "score": 10,
+      "reason": "This role is for a Virtual Data Entry Clerk, which does not align with the candidate's specialization in AI and Full-Stack development, and is geographically ineligible.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-19",
+      "source": "Google Alert 8",
+      "summary": "The candidate is an AI + Full-Stack Software Developer with experience in LLM applications and modern web technologies. This role is for a Data Entry Clerk, which is a significant mismatch in terms of technical skills and career focus.",
+      "date_posted": "2026-12-19T04:17:22Z",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Geographic mismatch: Role is US-based and requires US work authorization, which the candidate cannot provide.",
+      "geographic_scope": "US_ONLY",
+      "remote_type": "REMOTE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Technical skills mismatch",
+        "Geographic ineligibility"
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-quist-isolatie-4503318522&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw05ucR8ZGd4rEYHj4I9teEW",
+      "is_new": true
+    },
+    {
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://mx.linkedin.com/jobs/view/junior-full-stack-developer-at-itj-4502995081&ct=ga&cd=CAIyHGQxMDVhYmIzN2ViNmM0Mzk6Y29tOmZyOlVTOkw&usg=AOvVaw34zTIdNZmpja29rLJT83xz",
+      "title": "Junior Full Stack Developer en ITJ — Tijuana, Baja California, México - LinkedIn",
+      "company": "",
+      "location": "Remote",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://mx.linkedin.com/jobs/view/junior-full-stack-developer-at-itj-4502995081&ct=ga&cd=CAIyHGQxMDVhYmIzN2ViNmM0Mzk6Y29tOmZyOlVTOkw&usg=AOvVaw34zTIdNZmpja29rLJT83xz",
+      "score": 10,
+      "reason": "The candidate is geographically ineligible for this role, which is located in Mexico.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-19",
+      "source": "Google Alert 9",
+      "summary": "This role is for a Junior Full Stack Developer in Mexico. The candidate is based in Morocco and cannot relocate, making her ineligible.",
+      "date_posted": "2026-12-18T19:52:48Z",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Geographic mismatch: Role is in Mexico, candidate is based in Morocco and cannot relocate.",
+      "geographic_scope": "OTHER",
+      "remote_type": "REMOTE",
+      "seniority": "JUNIOR",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Geographic Ineligibility"
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://mx.linkedin.com/jobs/view/junior-full-stack-developer-at-itj-4502995081&ct=ga&cd=CAIyHGQxMDVhYmIzN2ViNmM0Mzk6Y29tOmZyOlVTOkw&usg=AOvVaw34zTIdNZmpja29rLJT83xz",
+      "is_new": true
+    },
+    {
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-storuman-energi-ab-4503324328&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3sU8bBGUyjgXWK-u5XjaqG",
+      "title": "Entry-Level Virtual Data Entry Clerk ( Remote )",
+      "company": "Storuman Energi AB - LinkedIn",
+      "location": "Remote",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-storuman-energi-ab-4503324328&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3sU8bBGUyjgXWK-u5XjaqG",
+      "score": 5,
+      "reason": "The candidate is not eligible for this role due to geographic restrictions and the requirement for US work authorization.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-19",
+      "source": "Google Alert 8",
+      "summary": "This role is for a Virtual Data Entry Clerk, which does not align with the candidate's specialization in AI and Full-Stack development. Furthermore, the location in Minnesota, United States, makes the candidate ineligible.",
+      "date_posted": "2026-12-19T05:41:40Z",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Geographic mismatch: Role is in Minnesota, United States, which requires US work authorization and is outside of the candidate's eligible regions.",
+      "geographic_scope": "US_ONLY",
+      "remote_type": "REMOTE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Technical skill mismatch",
+        "Geographic ineligibility"
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-storuman-energi-ab-4503324328&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3sU8bBGUyjgXWK-u5XjaqG",
+      "is_new": true
+    },
+    {
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-natural-line-s-r-l-4503320423&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1ExP5R7q7V-7lxej8nrwwD",
+      "title": "Entry-Level Virtual Data Entry Clerk ( Remote )",
+      "company": "Natural Line s.r.l. - LinkedIn",
+      "location": "Remote",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-natural-line-s-r-l-4503320423&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1ExP5R7q7V-7lxej8nrwwD",
+      "score": 5,
+      "reason": "This role as a Virtual Data Entry Clerk is not a technical role and does not leverage the candidate's skills in AI and full-stack development.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-19",
+      "source": "Google Alert 8",
+      "summary": "The candidate is an AI + Full-Stack Software Developer with expertise in Python, JavaScript, React, Node.js, and AI/LLM technologies. This role is for a Data Entry Clerk, which is outside of her technical domain.",
+      "date_posted": "2026-12-19T02:40:44Z",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "The role is for a Data Entry Clerk, which does not align with the candidate's specialization as an AI + Full-Stack Software Developer.",
+      "geographic_scope": "UNKNOWN",
+      "remote_type": "REMOTE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Technical skill mismatch"
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-natural-line-s-r-l-4503320423&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1ExP5R7q7V-7lxej8nrwwD",
+      "is_new": true
+    },
+    {
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-ucme-4503324324&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw13y6vMfGHDIzEcBcFbNqv2",
+      "title": "Entry-Level Virtual Data Entry Clerk ( Remote )",
+      "company": "UCME — Tennessee, United States | LinkedIn Jobs",
+      "location": "Remote",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-ucme-4503324324&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw13y6vMfGHDIzEcBcFbNqv2",
+      "score": 5,
+      "reason": "This role is for a Data Entry Clerk and does not align with the candidate's AI and Full-Stack Software Developer profile, nor does it meet the geographic requirements.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-19",
+      "source": "Google Alert 8",
+      "summary": "The candidate is an AI + Full-Stack Software Developer seeking junior roles. This position is for a Virtual Data Entry Clerk, which is a significant mismatch in terms of technical skills and career focus. Additionally, the role is based in the United States, which is outside the candidate's eligible geographic scope.",
+      "date_posted": "2026-12-19T02:38:54Z",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Geographic and role mismatch",
+      "geographic_scope": "US_ONLY",
+      "remote_type": "REMOTE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Technical skills mismatch",
+        "Geographic ineligibility"
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-ucme-4503324324&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw13y6vMfGHDIzEcBcFbNqv2",
+      "is_new": true
+    },
+    {
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-remote-data-entry-clerk-full-time-at-uab-zemes-pletra-4503319513&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2eXZIED0CgaANH1PlaBE0A",
+      "title": "Entry-Level Remote Data Entry Clerk (Full-Time)",
+      "company": "UAB Zemes pletra - LinkedIn",
+      "location": "Remote",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-remote-data-entry-clerk-full-time-at-uab-zemes-pletra-4503319513&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2eXZIED0CgaANH1PlaBE0A",
+      "score": 5,
+      "reason": "This role is for a Data Entry Clerk and is geographically ineligible as it requires US work authorization.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-19",
+      "source": "Google Alert 8",
+      "summary": "The candidate is an AI + Full-Stack Software Developer seeking junior developer roles. This position is for a Data Entry Clerk and is not a technical fit.",
+      "date_posted": "2026-12-19T02:37:28Z",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Role is for Data Entry Clerk, not a developer role, and requires US work authorization.",
+      "geographic_scope": "US_ONLY",
+      "remote_type": "REMOTE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Technical skills mismatch",
+        "Geographic ineligibility"
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-remote-data-entry-clerk-full-time-at-uab-zemes-pletra-4503319513&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2eXZIED0CgaANH1PlaBE0A",
+      "is_new": true
+    },
+    {
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-uab-zemes-pletra-4503311813&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0IHO4i2u7FqP3rKuL1XxMT",
+      "title": "Entry-Level Virtual Data Entry Clerk ( Remote )",
+      "company": "UAB Zemes pletra — Seattle, WA - LinkedIn",
+      "location": "Remote",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-uab-zemes-pletra-4503311813&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0IHO4i2u7FqP3rKuL1XxMT",
+      "score": 5,
+      "reason": "The role is for a Data Entry Clerk, which does not align with the candidate's technical skills or career aspirations as an AI + Full-Stack Software Developer.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-19",
+      "source": "Google Alert 8",
+      "summary": "This role is for a Virtual Data Entry Clerk, which is not a technical position. The candidate is an AI + Full-Stack Software Developer with strong programming and AI/LLM skills.",
+      "date_posted": "2026-12-19T02:31:38Z",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Location mismatch: Role is in Seattle, WA, USA, which is outside the candidate's acceptable geographic scope and requires US work authorization.",
+      "geographic_scope": "US_ONLY",
+      "remote_type": "REMOTE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Technical skills mismatch",
+        "Geographic ineligibility"
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-uab-zemes-pletra-4503311813&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0IHO4i2u7FqP3rKuL1XxMT",
+      "is_new": true
+    },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/group24-ag/automation-engineer-dusseldorf-460298",
       "title": "Automation Engineer (m/w/d)",
@@ -32,7 +495,7 @@
       "gaps": [],
       "recommended_project": "HR-Genius",
       "application_url": "https://www.arbeitnow.com/jobs/companies/group24-ag/automation-engineer-dusseldorf-460298",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/169715-software-engineering-internship-remote-vehicle-assistance-rva",
@@ -67,7 +530,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/169715-software-engineering-internship-remote-vehicle-assistance-rva",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/162979-platform-engineer-compute",
@@ -103,7 +566,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/162979-platform-engineer-compute",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.fr/jobs/companies/mobiapps/developpeur-nodejs-full-stack-h-f-nantes-263521",
@@ -138,7 +601,7 @@
       ],
       "recommended_project": "Cupid",
       "application_url": "https://www.arbeitnow.fr/jobs/companies/mobiapps/developpeur-nodejs-full-stack-h-f-nantes-263521",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/neonto/junior-data-engineer-consultant-cologne-351592",
@@ -171,7 +634,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.com/jobs/companies/neonto/junior-data-engineer-consultant-cologne-351592",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.fr/jobs/companies/artefact/software-engineer-9th-arrondissement-of-paris-75009-paris-109233",
@@ -204,7 +667,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.fr/jobs/companies/artefact/software-engineer-9th-arrondissement-of-paris-75009-paris-109233",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.fr/jobs/companies/scoreplay/junior-forward-deployed-engineer-paris-77284",
@@ -237,7 +700,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.fr/jobs/companies/scoreplay/junior-forward-deployed-engineer-paris-77284",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/169734-associate-backend-engineer",
@@ -272,7 +735,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/169734-associate-backend-engineer",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/rivianvwtech/devxp-intern-april-september-2027-berlin-8244",
@@ -308,7 +771,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.com/jobs/companies/rivianvwtech/devxp-intern-april-september-2027-berlin-8244",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/software-engineer-core-platform-paris-396116",
@@ -341,7 +804,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/software-engineer-core-platform-paris-396116",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.fr/jobs/companies/cesi/stage-recherche-realite-etendue-xr-h-f-saint-etienne-du-rouvray-366228",
@@ -374,7 +837,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.fr/jobs/companies/cesi/stage-recherche-realite-etendue-xr-h-f-saint-etienne-du-rouvray-366228",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.nl/jobs/companies/databricks/forward-deployed-engineer-full-stack-amsterdam-488717",
@@ -410,7 +873,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.nl/jobs/companies/databricks/forward-deployed-engineer-full-stack-amsterdam-488717",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.fr/jobs/companies/scoreplay/forward-deployed-engineer-intern-paris-318771",
@@ -445,7 +908,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.fr/jobs/companies/scoreplay/forward-deployed-engineer-intern-paris-318771",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/rivianvwtech/software-integration-engineering-intern-april-2027-september-2027-berlin-407593",
@@ -478,7 +941,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.com/jobs/companies/rivianvwtech/software-integration-engineering-intern-april-2027-september-2027-berlin-407593",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.ch/jobs/companies/jobgether/analista-programador-a-full-stack-java-angular-switzerland-285088",
@@ -511,7 +974,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.ch/jobs/companies/jobgether/analista-programador-a-full-stack-java-angular-switzerland-285088",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://himalayas.app/companies/crash-champions/jobs/sr-software-developer?utm_source=api",
@@ -547,7 +1010,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://himalayas.app/companies/crash-champions/jobs/sr-software-developer?utm_source=api",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.nl/jobs/companies/davinciderivatives/graduate-trading-investigations-analyst-amsterdam-27256",
@@ -583,7 +1046,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.nl/jobs/companies/davinciderivatives/graduate-trading-investigations-analyst-amsterdam-27256",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/rivianvwtech/factory-software-integration-engineering-intern-april-september-2027-berlin-279845",
@@ -618,7 +1081,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.com/jobs/companies/rivianvwtech/factory-software-integration-engineering-intern-april-september-2027-berlin-279845",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-lelivrescolaire-fr-4503914770%3Fposition%3D21%26pageNum%3D0%26refId%3DEkPBZrDIjWQxfuUnbGmRag%253D%253D%26trackingId%3DnIFjvqjeJgpvnhd4E9XWNw%253D%253D&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1Z7yKAvcOrcnTycLhD8Hra",
@@ -654,7 +1117,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-lelivrescolaire-fr-4503914770%3Fposition%3D21%26pageNum%3D0%26refId%3DEkPBZrDIjWQxfuUnbGmRag%253D%253D%26trackingId%3DnIFjvqjeJgpvnhd4E9XWNw%253D%253D&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1Z7yKAvcOrcnTycLhD8Hra",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/remote-processing-coordinator-entry-level-start-immediately-at-ram-narain-sahu-group-4502025700&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3ipbM5hXXdMOIym_gZV-sC",
@@ -689,7 +1152,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/remote-processing-coordinator-entry-level-start-immediately-at-ram-narain-sahu-group-4502025700&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3ipbM5hXXdMOIym_gZV-sC",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/169677-sr-software-integration-engineer",
@@ -725,7 +1188,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/169677-sr-software-integration-engineer",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-management-trainee-remote-at-marketing-investments-enterprise-4502905977&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1l1PBXBMHLjufhSl4H1sQp",
@@ -761,7 +1224,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-management-trainee-remote-at-marketing-investments-enterprise-4502905977&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1l1PBXBMHLjufhSl4H1sQp",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.co.uk/jobs/companies/optiverus/graduate-asic-physical-design-engineer-london-424212",
@@ -798,7 +1261,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.co.uk/jobs/companies/optiverus/graduate-asic-physical-design-engineer-london-424212",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.fr/jobs/companies/artefactlinkedin/stage-software-engineer-paris-9th-arrondissement-of-paris-75009-paris-116926",
@@ -834,7 +1297,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.fr/jobs/companies/artefactlinkedin/stage-software-engineer-paris-9th-arrondissement-of-paris-75009-paris-116926",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-financial-services-representative-at-heartcentrix-solutions-4501695801&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2vGmepjDMBoYk9GWY-StFN",
@@ -870,7 +1333,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-financial-services-representative-at-heartcentrix-solutions-4501695801&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2vGmepjDMBoYk9GWY-StFN",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-shadowobjects-llc-4502949471&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw251fR-CYGD5mHLs49VzMFi",
@@ -906,7 +1369,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-shadowobjects-llc-4502949471&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw251fR-CYGD5mHLs49VzMFi",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-sales-fundraising-associate-%25E2%2580%2593-paid-training-provided-at-the-crown-and-palm-group-4503768675&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1BGyYQuVNko9ZEQwaiVK7_",
@@ -942,7 +1405,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-sales-fundraising-associate-%25E2%2580%2593-paid-training-provided-at-the-crown-and-palm-group-4503768675&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1BGyYQuVNko9ZEQwaiVK7_",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.nl/jobs/companies/optiverus/graduate-asic-front-end-design-engineer-amsterdam-368147",
@@ -978,7 +1441,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.nl/jobs/companies/optiverus/graduate-asic-front-end-design-engineer-amsterdam-368147",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.fr/jobs/companies/alma/software-frontend-engineer-payment-lifecycle-paris-or-full-remote-france-216450",
@@ -170627,13 +171090,13 @@
       "is_new": false
     }
   ],
-  "count": 5024,
-  "keepers": 668,
-  "fresh": 4380,
-  "new_today": 28,
+  "count": 5037,
+  "keepers": 669,
+  "fresh": 4392,
+  "new_today": 13,
   "apply_now": 120,
-  "apply": 114,
+  "apply": 115,
   "consider": 127,
   "morocco": 53,
-  "eligible": 350
+  "eligible": 351
 }
