@@ -1,6 +1,147 @@
 {
-  "generated": "2026-12-19",
+  "generated": "2026-12-20",
   "jobs": [
+    {
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8501880&gh_jid=8501880",
+      "title": "Backend Software Engineer - Response Ops (Application Experience)",
+      "company": "Elastic",
+      "location": "Portugal",
+      "link": "https://jobs.elastic.co/jobs?gh_jid=8501880&gh_jid=8501880",
+      "score": 30,
+      "reason": "The job is located in Portugal, which is not an acceptable location for the candidate's remote work preferences.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-20",
+      "source": "Elastic (careers)",
+      "summary": "This role is for a Backend Software Engineer at Elastic, focusing on NodeJS and TypeScript. While the technical stack has some overlap, the primary disqualifier is the geographic location.",
+      "date_posted": "2026-12-18T14:51:23-05:00",
+      "days_since_posted": 1,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Location is Portugal, which is outside of the candidate's acceptable geographic scope for remote work.",
+      "geographic_scope": "EUROPE",
+      "remote_type": "REMOTE",
+      "seniority": "JUNIOR",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Geographic Ineligibility"
+      ],
+      "recommended_project": "",
+      "application_url": "https://jobs.elastic.co/jobs?gh_jid=8501880&gh_jid=8501880",
+      "is_new": true
+    },
+    {
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-redwood-claims-group-4503370714&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3_6iudjppxrfIetoTHHtvw",
+      "title": "Entry-Level Virtual Data Entry Clerk ( Remote )",
+      "company": "Redwood Claims Group - LinkedIn",
+      "location": "Remote",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-redwood-claims-group-4503370714&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3_6iudjppxrfIetoTHHtvw",
+      "score": 5,
+      "reason": "The candidate is not eligible for this role due to geographic restrictions, as it is based in the United States and requires US work authorization.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-20",
+      "source": "Google Alert 8",
+      "summary": "This role is for a Virtual Data Entry Clerk, which does not align with the candidate's specialization in AI and Full-Stack Software Development. The geographic requirements also make the candidate ineligible.",
+      "date_posted": "2026-12-19T16:13:02Z",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Geographic mismatch: Role is in the United States, and the candidate cannot relocate or work in the US.",
+      "geographic_scope": "US_ONLY",
+      "remote_type": "REMOTE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [],
+      "recommended_project": "",
+      "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-redwood-claims-group-4503370714&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3_6iudjppxrfIetoTHHtvw",
+      "is_new": true
+    },
+    {
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-part-time-remote-at-cedarridge-receivables-4503379253&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2HcEeM5MFBbywgWtokMQkS",
+      "title": "Entry-Level Data Entry Clerk (Part-Time) Remote",
+      "company": "Cedarridge Receivables - LinkedIn",
+      "location": "Remote",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-part-time-remote-at-cedarridge-receivables-4503379253&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2HcEeM5MFBbywgWtokMQkS",
+      "score": 5,
+      "reason": "This role is for a Data Entry Clerk in the United States, which is geographically ineligible for the candidate. Furthermore, the role does not align with the candidate's technical skills or career aspirations as an AI + Full-Stack Software Developer.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-20",
+      "source": "Google Alert 8",
+      "summary": "The candidate is an AI + Full-Stack Software Developer seeking junior/entry-level roles. This position is for a Data Entry Clerk in the United States, which is outside the candidate's geographic eligibility and technical focus.",
+      "date_posted": "2026-12-19T16:12:25Z",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Geographic mismatch: Role is for the United States, and the candidate cannot relocate or work in the US.",
+      "geographic_scope": "US_ONLY",
+      "remote_type": "REMOTE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Geographic Ineligibility",
+        "Technical Skill Mismatch"
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-part-time-remote-at-cedarridge-receivables-4503379253&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2HcEeM5MFBbywgWtokMQkS",
+      "is_new": true
+    },
+    {
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-fernleigh-operations-4503381110&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1VoJ35MZjzBHhdwEF3x0wc",
+      "title": "Entry-Level Virtual Data Entry Clerk ( Remote )",
+      "company": "Fernleigh Operations - LinkedIn",
+      "location": "Remote",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-fernleigh-operations-4503381110&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1VoJ35MZjzBHhdwEF3x0wc",
+      "score": 5,
+      "reason": "This role is for a Virtual Data Entry Clerk and does not align with the candidate's technical skills or career aspirations as an AI + Full-Stack Software Developer.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-20",
+      "source": "Google Alert 8",
+      "summary": "This role is for a Virtual Data Entry Clerk, which is a significant mismatch for an AI + Full-Stack Software Developer. The candidate's skills and project experience are not relevant to data entry tasks.",
+      "date_posted": "2026-12-19T16:10:13Z",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "The job requires US work authorization and is located in the United States, which is outside the candidate's geographic eligibility.",
+      "geographic_scope": "US_ONLY",
+      "remote_type": "REMOTE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Technical skills mismatch",
+        "Career path mismatch",
+        "Geographic ineligibility (US work authorization required)"
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-fernleigh-operations-4503381110&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1VoJ35MZjzBHhdwEF3x0wc",
+      "is_new": true
+    },
     {
       "url": "https://jobspresso.co/job/junior-mid-full-stack-software-engineer-black-canyon-consulting/",
       "title": "Junior/Mid Full Stack Software Engineer",
@@ -32,7 +173,7 @@
       "gaps": [],
       "recommended_project": "Nexus AI",
       "application_url": "https://jobspresso.co/job/junior-mid-full-stack-software-engineer-black-canyon-consulting/",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/cow-dao/remote-junior-software-data-engineer-288655",
@@ -67,7 +208,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.com/jobs/companies/cow-dao/remote-junior-software-data-engineer-288655",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobs.elastic.co/jobs?gh_jid=8493942&gh_jid=8493942",
@@ -102,7 +243,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobs.elastic.co/jobs?gh_jid=8493942&gh_jid=8493942",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://in.linkedin.com/jobs/view/front-end-developer-intern-web-development-remote-entry-level-at-medinex-workforce-4503367581&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2NgLnGhWcbnRFHvNJ_D0X1",
@@ -137,7 +278,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://in.linkedin.com/jobs/view/front-end-developer-intern-web-development-remote-entry-level-at-medinex-workforce-4503367581&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2NgLnGhWcbnRFHvNJ_D0X1",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.fr/jobs/companies/makipeople/security-engineer-final-year-intern-paris-130727",
@@ -173,7 +314,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.fr/jobs/companies/makipeople/security-engineer-final-year-intern-paris-130727",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/170012-frontend-software-engineer-4",
@@ -208,7 +349,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/170012-frontend-software-engineer-4",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.co.uk/jobs/companies/constructor/remote-sales-engineer-emea-439093",
@@ -244,7 +385,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.co.uk/jobs/companies/constructor/remote-sales-engineer-emea-439093",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobs.ashbyhq.com/resend/2e0dc09e-72be-4f3f-add3-769a43537ab8",
@@ -279,7 +420,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobs.ashbyhq.com/resend/2e0dc09e-72be-4f3f-add3-769a43537ab8",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.nl/jobs/companies/optiverus/graduate-asic-physical-design-engineer-amsterdam-467152",
@@ -315,7 +456,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.nl/jobs/companies/optiverus/graduate-asic-physical-design-engineer-amsterdam-467152",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-quist-isolatie-4503318522&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw05ucR8ZGd4rEYHj4I9teEW",
@@ -351,7 +492,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-quist-isolatie-4503318522&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw05ucR8ZGd4rEYHj4I9teEW",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://mx.linkedin.com/jobs/view/junior-full-stack-developer-at-itj-4502995081&ct=ga&cd=CAIyHGQxMDVhYmIzN2ViNmM0Mzk6Y29tOmZyOlVTOkw&usg=AOvVaw34zTIdNZmpja29rLJT83xz",
@@ -386,7 +527,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://mx.linkedin.com/jobs/view/junior-full-stack-developer-at-itj-4502995081&ct=ga&cd=CAIyHGQxMDVhYmIzN2ViNmM0Mzk6Y29tOmZyOlVTOkw&usg=AOvVaw34zTIdNZmpja29rLJT83xz",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-remote-data-entry-clerk-full-time-at-delphi-forums-4504354591&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2-9R7-Gv5h3FWn4x7N4lpU",
@@ -422,7 +563,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-remote-data-entry-clerk-full-time-at-delphi-forums-4504354591&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2-9R7-Gv5h3FWn4x7N4lpU",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-storuman-energi-ab-4503324328&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3sU8bBGUyjgXWK-u5XjaqG",
@@ -458,7 +599,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-storuman-energi-ab-4503324328&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3sU8bBGUyjgXWK-u5XjaqG",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-natural-line-s-r-l-4503320423&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1ExP5R7q7V-7lxej8nrwwD",
@@ -493,7 +634,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-natural-line-s-r-l-4503320423&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1ExP5R7q7V-7lxej8nrwwD",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-ucme-4503324324&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw13y6vMfGHDIzEcBcFbNqv2",
@@ -529,7 +670,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-ucme-4503324324&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw13y6vMfGHDIzEcBcFbNqv2",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-remote-data-entry-clerk-full-time-at-uab-zemes-pletra-4503319513&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2eXZIED0CgaANH1PlaBE0A",
@@ -565,7 +706,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-remote-data-entry-clerk-full-time-at-uab-zemes-pletra-4503319513&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2eXZIED0CgaANH1PlaBE0A",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-uab-zemes-pletra-4503311813&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0IHO4i2u7FqP3rKuL1XxMT",
@@ -601,7 +742,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-uab-zemes-pletra-4503311813&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0IHO4i2u7FqP3rKuL1XxMT",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-remote-data-entry-clerk-full-time-at-fernleigh-operations-4503372554&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1X48d3X2FuJ-k074BzyypN",
@@ -637,7 +778,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-remote-data-entry-clerk-full-time-at-fernleigh-operations-4503372554&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1X48d3X2FuJ-k074BzyypN",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-remote-data-entry-clerk-full-time-at-quayline-bookkeeping-4503370732&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2HjFn4CrGbVmq_86yjbkv_",
@@ -673,7 +814,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-remote-data-entry-clerk-full-time-at-quayline-bookkeeping-4503370732&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2HjFn4CrGbVmq_86yjbkv_",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-kestrelpoint-billing-group-4503381112&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2Pm1NkMv3YsIyhuMcuTNWx",
@@ -709,7 +850,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-kestrelpoint-billing-group-4503381112&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2Pm1NkMv3YsIyhuMcuTNWx",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-halden-hr-solutions-4503378290&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2Oag6xV2oW5CdbkFviFaR_",
@@ -742,7 +883,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-halden-hr-solutions-4503378290&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2Oag6xV2oW5CdbkFviFaR_",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-remote-data-entry-clerk-full-time-at-brindlewood-accounting-group-4503384105&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2i3EVa6mcpl6Ntwp5IglxD",
@@ -778,7 +919,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-remote-data-entry-clerk-full-time-at-brindlewood-accounting-group-4503384105&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2i3EVa6mcpl6Ntwp5IglxD",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/group24-ag/automation-engineer-dusseldorf-460298",
@@ -171406,10 +171547,10 @@
       "is_new": false
     }
   ],
-  "count": 5046,
+  "count": 5050,
   "keepers": 670,
-  "fresh": 4401,
-  "new_today": 22,
+  "fresh": 4405,
+  "new_today": 4,
   "apply_now": 120,
   "apply": 116,
   "consider": 127,
