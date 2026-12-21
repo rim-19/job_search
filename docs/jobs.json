@@ -1,6 +1,74 @@
 {
-  "generated": "2026-12-20",
+  "generated": "2026-12-21",
   "jobs": [
+    {
+      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-stage-de-fin-detudes-paris-secteur-public-theodo-govtech-152467",
+      "title": "Software Engineer Fullstack - Stage de fin d'études Paris - Secteur Public - Theodo GovTech",
+      "company": "Theodo",
+      "location": "Paris",
+      "link": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-stage-de-fin-detudes-paris-secteur-public-theodo-govtech-152467",
+      "score": 20,
+      "reason": "The job is located in Paris, France, which is outside the candidate's geographic constraints as they cannot relocate and require on-site/hybrid roles only in Casablanca or Rabat. The role also likely requires EU work authorization.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-21",
+      "source": "Arbeitnow",
+      "summary": "This is an internship (Stage de fin d'études) in Paris, France, at Theodo GovTech. The role involves working on digital products for the public sector within a tech community of software engineers, tech leads, and product managers.",
+      "date_posted": "1797800866",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Location is Paris, France. Candidate cannot relocate and requires on-site/hybrid roles only in Casablanca or Rabat. This role requires EU work authorization and residency.",
+      "geographic_scope": "EUROPE",
+      "remote_type": "ONSITE",
+      "seniority": "INTERN",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [],
+      "recommended_project": "",
+      "application_url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-stage-de-fin-detudes-paris-secteur-public-theodo-govtech-152467",
+      "is_new": true
+    },
+    {
+      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-cdi-paris-theodo-extend-291412",
+      "title": "Software Engineer Fullstack - CDI Paris - Theodo Extend",
+      "company": "Theodo",
+      "location": "Paris",
+      "link": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-cdi-paris-theodo-extend-291412",
+      "score": 15,
+      "reason": "The candidate is not eligible due to the on-site requirement in Paris, France, and the role does not align with her preferred remote work options.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-21",
+      "source": "Arbeitnow",
+      "summary": "This is an on-site Software Engineer role in Paris, France, with Theodo Extend. It focuses on building digital products for innovative companies, requiring collaboration within project teams. The candidate is not eligible due to the location requirement.",
+      "date_posted": "1797800866",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "The job requires on-site presence in Paris, France, which is outside the candidate's geographic constraints.",
+      "geographic_scope": "COUNTRY_SPECIFIC",
+      "remote_type": "ONSITE",
+      "seniority": "JUNIOR",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "On-site requirement in Paris, France."
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-cdi-paris-theodo-extend-291412",
+      "is_new": true
+    },
     {
       "url": "https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-ruby-ai-engineering-ai-catalog?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
       "title": "Backend Engineer (Ruby), AI Engineering: AI Catalog",
@@ -35,7 +103,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-ruby-ai-engineering-ai-catalog?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobspresso.co/job/intern-software-engineer-agent-platform-rescale/",
@@ -70,7 +138,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobspresso.co/job/intern-software-engineer-agent-platform-rescale/",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.co.uk/jobs/companies/elastic/software-engineer-ii-kibana-platform-security-439503",
@@ -105,7 +173,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.co.uk/jobs/companies/elastic/software-engineer-ii-kibana-platform-security-439503",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-stage-de-fin-detudes-paris-theodo-healthtech-85554",
@@ -138,7 +206,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-stage-de-fin-detudes-paris-theodo-healthtech-85554",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobs.elastic.co/jobs?gh_jid=8501880&gh_jid=8501880",
@@ -173,7 +241,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobs.elastic.co/jobs?gh_jid=8501880&gh_jid=8501880",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-stage-de-fin-detudes-paris-theodo-fintech-441171",
@@ -206,7 +274,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-stage-de-fin-detudes-paris-theodo-fintech-441171",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-stage-de-fin-detudes-paris-theodo-203668",
@@ -239,7 +307,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-stage-de-fin-detudes-paris-theodo-203668",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://himalayas.app/companies/usa-the-nature-conservancy/jobs/sr-application-development-and-support-engineer?utm_source=api",
@@ -275,7 +343,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://himalayas.app/companies/usa-the-nature-conservancy/jobs/sr-application-development-and-support-engineer?utm_source=api",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/lio/talent-people-strategy-internship-all-genders-munich-49549",
@@ -311,7 +379,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.com/jobs/companies/lio/talent-people-strategy-internship-all-genders-munich-49549",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-specialist-entry-level-remote-at-uab-zemes-pletra-4504351762&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2jo9pT9rQzbfg_BUgaSBOB",
@@ -347,7 +415,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-specialist-entry-level-remote-at-uab-zemes-pletra-4504351762&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2jo9pT9rQzbfg_BUgaSBOB",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-clerk-fully-remote-entry-level-at-elmworth-insurance-services-4503376410&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3cB9SP5BHnER3xQW9B-sa6",
@@ -383,7 +451,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-clerk-fully-remote-entry-level-at-elmworth-insurance-services-4503376410&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3cB9SP5BHnER3xQW9B-sa6",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.co.uk/jobs/companies/juro/ai-engineer-london-28767",
@@ -418,7 +486,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.co.uk/jobs/companies/juro/ai-engineer-london-28767",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/170144-actuarial-associate-uk-10",
@@ -455,7 +523,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/170144-actuarial-associate-uk-10",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-stage-de-fin-detudes-paris-theodo-retail-228393",
@@ -488,7 +556,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-stage-de-fin-detudes-paris-theodo-retail-228393",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-redwood-claims-group-4503370714&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3_6iudjppxrfIetoTHHtvw",
@@ -521,7 +589,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-redwood-claims-group-4503370714&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3_6iudjppxrfIetoTHHtvw",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-part-time-remote-at-cedarridge-receivables-4503379253&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2HcEeM5MFBbywgWtokMQkS",
@@ -557,7 +625,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-part-time-remote-at-cedarridge-receivables-4503379253&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2HcEeM5MFBbywgWtokMQkS",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-fernleigh-operations-4503381110&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1VoJ35MZjzBHhdwEF3x0wc",
@@ -594,7 +662,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-fernleigh-operations-4503381110&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1VoJ35MZjzBHhdwEF3x0wc",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-palemark-payroll-partners-4504379875&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1xerRvGJ38EQfVH1kCgLpr",
@@ -630,7 +698,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-palemark-payroll-partners-4504379875&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1xerRvGJ38EQfVH1kCgLpr",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-remote-data-entry-clerk-full-time-at-stoneholt-financial-group-4503370737&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3jgI_d16Bc-S2uvouLsAOw",
@@ -666,7 +734,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-remote-data-entry-clerk-full-time-at-stoneholt-financial-group-4503370737&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3jgI_d16Bc-S2uvouLsAOw",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-pinecrest-client-partners-4503373581&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3H6GLa-Yums97AGrNZH84B",
@@ -702,7 +770,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-pinecrest-client-partners-4503373581&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3H6GLa-Yums97AGrNZH84B",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-brightfield-billing-solutions-4503381109&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3e7rBVh3OGIuk9cIO4lMxc",
@@ -737,7 +805,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-brightfield-billing-solutions-4503381109&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3e7rBVh3OGIuk9cIO4lMxc",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-baycroft-receivables-4503387018&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw19SOdYQD2AWLiERjUCQsXz",
@@ -773,7 +841,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-baycroft-receivables-4503387018&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw19SOdYQD2AWLiERjUCQsXz",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-remote-sales-no-experience-needed-position-at-mansfield-agency-4504381272%3Fposition%3D55%26pageNum%3D0%26refId%3DZZ6ZDwzONnM43N582cptlw%253D%253D%26trackingId%3DbiXLbtU6mFJBHwywPgKAjA%253D%253D&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3mPoXKOiTdvgEbbtmHz92d",
@@ -809,7 +877,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-remote-sales-no-experience-needed-position-at-mansfield-agency-4504381272%3Fposition%3D55%26pageNum%3D0%26refId%3DZZ6ZDwzONnM43N582cptlw%253D%253D%26trackingId%3DbiXLbtU6mFJBHwywPgKAjA%253D%253D&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3mPoXKOiTdvgEbbtmHz92d",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-part-time-sales-representative-at-vector-marketing-4502809120&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3L5rHDz3WJI25bAxnmLh6G",
@@ -842,7 +910,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-part-time-sales-representative-at-vector-marketing-4502809120&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3L5rHDz3WJI25bAxnmLh6G",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-remote-data-entry-clerk-full-time-at-elmworth-insurance-services-4503399238&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2joRYctdu4F7Yq_HkabFE6",
@@ -877,7 +945,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-remote-data-entry-clerk-full-time-at-elmworth-insurance-services-4503399238&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2joRYctdu4F7Yq_HkabFE6",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://weworkremotely.com/remote-jobs/okx-associate-general-counsel?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
@@ -910,7 +978,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://weworkremotely.com/remote-jobs/okx-associate-general-counsel?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobspresso.co/job/junior-mid-full-stack-software-engineer-black-canyon-consulting/",
@@ -172317,10 +172385,10 @@
       "is_new": false
     }
   ],
-  "count": 5072,
+  "count": 5074,
   "keepers": 671,
-  "fresh": 4425,
-  "new_today": 26,
+  "fresh": 4427,
+  "new_today": 2,
   "apply_now": 120,
   "apply": 116,
   "consider": 128,
