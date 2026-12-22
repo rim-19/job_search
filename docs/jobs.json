@@ -1,6 +1,147 @@
 {
-  "generated": "2026-12-21",
+  "generated": "2026-12-22",
   "jobs": [
+    {
+      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/frontend-engineer-gilching-367220",
+      "title": "Frontend Engineer (m/f/d)",
+      "company": "Quantum-Systems GmbH",
+      "location": "Gilching, Bayern, Germany",
+      "link": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/frontend-engineer-gilching-367220",
+      "score": 40,
+      "reason": "The role is located in Germany and is described as on-site, making the candidate geographically ineligible. While the technical skills are a partial match, the location and remote work constraints are the primary disqualifiers.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-22",
+      "source": "Arbeitnow",
+      "summary": "This is an on-site Frontend Engineer role in Germany. The candidate's technical skills in frontend technologies like React and Next.js are relevant, but the geographic location and on-site requirement make them ineligible.",
+      "date_posted": "1797910295",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Geographic location (Germany) and potential work authorization requirements are not met.",
+      "geographic_scope": "COUNTRY_SPECIFIC",
+      "remote_type": "ONSITE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Geographic ineligibility (Germany, on-site)"
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/frontend-engineer-gilching-367220",
+      "is_new": true
+    },
+    {
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-assistant-entry-level-remote-at-torentify-4504890127&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw22iIsuQek8PVPka7IrvhZu",
+      "title": "Data Entry Assistant - Entry Level / Remote",
+      "company": "Torentify — United States | LinkedIn Jobs",
+      "location": "Remote",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-assistant-entry-level-remote-at-torentify-4504890127&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw22iIsuQek8PVPka7IrvhZu",
+      "score": 10,
+      "reason": "The job title and description for 'Data Entry Assistant' do not align with the candidate's profile as an AI + Full-Stack Software Developer. The technical skills and experience required for this role are significantly different from the candidate's expertise.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-22",
+      "source": "Google Alert 8",
+      "summary": "This role is for a Data Entry Assistant, requiring basic data handling and adherence to security protocols. The candidate is an AI + Full-Stack Software Developer with expertise in Python, JavaScript, React, Node.js, and AI/LLM technologies.",
+      "date_posted": "2026-12-21T20:21:10Z",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "The role is for a Data Entry Assistant, which does not align with the candidate's specialization as an AI + Full-Stack Software Developer. The technical requirements and responsibilities are not a mat",
+      "geographic_scope": "UNKNOWN",
+      "remote_type": "REMOTE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Technical mismatch"
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-assistant-entry-level-remote-at-torentify-4504890127&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw22iIsuQek8PVPka7IrvhZu",
+      "is_new": true
+    },
+    {
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-fourteenfish-ltd-4504403569&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3UkxhD3MxMNkNbYTJS0mTa",
+      "title": "Entry-Level Virtual Data Entry Clerk ( Remote )",
+      "company": "FourteenFish Ltd - LinkedIn",
+      "location": "Remote",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-fourteenfish-ltd-4504403569&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3UkxhD3MxMNkNbYTJS0mTa",
+      "score": 5,
+      "reason": "This role is for a Virtual Data Entry Clerk, which does not align with the candidate's specialization in AI and Full-Stack development. Furthermore, the role is located in the United States, making the candidate geographically ineligible.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-22",
+      "source": "Google Alert 8",
+      "summary": "The candidate is an AI + Full-Stack Software Developer with experience in building LLM products and modern full-stack applications. This role is for a Virtual Data Entry Clerk and is located in the United States, making it a poor technical and geographic fit.",
+      "date_posted": "2026-12-22T03:51:53Z",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Geographic mismatch: Role is in the United States and requires US work authorization, which the candidate does not have.",
+      "geographic_scope": "US_ONLY",
+      "remote_type": "REMOTE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Technical skills mismatch",
+        "Geographic ineligibility"
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-fourteenfish-ltd-4504403569&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3UkxhD3MxMNkNbYTJS0mTa",
+      "is_new": true
+    },
+    {
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-remote-data-entry-clerk-full-time-at-serra-ciments-4505118982&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw16uCzRPGVBCLa6DbN9NJKs",
+      "title": "Entry-Level Remote Data Entry Clerk (Full-Time)",
+      "company": "Serra Ciments - LinkedIn",
+      "location": "Remote",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-remote-data-entry-clerk-full-time-at-serra-ciments-4505118982&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw16uCzRPGVBCLa6DbN9NJKs",
+      "score": 5,
+      "reason": "This role is for a Data Entry Clerk and is geographically restricted to the United States, making the candidate ineligible.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-22",
+      "source": "Google Alert 8",
+      "summary": "The candidate is an AI + Full-Stack Software Developer with a strong technical background in AI/LLM and full-stack development. This role is for a Data Entry Clerk and is located in the United States, which is outside the candidate's geographic constraints.",
+      "date_posted": "2026-12-22T02:30:13Z",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Geographic mismatch: Role requires US location and authorization, candidate is in Morocco and cannot relocate or obtain US work authorization.",
+      "geographic_scope": "US_ONLY",
+      "remote_type": "REMOTE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Role is not technical and geographically restricted."
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-remote-data-entry-clerk-full-time-at-serra-ciments-4505118982&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw16uCzRPGVBCLa6DbN9NJKs",
+      "is_new": true
+    },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/notara-gmbh/junior-product-engineer-ts-react-nextjs-ai-100-remote-berlin-423653",
       "title": "Junior Product Engineer (m/w/d) TS, React, Next.js & AI 100% Remote",
@@ -32,7 +173,7 @@
       "gaps": [],
       "recommended_project": "Nexus AI",
       "application_url": "https://www.arbeitnow.com/jobs/companies/notara-gmbh/junior-product-engineer-ts-react-nextjs-ai-100-remote-berlin-423653",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.remotely.de/job/nuvotex-gmbh-junior-ai-engineer-mwd&ct=ga&cd=CAIyHGMxZjM1NmU5OTA0ZWNlZWQ6Y29tOmZyOlVTOkw&usg=AOvVaw3ULhQ30OHfFxgnr83DHoaa",
@@ -65,7 +206,7 @@
       "gaps": [],
       "recommended_project": "Nexus AI",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.remotely.de/job/nuvotex-gmbh-junior-ai-engineer-mwd&ct=ga&cd=CAIyHGMxZjM1NmU5OTA0ZWNlZWQ6Y29tOmZyOlVTOkw&usg=AOvVaw3ULhQ30OHfFxgnr83DHoaa",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/machine-learning-reply/agentic-ai-software-engineer-munich-309568",
@@ -98,7 +239,7 @@
       "gaps": [],
       "recommended_project": "Nexus AI",
       "application_url": "https://www.arbeitnow.com/jobs/companies/machine-learning-reply/agentic-ai-software-engineer-munich-309568",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.fr/jobs/companies/pigment/junior-data-automation-engineer-paris-56956",
@@ -131,7 +272,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.fr/jobs/companies/pigment/junior-data-automation-engineer-paris-56956",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobs.ashbyhq.com/lovable/c6d8c117-44e7-4938-80e7-3ed5ade05199",
@@ -166,7 +307,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobs.ashbyhq.com/lovable/c6d8c117-44e7-4938-80e7-3ed5ade05199",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.fr/jobs/companies/bigblue/software-engineer-intern-paris-420568",
@@ -199,7 +340,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.fr/jobs/companies/bigblue/software-engineer-intern-paris-420568",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-stage-de-fin-detudes-paris-secteur-public-theodo-govtech-152467",
@@ -232,7 +373,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-stage-de-fin-detudes-paris-secteur-public-theodo-govtech-152467",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://eg.linkedin.com/jobs/view/junior-devops-engineer-%25E2%2580%2593-entry-level-fresh-graduate-remote-at-%25D8%25B4%25D8%25B1%25D9%2583%25D8%25A9-%25D9%2587%25D8%25A7%25D8%25B1%25D9%2585%25D8%25A7-%25D9%2584%25D8%25AA%25D9%2582%25D9%2586%25D9%258A%25D8%25A9-%25D9%2586%25D8%25B8%25D9%2585-%25D8%25A7%25D9%2584%25D9%2585%25D8%25B9%25D9%2584%25D9%2588%25D9%2585%25D8%25A7%25D8%25AA-4502885413&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw15NvUSZ5m7gw_CH_KCudb1",
@@ -267,7 +408,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://eg.linkedin.com/jobs/view/junior-devops-engineer-%25E2%2580%2593-entry-level-fresh-graduate-remote-at-%25D8%25B4%25D8%25B1%25D9%2583%25D8%25A9-%25D9%2587%25D8%25A7%25D8%25B1%25D9%2585%25D8%25A7-%25D9%2584%25D8%25AA%25D9%2582%25D9%2586%25D9%258A%25D8%25A9-%25D9%2586%25D8%25B8%25D9%2585-%25D8%25A7%25D9%2584%25D9%2585%25D8%25B9%25D9%2584%25D9%2588%25D9%2585%25D8%25A7%25D8%25AA-4502885413&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw15NvUSZ5m7gw_CH_KCudb1",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-cdi-paris-theodo-extend-291412",
@@ -302,7 +443,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-cdi-paris-theodo-extend-291412",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/170293-people-ai-operations-specialist",
@@ -335,7 +476,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/170293-people-ai-operations-specialist",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/finperks-gmbh/founders-associate-intern-serial-founders-100m-exit-berlin-255831",
@@ -368,7 +509,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.com/jobs/companies/finperks-gmbh/founders-associate-intern-serial-founders-100m-exit-berlin-255831",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.co.uk/jobs/companies/kpler/full-stack-engineer-united-kingdom-387817",
@@ -405,7 +546,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.co.uk/jobs/companies/kpler/full-stack-engineer-united-kingdom-387817",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.fr/jobs/companies/margo/developpeur-full-stack-practice-software-engineering-paris-70062",
@@ -438,7 +579,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.fr/jobs/companies/margo/developpeur-full-stack-practice-software-engineering-paris-70062",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-operator-junior-remote-at-torentify-4504565307&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw200l8etuErWdL8uo9gtOqP",
@@ -474,7 +615,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-operator-junior-remote-at-torentify-4504565307&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw200l8etuErWdL8uo9gtOqP",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/remote-data-entry-specialist-%25E2%2580%2593-entry-level-at-remote-hunter-4503666285%3Fposition%3D53%26pageNum%3D0%26refId%3D%252B6b9KumSo53mwNoRz%252Fkjlg%253D%253D%26trackingId%3DzH%252B7dJMRkfW9AU%252F0idMaHA%253D%253D&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1PLr_RHPdB5rISYFeGp7t8",
@@ -509,7 +650,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/remote-data-entry-specialist-%25E2%2580%2593-entry-level-at-remote-hunter-4503666285%3Fposition%3D53%26pageNum%3D0%26refId%3D%252B6b9KumSo53mwNoRz%252Fkjlg%253D%253D%26trackingId%3DzH%252B7dJMRkfW9AU%252F0idMaHA%253D%253D&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1PLr_RHPdB5rISYFeGp7t8",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-part-time-remote-at-delphi-forums-4504543667&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2eDjKWZ4qGyF5V2pWm3SRo",
@@ -545,7 +686,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-part-time-remote-at-delphi-forums-4504543667&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2eDjKWZ4qGyF5V2pWm3SRo",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-remote-data-entry-clerk-full-time-at-quist-isolatie-4504551398&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1hoP-spInl9N0am7UyA-uQ",
@@ -581,7 +722,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-remote-data-entry-clerk-full-time-at-quist-isolatie-4504551398&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1hoP-spInl9N0am7UyA-uQ",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-representative-entry-level-remote-at-torentify-4504544117&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw14AYkUxnMkHF-HXYgeJtYU",
@@ -617,7 +758,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-representative-entry-level-remote-at-torentify-4504544117&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw14AYkUxnMkHF-HXYgeJtYU",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-bob-s-motorcycles-4503620194&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2JzVAoC6CFPf4w-oPyinDm",
@@ -653,7 +794,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-bob-s-motorcycles-4503620194&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2JzVAoC6CFPf4w-oPyinDm",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-remote-data-entry-clerk-full-time-at-bob-s-motorcycles-4504023665%3Fposition%3D14%26pageNum%3D0%26refId%3D9WzUsPcjgpSDJDde2FD9hg%253D%253D%26trackingId%3DrR3iCiZl4dowskqPXgHh8Q%253D%253D&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2gAcnr70MfwTElMUuz8BZd",
@@ -689,7 +830,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-remote-data-entry-clerk-full-time-at-bob-s-motorcycles-4504023665%3Fposition%3D14%26pageNum%3D0%26refId%3D9WzUsPcjgpSDJDde2FD9hg%253D%253D%26trackingId%3DrR3iCiZl4dowskqPXgHh8Q%253D%253D&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2gAcnr70MfwTElMUuz8BZd",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-ruby-ai-engineering-ai-catalog?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
@@ -173007,10 +173148,10 @@
       "is_new": false
     }
   ],
-  "count": 5092,
+  "count": 5096,
   "keepers": 673,
-  "fresh": 4444,
-  "new_today": 20,
+  "fresh": 4448,
+  "new_today": 4,
   "apply_now": 122,
   "apply": 116,
   "consider": 128,
