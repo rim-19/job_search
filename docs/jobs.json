@@ -1,6 +1,114 @@
 {
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "jobs": [
+    {
+      "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-full-stack-developer-java-react-357658",
+      "title": "Full Stack Developer - Java & React (f/m/d)",
+      "company": "ecosio",
+      "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote",
+      "link": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-full-stack-developer-java-react-357658",
+      "score": 35,
+      "reason": "The candidate is a strong full-stack developer with AI/LLM experience, but the role's remote options are geographically restricted to countries where the candidate likely lacks work authorization.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-24",
+      "source": "Arbeitnow",
+      "summary": "This role is for a Full Stack Developer with Java and React experience. While the candidate has strong full-stack skills in React/Next.js and backend technologies, the primary backend language requirement (Java) is not explicitly listed in their profile.",
+      "date_posted": "1798073726",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Geographic mismatch: requires authorization/residency in Austria, Spain, UK, Italy, Hungary, Portugal, or Croatia.",
+      "geographic_scope": "EUROPE",
+      "remote_type": "REMOTE",
+      "seniority": "JUNIOR",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Primary backend language (Java) not explicitly mentioned."
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-full-stack-developer-java-react-357658",
+      "is_new": true
+    },
+    {
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/castrol/graduate-scientist-143151",
+      "title": "Graduate Scientist",
+      "company": "Castrol",
+      "location": "",
+      "link": "https://www.arbeitnow.co.uk/jobs/companies/castrol/graduate-scientist-143151",
+      "score": 20,
+      "reason": "The job title 'Graduate Scientist' aligns with the candidate's early-career status, but the lack of location and remote work details makes geographic eligibility uncertain, and the technical focus is unclear.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-24",
+      "source": "Arbeitnow",
+      "summary": "This is a Graduate Scientist role at Castrol, a lubricant brand. The position is part of a 27-month rotational graduate program. The specific technical focus and location details are not provided.",
+      "date_posted": "1798073727",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "The role is for a Graduate Scientist, implying an entry-level position, but the description does not specify a location or remote work options, making it impossible to determine geographic eligibility",
+      "geographic_scope": "UNKNOWN",
+      "remote_type": "UNKNOWN",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Location and remote work policy are not specified.",
+        "Technical responsibilities are not detailed."
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.arbeitnow.co.uk/jobs/companies/castrol/graduate-scientist-143151",
+      "is_new": true
+    },
+    {
+      "url": "https://himalayas.app/companies/b-works/jobs/freelance-drupal-developers-m-f-d-remote-multilingual-website-for-an-interna?utm_source=api",
+      "title": "Freelance Drupal Developers (m/f/d), remote: multilingual website for an interna",
+      "company": "B-works",
+      "location": "United Kingdom",
+      "link": "https://himalayas.app/companies/b-works/jobs/freelance-drupal-developers-m-f-d-remote-multilingual-website-for-an-interna?utm_source=api",
+      "score": 10,
+      "reason": "The candidate is not eligible due to geographic restrictions and potential work authorization requirements for the UK. The role also focuses on Drupal, which is not a listed skill.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-24",
+      "source": "Himalayas",
+      "summary": "This role is for a Freelance Drupal Developer based in the United Kingdom. The project involves building and migrating a multilingual website. The candidate is not eligible due to geographic and work authorization constraints.",
+      "date_posted": "1798083132",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Geographic and work authorization mismatch: Role is in the UK and likely requires UK work authorization, which the candidate does not have. The candidate cannot relocate.",
+      "geographic_scope": "UK_ONLY",
+      "remote_type": "REMOTE",
+      "seniority": "JUNIOR",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Geographic eligibility",
+        "Work authorization",
+        "Drupal skill mismatch"
+      ],
+      "recommended_project": "",
+      "application_url": "https://himalayas.app/companies/b-works/jobs/freelance-drupal-developers-m-f-d-remote-multilingual-website-for-an-interna?utm_source=api",
+      "is_new": true
+    },
     {
       "url": "https://www.arbeitnow.fr/jobs/companies/happyrobotai/forward-deployed-engineer-french-speaking-paris-123003",
       "title": "Forward Deployed Engineer - French Speaking",
@@ -34,7 +142,7 @@
       ],
       "recommended_project": "Nexus AI",
       "application_url": "https://www.arbeitnow.fr/jobs/companies/happyrobotai/forward-deployed-engineer-french-speaking-paris-123003",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.nl/jobs/companies/yellowtail-conclusion/junior-medior-ai-consultant-naarden-125682",
@@ -67,7 +175,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.nl/jobs/companies/yellowtail-conclusion/junior-medior-ai-consultant-naarden-125682",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.nl/jobs/companies/yellowtail-conclusion/junior-ai-consultant-naarden-151560",
@@ -100,7 +208,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.nl/jobs/companies/yellowtail-conclusion/junior-ai-consultant-naarden-151560",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.nl/jobs/companies/yellowtail-conclusion/junior-medior-ai-engineer-naarden-219280",
@@ -133,7 +241,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.nl/jobs/companies/yellowtail-conclusion/junior-medior-ai-engineer-naarden-219280",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.fr/jobs/companies/junior-data-scientist-downstream-demand-forecast-value-chain/data-scientist-internship-downstream-forecast-lille-upline-nord-paris-paris-266426",
@@ -168,7 +276,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.fr/jobs/companies/junior-data-scientist-downstream-demand-forecast-value-chain/data-scientist-internship-downstream-forecast-lille-upline-nord-paris-paris-266426",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/alphatrail-gmbh/werkstudent-informatik-ki-softwareentwicklung-regensburg-427288",
@@ -201,7 +309,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.com/jobs/companies/alphatrail-gmbh/werkstudent-informatik-ki-softwareentwicklung-regensburg-427288",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.fr/jobs/companies/outsight/platform-engineering-intern-paris-400817",
@@ -234,7 +342,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.fr/jobs/companies/outsight/platform-engineering-intern-paris-400817",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.co.uk/jobs/companies/nevoya/ai-operations-associate-london-461428",
@@ -267,7 +375,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.co.uk/jobs/companies/nevoya/ai-operations-associate-london-461428",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/finn/intern-cto-office-munich-213858",
@@ -300,7 +408,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.com/jobs/companies/finn/intern-cto-office-munich-213858",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/data-scientist-internship-downstream-forecast-lille-upline-nord-paris-paris-309919",
@@ -335,7 +443,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/data-scientist-internship-downstream-forecast-lille-upline-nord-paris-paris-309919",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.fr/jobs/companies/outsight/algorithm-engineer-internship-paris-sophia-antipolis-433004",
@@ -368,7 +476,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.fr/jobs/companies/outsight/algorithm-engineer-internship-paris-sophia-antipolis-433004",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.fr/jobs/companies/outsight/cloud-finops-engineering-intern-paris-133332",
@@ -401,7 +509,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.fr/jobs/companies/outsight/cloud-finops-engineering-intern-paris-133332",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.nl/jobs/companies/yellowtail-conclusion/front-end-developer-naarden-194654",
@@ -437,7 +545,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.nl/jobs/companies/yellowtail-conclusion/front-end-developer-naarden-194654",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/remote-intake-specialist-entry-level-start-immediately-at-sprint-capital-4504463405&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2v3an-x-qlysBSz9TOC0Un",
@@ -472,7 +580,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/remote-intake-specialist-entry-level-start-immediately-at-sprint-capital-4504463405&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2v3an-x-qlysBSz9TOC0Un",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-clerk-entry-level-remote-at-kestrelpoint-billing-group-4504465605&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw19d-UvIjrRTq8Iru7SnCsv",
@@ -508,7 +616,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-clerk-entry-level-remote-at-kestrelpoint-billing-group-4504465605&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw19d-UvIjrRTq8Iru7SnCsv",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/remote-processing-coordinator-entry-level-start-immediately-at-gestimusa-sl-4504468302&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw39wjA7ABe4umosKbqh2Zud",
@@ -543,7 +651,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/remote-processing-coordinator-entry-level-start-immediately-at-gestimusa-sl-4504468302&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw39wjA7ABe4umosKbqh2Zud",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/graduate-product-designer-2027-london-494746",
@@ -580,7 +688,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/graduate-product-designer-2027-london-494746",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.fr/jobs/companies/outsight/3d-designer-internship-paris-436287",
@@ -615,7 +723,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.fr/jobs/companies/outsight/3d-designer-internship-paris-436287",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/170763-actuarial-associate-uk-11",
@@ -652,7 +760,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/170763-actuarial-associate-uk-11",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.ch/jobs/companies/sonarsource/identity-access-management-engineer-geneva-392675",
@@ -688,7 +796,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.ch/jobs/companies/sonarsource/identity-access-management-engineer-geneva-392675",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/remote-client-experience-account-associate-entry-level-at-cornerstone-financial-solutions-4499031023&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0A2677pp2g7mH5-THauCNi",
@@ -724,7 +832,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/remote-client-experience-account-associate-entry-level-at-cornerstone-financial-solutions-4499031023&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0A2677pp2g7mH5-THauCNi",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://himalayas.app/companies/fcamara/jobs/arquiteto-a-de-software-security-by-design-e-devsecops-ia?utm_source=api",
@@ -760,7 +868,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://himalayas.app/companies/fcamara/jobs/arquiteto-a-de-software-security-by-design-e-devsecops-ia?utm_source=api",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-alderwick-claims-group-4504467560&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0h_iVGNnPJ-opXmaGxUeb2",
@@ -796,7 +904,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-alderwick-claims-group-4504467560&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0h_iVGNnPJ-opXmaGxUeb2",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-part-time-remote-at-quayline-bookkeeping-4504457984&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0ZLWuViS3bwOV2ejFeTbC0",
@@ -832,7 +940,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-part-time-remote-at-quayline-bookkeeping-4504457984&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0ZLWuViS3bwOV2ejFeTbC0",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-clerk-entry-level-remote-at-brightfield-billing-solutions-4504472356&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0y26NTDuGEwCgzNBOahcPV",
@@ -868,7 +976,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-clerk-entry-level-remote-at-brightfield-billing-solutions-4504472356&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0y26NTDuGEwCgzNBOahcPV",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-fully-remote-at-stoneholt-financial-group-4504640284&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0lN02ejPM3_GwRmbCLOtaQ",
@@ -903,7 +1011,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-fully-remote-at-stoneholt-financial-group-4504640284&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0lN02ejPM3_GwRmbCLOtaQ",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://in.linkedin.com/jobs/view/remote-processing-coordinator-%25E2%2580%2593-entry-level-immediate-start-at-office-of-diaspora-affairs-republic-of-liberia-4503193732&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3g2YZClTmTCBMKzBFlKIjU",
@@ -939,7 +1047,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://in.linkedin.com/jobs/view/remote-processing-coordinator-%25E2%2580%2593-entry-level-immediate-start-at-office-of-diaspora-affairs-republic-of-liberia-4503193732&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3g2YZClTmTCBMKzBFlKIjU",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-stoneholt-financial-group-4504637347&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1Y9F8d41KVDae8iKwxgIRR",
@@ -972,7 +1080,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-stoneholt-financial-group-4504637347&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1Y9F8d41KVDae8iKwxgIRR",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-clerk-fully-remote-entry-level-at-redwood-claims-group-4504630703&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2JUzW_FG--r9nYelORrsBO",
@@ -1008,7 +1116,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-clerk-fully-remote-entry-level-at-redwood-claims-group-4504630703&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2JUzW_FG--r9nYelORrsBO",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-operator-junior-remote-at-torentify-4505194963%3Fposition%3D23%26pageNum%3D0%26refId%3Dtjx1H7HMQTZzDwOO1cjZsg%253D%253D%26trackingId%3DLk9xFmQ3EPDcy95PInzZUw%253D%253D&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0WylwSWDVHwjoC24P-rUzk",
@@ -1043,7 +1151,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-operator-junior-remote-at-torentify-4505194963%3Fposition%3D23%26pageNum%3D0%26refId%3Dtjx1H7HMQTZzDwOO1cjZsg%253D%253D%26trackingId%3DLk9xFmQ3EPDcy95PInzZUw%253D%253D&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0WylwSWDVHwjoC24P-rUzk",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobs.ashbyhq.com/ElevenLabs/35813150-a851-4821-b732-a037b4e6c4fe",
@@ -174857,10 +174965,10 @@
       "is_new": false
     }
   ],
-  "count": 5145,
+  "count": 5148,
   "keepers": 675,
-  "fresh": 4490,
-  "new_today": 30,
+  "fresh": 4493,
+  "new_today": 3,
   "apply_now": 124,
   "apply": 116,
   "consider": 128,
