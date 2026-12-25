@@ -1,6 +1,75 @@
 {
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "jobs": [
+    {
+      "url": "https://www.arbeitnow.com/jobs/companies/lio/founders-associate-internship-ceo-office-all-genders-munich-460909",
+      "title": "Founders Associate Internship - CEO Office (all genders)",
+      "company": "Lio",
+      "location": "Munich Office",
+      "link": "https://www.arbeitnow.com/jobs/companies/lio/founders-associate-internship-ceo-office-all-genders-munich-460909",
+      "score": 15,
+      "reason": "This internship is on-site in Munich, Germany, which is outside the candidate's geographic constraints. The role also focuses heavily on strategy and operations rather than direct software development.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-25",
+      "source": "Arbeitnow",
+      "summary": "The candidate is an AI + Full-Stack Software Developer seeking junior/entry-level roles. This internship is on-site in Munich and focuses on strategy and operations, not technical development.",
+      "date_posted": "1798159215",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Location mismatch: Role is on-site in Munich, Germany, and candidate cannot relocate or work in the EU.",
+      "geographic_scope": "COUNTRY_SPECIFIC",
+      "remote_type": "ONSITE",
+      "seniority": "INTERN",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Geographic location",
+        "Role focus (strategy vs. development)"
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.arbeitnow.com/jobs/companies/lio/founders-associate-internship-ceo-office-all-genders-munich-460909",
+      "is_new": true
+    },
+    {
+      "url": "https://www.arbeitnow.com/jobs/companies/lio/founders-associate-internship-coo-office-all-genders-munich-246957",
+      "title": "Founders Associate Internship - COO Office (all genders)",
+      "company": "Lio",
+      "location": "Munich Office",
+      "link": "https://www.arbeitnow.com/jobs/companies/lio/founders-associate-internship-coo-office-all-genders-munich-246957",
+      "score": 15,
+      "reason": "This is an on-site internship in Munich, Germany, which is not geographically eligible for the candidate. The role also focuses on operations and project management rather than direct software development.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-25",
+      "source": "Arbeitnow",
+      "summary": "The candidate is an AI + Full-Stack Software Developer seeking junior/entry-level roles. This internship is located on-site in Munich and focuses on operations and project management, making it a poor fit.",
+      "date_posted": "1798159215",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "The job is located in Munich, Germany, and requires on-site presence, which is outside the candidate's acceptable geographic scope.",
+      "geographic_scope": "COUNTRY_SPECIFIC",
+      "remote_type": "ONSITE",
+      "seniority": "INTERN",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [],
+      "recommended_project": "",
+      "application_url": "https://www.arbeitnow.com/jobs/companies/lio/founders-associate-internship-coo-office-all-genders-munich-246957",
+      "is_new": true
+    },
     {
       "url": "https://www.arbeitnow.ch/jobs/companies/quantum-digital-ag/software-engineer-e-commerce-m-w-dietlikon-456349",
       "title": "Software Engineer E-Commerce (m/w)",
@@ -32,7 +101,7 @@
       "gaps": [],
       "recommended_project": "Cupid",
       "application_url": "https://www.arbeitnow.ch/jobs/companies/quantum-digital-ag/software-engineer-e-commerce-m-w-dietlikon-456349",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/applied-scientist-internship-emea-paris-250465",
@@ -67,7 +136,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.fr/jobs/companies/mistralai/applied-scientist-internship-emea-paris-250465",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-full-stack-developer-java-react-357658",
@@ -102,7 +171,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-full-stack-developer-java-react-357658",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/resonance/graduate-applied-ai-engineer-berlin-74945",
@@ -137,7 +206,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.com/jobs/companies/resonance/graduate-applied-ai-engineer-berlin-74945",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.co.uk/jobs/companies/castrol/graduate-scientist-143151",
@@ -173,7 +242,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.co.uk/jobs/companies/castrol/graduate-scientist-143151",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/170993-full-stack-developer-java-react-f-m-d-5",
@@ -209,7 +278,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/170993-full-stack-developer-java-react-f-m-d-5",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://uk.indeed.com/q-entry-level-web-developer-l-kells-jobs.html&ct=ga&cd=CAIyHDY0YjI5MDU5NTgxMzNlOGE6Y29tOmZyOlVTOkw&usg=AOvVaw1ZpRMU1PUtWRj0KHwuUOiI",
@@ -245,7 +314,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://uk.indeed.com/q-entry-level-web-developer-l-kells-jobs.html&ct=ga&cd=CAIyHDY0YjI5MDU5NTgxMzNlOGE6Y29tOmZyOlVTOkw&usg=AOvVaw1ZpRMU1PUtWRj0KHwuUOiI",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/171231-support-engineer-apac-2",
@@ -281,7 +350,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/171231-support-engineer-apac-2",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://himalayas.app/companies/b-works/jobs/freelance-drupal-developers-m-f-d-remote-multilingual-website-for-an-interna?utm_source=api",
@@ -318,7 +387,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://himalayas.app/companies/b-works/jobs/freelance-drupal-developers-m-f-d-remote-multilingual-website-for-an-interna?utm_source=api",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/171046-cyber-security-intern-contract",
@@ -354,7 +423,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/171046-cyber-security-intern-contract",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/171083-customer-success-associate-technical-implementation-mexico-or-colombia",
@@ -389,7 +458,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/171083-customer-success-associate-technical-implementation-mexico-or-colombia",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/remote-processing-coordinator-entry-level-start-immediately-at-inovflow-business-solutions-angola-4505206237&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3jOcryrF0k0PieNsJzlzR-",
@@ -425,7 +494,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/remote-processing-coordinator-entry-level-start-immediately-at-inovflow-business-solutions-angola-4505206237&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3jOcryrF0k0PieNsJzlzR-",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/remote-processing-coordinator-%25E2%2580%2593-entry-level-immediate-start-at-ipas-ethiopia-4504213340&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3ekSWVg5SHZcWQc30BLlCZ",
@@ -461,7 +530,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/remote-processing-coordinator-%25E2%2580%2593-entry-level-immediate-start-at-ipas-ethiopia-4504213340&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3ekSWVg5SHZcWQc30BLlCZ",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/andercore/customer-success-internship-berlin-334019",
@@ -494,7 +563,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.com/jobs/companies/andercore/customer-success-internship-berlin-334019",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://sg.linkedin.com/jobs/view/entry-level-data-entry-fully-remote-at-morgan-mai-international-4504997635&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2mgJOQmHvowaFDw4NcZP5_",
@@ -530,7 +599,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://sg.linkedin.com/jobs/view/entry-level-data-entry-fully-remote-at-morgan-mai-international-4504997635&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2mgJOQmHvowaFDw4NcZP5_",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/171222-software-engineer-20",
@@ -563,7 +632,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/171222-software-engineer-20",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/171274-software-engineer-21",
@@ -596,7 +665,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/171274-software-engineer-21",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/remote-intake-specialist-entry-level-start-immediately-at-conservaci%25C3%25B3n-internacional-bolivia-4506184588&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1nWLE4KzAKR3ejo5bLW2Xz",
@@ -632,7 +701,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/remote-intake-specialist-entry-level-start-immediately-at-conservaci%25C3%25B3n-internacional-bolivia-4506184588&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1nWLE4KzAKR3ejo5bLW2Xz",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-part-time-remote-at-alderwick-claims-group-4504952656&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3-eTAdI3nv6qq5H4V41oqh",
@@ -668,7 +737,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-part-time-remote-at-alderwick-claims-group-4504952656&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3-eTAdI3nv6qq5H4V41oqh",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-sales-agent-licensing-mentorship-provided-at-wealthbridge-financial-group-4505996408&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1jokrDnrJ-rfCbeunYBWrv",
@@ -704,7 +773,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-sales-agent-licensing-mentorship-provided-at-wealthbridge-financial-group-4505996408&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1jokrDnrJ-rfCbeunYBWrv",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-clerk-fully-remote-entry-level-at-vxit-4506121458&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1iJG3JPmWOSCYN8FC8viy1",
@@ -740,7 +809,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-clerk-fully-remote-entry-level-at-vxit-4506121458&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1iJG3JPmWOSCYN8FC8viy1",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://ca.linkedin.com/jobs/view/data-entry-clerk-entry-level-remote-at-morgan-mai-international-4504993828&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw38vHLLBDmdtVA-VcqUCMp2",
@@ -776,7 +845,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://ca.linkedin.com/jobs/view/data-entry-clerk-entry-level-remote-at-morgan-mai-international-4504993828&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw38vHLLBDmdtVA-VcqUCMp2",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-clerk-entry-level-at-torentify-4506105560&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2UPG3zvnkGmECye4z7u7fZ",
@@ -812,7 +881,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-clerk-entry-level-at-torentify-4506105560&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2UPG3zvnkGmECye4z7u7fZ",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-insurance-sales-agent-remote-at-salesdraft-careers-4506108240&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1dooypRA61RQN9lMN4VkDe",
@@ -847,7 +916,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-insurance-sales-agent-remote-at-salesdraft-careers-4506108240&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1dooypRA61RQN9lMN4VkDe",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-appointment-setter-at-salesdraft-careers-4506107315&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2_bqcp06sq-pSH71XdMS2F",
@@ -883,7 +952,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-appointment-setter-at-salesdraft-careers-4506107315&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2_bqcp06sq-pSH71XdMS2F",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.fr/jobs/companies/happyrobotai/forward-deployed-engineer-french-speaking-paris-123003",
@@ -175741,10 +175810,10 @@
       "is_new": false
     }
   ],
-  "count": 5170,
+  "count": 5172,
   "keepers": 675,
-  "fresh": 4515,
-  "new_today": 25,
+  "fresh": 4517,
+  "new_today": 2,
   "apply_now": 124,
   "apply": 116,
   "consider": 128,
