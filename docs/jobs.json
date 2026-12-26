@@ -1,6 +1,115 @@
 {
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "jobs": [
+    {
+      "url": "https://jobicy.com/jobs/171697-actuarial-associate-uk-12",
+      "title": "Actuarial Associate, UK",
+      "company": "Lemonade",
+      "location": "UK",
+      "link": "https://jobicy.com/jobs/171697-actuarial-associate-uk-12",
+      "score": 10,
+      "reason": "The role is located in the UK and requires 3-5 years of UK personal lines pricing experience, which the candidate does not possess. Furthermore, the candidate cannot relocate and the role is not remote.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-26",
+      "source": "Jobicy",
+      "summary": "This role is for an Actuarial Pricing Associate in the UK, focusing on insurance pricing and predictive modeling. It requires specific UK experience and is not remote, making it unsuitable for the candidate.",
+      "date_posted": "2026-12-26T01:30:36+00:00",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Geographic mismatch: Role is UK-based, candidate cannot relocate and requires specific UK work authorization.",
+      "geographic_scope": "UK_ONLY",
+      "remote_type": "ONSITE",
+      "seniority": "EARLY_CAREER",
+      "min_years": 3,
+      "max_years": 5,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Geographic location",
+        "Required experience in UK personal lines pricing",
+        "Work authorization for UK"
+      ],
+      "recommended_project": "",
+      "application_url": "https://jobicy.com/jobs/171697-actuarial-associate-uk-12",
+      "is_new": true
+    },
+    {
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-clerk-entry-level-remote-at-chinese-student-and-scholar-association-at-gwu-gwu-cssa-4506354582&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0Jq54YibLH2wKAPUXW6L2u",
+      "title": "Data Entry Clerk - Entry Level - Remote",
+      "company": "Chinese Student and Scholar Association At ... - LinkedIn",
+      "location": "Remote",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-clerk-entry-level-remote-at-chinese-student-and-scholar-association-at-gwu-gwu-cssa-4506354582&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0Jq54YibLH2wKAPUXW6L2u",
+      "score": 5,
+      "reason": "This role is for a Data Entry Clerk and is located in the United States, which is geographically ineligible for the candidate. The technical requirements are also a complete mismatch.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-26",
+      "source": "Google Alert 8",
+      "summary": "The candidate is an AI + Full-Stack Software Developer seeking junior/entry-level developer roles. This position is for a Data Entry Clerk in the United States, which is outside the candidate's geographic eligibility and technical focus.",
+      "date_posted": "2026-12-25T14:12:58Z",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Geographic mismatch: Role requires US work authorization, candidate cannot relocate or work in US.",
+      "geographic_scope": "US_ONLY",
+      "remote_type": "REMOTE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Geographic ineligibility",
+        "Technical mismatch"
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-clerk-entry-level-remote-at-chinese-student-and-scholar-association-at-gwu-gwu-cssa-4506354582&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0Jq54YibLH2wKAPUXW6L2u",
+      "is_new": true
+    },
+    {
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-circustalk-4506353683&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1QRUdoUOFFnw0yXLcj-tsl",
+      "title": "Entry-Level Virtual Data Entry Clerk ( Remote )",
+      "company": "CircusTalk — United States | LinkedIn Jobs",
+      "location": "Remote",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-circustalk-4506353683&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1QRUdoUOFFnw0yXLcj-tsl",
+      "score": 5,
+      "reason": "This role is for a Virtual Data Entry Clerk and does not align with the candidate's profile as an AI + Full-Stack Software Developer. Furthermore, the role is based in the United States, which the candidate is not eligible for.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-26",
+      "source": "Google Alert 8",
+      "summary": "This is an entry-level data entry position. The candidate is an AI + Full-Stack Software Developer seeking developer roles.",
+      "date_posted": "2026-12-25T21:06:06Z",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Role is for Data Entry Clerk, not a developer role. Geographic location is United States, which requires work authorization the candidate does not have.",
+      "geographic_scope": "US_ONLY",
+      "remote_type": "REMOTE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Role type mismatch",
+        "Geographic ineligibility"
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-circustalk-4506353683&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1QRUdoUOFFnw0yXLcj-tsl",
+      "is_new": true
+    },
     {
       "url": "https://www.arbeitnow.ch/jobs/companies/heyela-ai-ag/founder-associate-intern-ai-first-startup-zurich-432965",
       "title": "Founder Associate Intern (AI-First Startup)",
@@ -32,7 +141,7 @@
       "gaps": [],
       "recommended_project": "Noesis",
       "application_url": "https://www.arbeitnow.ch/jobs/companies/heyela-ai-ag/founder-associate-intern-ai-first-startup-zurich-432965",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-software-programmer-remote-at-torentify-4506361175&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1Y8hpR7ImZwdMzJROZJeVO",
@@ -65,7 +174,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-software-programmer-remote-at-torentify-4506361175&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1Y8hpR7ImZwdMzJROZJeVO",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.fr/jobs/companies/lemrock/ai-rd-intern-paris-366962",
@@ -98,7 +207,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.fr/jobs/companies/lemrock/ai-rd-intern-paris-366962",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.co.uk/jobs/companies/olix/ai-security-engineer-london-287116",
@@ -133,7 +242,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.co.uk/jobs/companies/olix/ai-security-engineer-london-287116",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/lio/founders-associate-internship-ceo-office-all-genders-munich-460909",
@@ -169,7 +278,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.com/jobs/companies/lio/founders-associate-internship-ceo-office-all-genders-munich-460909",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/lio/founders-associate-internship-coo-office-all-genders-munich-246957",
@@ -202,7 +311,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.com/jobs/companies/lio/founders-associate-internship-coo-office-all-genders-munich-246957",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.fr/jobs/companies/alan/security-associate-internship-paris-174537",
@@ -238,7 +347,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.fr/jobs/companies/alan/security-associate-internship-paris-174537",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://sg.linkedin.com/jobs/view/entry-level-data-entry-fully-remote-at-andishgaran-sepehr-ara-consulting-engineers-asa-4504231917&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw16V02YCIuUQ3ZRXYJRDIUK",
@@ -273,7 +382,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://sg.linkedin.com/jobs/view/entry-level-data-entry-fully-remote-at-andishgaran-sepehr-ara-consulting-engineers-asa-4504231917&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw16V02YCIuUQ3ZRXYJRDIUK",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://qa.linkedin.com/jobs/view/data-entry-specialist-entry-level-remote-at-circustalk-4504252050&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw22pTyCCFKt79wrQMueM6kg",
@@ -308,7 +417,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://qa.linkedin.com/jobs/view/data-entry-specialist-entry-level-remote-at-circustalk-4504252050&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw22pTyCCFKt79wrQMueM6kg",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://qa.linkedin.com/jobs/view/entry-level-data-entry-fully-remote-at-morgan-mai-international-4504230909&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3hizuFLCCABZlCMr1KoY-D",
@@ -344,7 +453,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://qa.linkedin.com/jobs/view/entry-level-data-entry-fully-remote-at-morgan-mai-international-4504230909&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3hizuFLCCABZlCMr1KoY-D",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/171590-ai-applied-engineer",
@@ -377,7 +486,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/171590-ai-applied-engineer",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://sa.linkedin.com/jobs/view/entry-level-data-entry-clerk-part-time-remote-at-chinese-student-and-scholar-association-at-gwu-gwu-cssa-4505200554&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw23pAUB7Yy1GpPPFSsjzyHo",
@@ -413,7 +522,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://sa.linkedin.com/jobs/view/entry-level-data-entry-clerk-part-time-remote-at-chinese-student-and-scholar-association-at-gwu-gwu-cssa-4505200554&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw23pAUB7Yy1GpPPFSsjzyHo",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://za.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-andishgaran-sepehr-ara-consulting-engineers-asa-4504251174&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0IgPoU-v2pRUjjjB0mL8EO",
@@ -449,7 +558,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://za.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-andishgaran-sepehr-ara-consulting-engineers-asa-4504251174&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0IgPoU-v2pRUjjjB0mL8EO",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://kw.linkedin.com/jobs/view/data-entry-clerk-fully-remote-entry-level-at-horizon-home-healthcare-4504237718&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1wO_LeC5WBPRH_GG9-Qmh-",
@@ -485,7 +594,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://kw.linkedin.com/jobs/view/data-entry-clerk-fully-remote-entry-level-at-horizon-home-healthcare-4504237718&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1wO_LeC5WBPRH_GG9-Qmh-",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-morgan-mai-international-4506370001&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1VRVqE3SnZ-LgoC9Rd8l5n",
@@ -521,7 +630,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-morgan-mai-international-4506370001&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1VRVqE3SnZ-LgoC9Rd8l5n",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-part-time-remote-at-della-auto-group-4506366043&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw23Q-G1XOXRIAbiJiFPFtnP",
@@ -557,7 +666,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-part-time-remote-at-della-auto-group-4506366043&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw23Q-G1XOXRIAbiJiFPFtnP",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-the-shopper-agency-4506364066&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0-lLCZ9omlYQMlo7yzunlj",
@@ -593,7 +702,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-the-shopper-agency-4506364066&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0-lLCZ9omlYQMlo7yzunlj",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/171359-paid-media-specialist-2",
@@ -626,7 +735,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/171359-paid-media-specialist-2",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://sg.linkedin.com/jobs/view/entry-level-data-entry-clerk-part-time-remote-at-kr%25C3%25A4mer-motorcycles-4504248316&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2TvUzO3O_IfD5vzmMjbwwo",
@@ -662,7 +771,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://sg.linkedin.com/jobs/view/entry-level-data-entry-clerk-part-time-remote-at-kr%25C3%25A4mer-motorcycles-4504248316&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2TvUzO3O_IfD5vzmMjbwwo",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.ch/jobs/companies/quantum-digital-ag/software-engineer-e-commerce-m-w-dietlikon-456349",
@@ -176404,10 +176513,10 @@
       "is_new": false
     }
   ],
-  "count": 5189,
+  "count": 5192,
   "keepers": 676,
-  "fresh": 4534,
-  "new_today": 19,
+  "fresh": 4537,
+  "new_today": 3,
   "apply_now": 124,
   "apply": 117,
   "consider": 128,
