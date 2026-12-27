@@ -1,6 +1,42 @@
 {
-  "generated": "2026-12-26",
+  "generated": "2026-12-27",
   "jobs": [
+    {
+      "url": "https://jobicy.com/jobs/172018-full-stack-web-engineer-python-react-3",
+      "title": "Full Stack Web Engineer (Python & React)",
+      "company": "Oowlish Technology",
+      "location": "Argentina,  Brazil,  Mexico",
+      "link": "https://jobicy.com/jobs/172018-full-stack-web-engineer-python-react-3",
+      "score": 15,
+      "reason": "The job is located in Latin America and requires on-site presence, making the candidate geographically ineligible. Additionally, the role is described as 'experienced Senior Web Application Engineer', which is beyond the candidate's early-career profile.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-27",
+      "source": "Jobicy",
+      "summary": "This role is for an experienced Senior Web Application Engineer requiring on-site presence in Argentina, Brazil, or Mexico. The candidate is an early-career AI + Full-Stack Software Developer based in Morocco and cannot relocate.",
+      "date_posted": "2026-12-27T00:37:20+00:00",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "The role requires on-site presence in Argentina, Brazil, or Mexico, which is outside the candidate's acceptable geographic scope.",
+      "geographic_scope": "COUNTRY_SPECIFIC",
+      "remote_type": "ONSITE",
+      "seniority": "SENIOR",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Geographic location mismatch",
+        "Seniority level mismatch"
+      ],
+      "recommended_project": "",
+      "application_url": "https://jobicy.com/jobs/172018-full-stack-web-engineer-python-react-3",
+      "is_new": true
+    },
     {
       "url": "https://weworkremotely.com/remote-jobs/business-web-solutions-full-stack-development-intern-trainee-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "title": "Full Stack Development Intern / Trainee - Remote",
@@ -32,7 +68,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://weworkremotely.com/remote-jobs/business-web-solutions-full-stack-development-intern-trainee-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://weworkremotely.com/remote-jobs/business-web-solutions-full-stack-development-intern-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
@@ -65,7 +101,7 @@
       "gaps": [],
       "recommended_project": "Nexus AI",
       "application_url": "https://weworkremotely.com/remote-jobs/business-web-solutions-full-stack-development-intern-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://weworkremotely.com/remote-jobs/business-web-solutions-full-stack-web-development-intern-trainee-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
@@ -98,7 +134,7 @@
       "gaps": [],
       "recommended_project": "Nexus AI",
       "application_url": "https://weworkremotely.com/remote-jobs/business-web-solutions-full-stack-web-development-intern-trainee-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-ai-experience-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
@@ -131,7 +167,7 @@
       "gaps": [],
       "recommended_project": "Nexus AI",
       "application_url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-ai-experience-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/171964-software-engineer-in-network-infrastructure-3",
@@ -166,7 +202,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/171964-software-engineer-in-network-infrastructure-3",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/171816-security-solutions-engineer-4",
@@ -202,7 +238,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/171816-security-solutions-engineer-4",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.co.uk/jobs/companies/harvey/gtm-systems-administrator-emea-london-427710",
@@ -237,7 +273,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.co.uk/jobs/companies/harvey/gtm-systems-administrator-emea-london-427710",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/171777-software-engineer-intern",
@@ -272,7 +308,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/171777-software-engineer-intern",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/171697-actuarial-associate-uk-12",
@@ -309,7 +345,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/171697-actuarial-associate-uk-12",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/databricks/sr-forward-deployed-engineer-fde-fullstack-munich-459985",
@@ -345,7 +381,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.com/jobs/companies/databricks/sr-forward-deployed-engineer-fde-fullstack-munich-459985",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/pergolux/gtm-engineer-sales-operations-crm-management-berlin-173932",
@@ -378,7 +414,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.com/jobs/companies/pergolux/gtm-engineer-sales-operations-crm-management-berlin-173932",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://om.linkedin.com/jobs/view/entry-level-data-entry-fully-remote-at-atlantic-lining-company-inc-4505281199&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1VpgIv3W4xNTkq101QEHxL",
@@ -414,7 +450,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://om.linkedin.com/jobs/view/entry-level-data-entry-fully-remote-at-atlantic-lining-company-inc-4505281199&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1VpgIv3W4xNTkq101QEHxL",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://kw.linkedin.com/jobs/view/home-based-data-entry-job-immediate-hiring-at-morgan-mai-international-4505282045&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0UYdeLusthL1-7MHchj53j",
@@ -447,7 +483,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://kw.linkedin.com/jobs/view/home-based-data-entry-job-immediate-hiring-at-morgan-mai-international-4505282045&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0UYdeLusthL1-7MHchj53j",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/171807-data-engineering-intern-3",
@@ -480,7 +516,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/171807-data-engineering-intern-3",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-clerk-entry-level-remote-at-chinese-student-and-scholar-association-at-gwu-gwu-cssa-4506354582&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0Jq54YibLH2wKAPUXW6L2u",
@@ -516,7 +552,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-clerk-entry-level-remote-at-chinese-student-and-scholar-association-at-gwu-gwu-cssa-4506354582&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0Jq54YibLH2wKAPUXW6L2u",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-circustalk-4506353683&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1QRUdoUOFFnw0yXLcj-tsl",
@@ -552,7 +588,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-circustalk-4506353683&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1QRUdoUOFFnw0yXLcj-tsl",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://ae.linkedin.com/jobs/view/data-entry-clerk-fully-remote-entry-level-at-chinese-student-and-scholar-association-at-gwu-gwu-cssa-4505263828&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2gKNzyWAfKfYjjhe6v_l1u",
@@ -588,7 +624,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://ae.linkedin.com/jobs/view/data-entry-clerk-fully-remote-entry-level-at-chinese-student-and-scholar-association-at-gwu-gwu-cssa-4505263828&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2gKNzyWAfKfYjjhe6v_l1u",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-edens-plants-creations-4506358442&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2KxTDOgDJS3YCDgmW2yqzB",
@@ -624,7 +660,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-edens-plants-creations-4506358442&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2KxTDOgDJS3YCDgmW2yqzB",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://qa.linkedin.com/jobs/view/data-entry-clerk-fully-remote-entry-level-at-morgan-mai-international-4505263832&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1-nLgAzLU5kJZL3zEq9Jb0",
@@ -659,7 +695,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://qa.linkedin.com/jobs/view/data-entry-clerk-fully-remote-entry-level-at-morgan-mai-international-4505263832&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1-nLgAzLU5kJZL3zEq9Jb0",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-part-time-remote-at-10novate-inc-4506391928&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0dBlh42CTLx1iguuilhwu4",
@@ -695,7 +731,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-part-time-remote-at-10novate-inc-4506391928&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0dBlh42CTLx1iguuilhwu4",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-part-time-remote-at-eventtime-4506606273&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2nzeAw9WALsWpyOUGgb3jK",
@@ -731,7 +767,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-part-time-remote-at-eventtime-4506606273&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2nzeAw9WALsWpyOUGgb3jK",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-ascendtech-4506608218%3Fposition%3D57%26pageNum%3D0%26refId%3DsHTsZP2NijSi%252FRjezl8tSA%253D%253D%26trackingId%3DK%252FlHJUfaVQ0qNwGSkrUH%252Fg%253D%253D&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1QjFwFlwTUQo4JaEYNXSpw",
@@ -766,7 +802,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-ascendtech-4506608218%3Fposition%3D57%26pageNum%3D0%26refId%3DsHTsZP2NijSi%252FRjezl8tSA%253D%253D%26trackingId%3DK%252FlHJUfaVQ0qNwGSkrUH%252Fg%253D%253D&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1QjFwFlwTUQo4JaEYNXSpw",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://qa.linkedin.com/jobs/view/entry-level-data-entry-clerk-part-time-remote-at-imagion-ag-4505281204&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3hX4Us1L5d81Lr0VaPb0Ck",
@@ -801,7 +837,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://qa.linkedin.com/jobs/view/entry-level-data-entry-clerk-part-time-remote-at-imagion-ag-4505281204&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3hX4Us1L5d81Lr0VaPb0Ck",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-clerk-fully-remote-entry-level-at-kr%25C3%25A4mer-motorcycles-4506397766&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw30LMjHDkVafcgHksmvrTRw",
@@ -837,7 +873,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-clerk-fully-remote-entry-level-at-kr%25C3%25A4mer-motorcycles-4506397766&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw30LMjHDkVafcgHksmvrTRw",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-clerk-fully-remote-entry-level-at-ascendtech-4506605414&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw151H8cvQVSYd7wO3WsboWR",
@@ -873,7 +909,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-clerk-fully-remote-entry-level-at-ascendtech-4506605414&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw151H8cvQVSYd7wO3WsboWR",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-clerk-fully-remote-entry-level-at-daughterly-companions-llc-4506391932%3Fposition%3D53%26pageNum%3D0%26refId%3Du8Pv%252FCg0I88QOn4q1JRSMw%253D%253D%26trackingId%3DZUGLQK5tOyTaHvEeLug6Kg%253D%253D&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1ihJg46KRntySyUehgQIpT",
@@ -909,7 +945,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-clerk-fully-remote-entry-level-at-daughterly-companions-llc-4506391932%3Fposition%3D53%26pageNum%3D0%26refId%3Du8Pv%252FCg0I88QOn4q1JRSMw%253D%253D%26trackingId%3DZUGLQK5tOyTaHvEeLug6Kg%253D%253D&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1ihJg46KRntySyUehgQIpT",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-municipality-of-haifa-4506613012&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1mXr5IozLU63NfqDG0uDEc",
@@ -945,7 +981,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-municipality-of-haifa-4506613012&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1mXr5IozLU63NfqDG0uDEc",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.ch/jobs/companies/heyela-ai-ag/founder-associate-intern-ai-first-startup-zurich-432965",
@@ -177350,10 +177386,10 @@
       "is_new": false
     }
   ],
-  "count": 5216,
+  "count": 5217,
   "keepers": 680,
-  "fresh": 4560,
-  "new_today": 27,
+  "fresh": 4561,
+  "new_today": 1,
   "apply_now": 128,
   "apply": 117,
   "consider": 128,
