@@ -1,6 +1,42 @@
 {
-  "generated": "2026-12-27",
+  "generated": "2026-12-28",
   "jobs": [
+    {
+      "url": "https://himalayas.app/companies/hercules/jobs/technical-customer-support-engineer-emea-weekend-coverage-7078136095?utm_source=api",
+      "title": "Technical Customer Support Engineer, EMEA (Weekend Coverage)",
+      "company": "Hercules",
+      "location": "Afghanistan, Albania, Algeria, Andorra, Angola, Antarctica, Armenia, Austria, Azerbaijan, Bahrain, Belarus, Belgium, Benin, Bosnia and Herzegovina, Botswana, Bouvet Island, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Cameroon, Central African Republic, Chad, Comoros, Congo, Congo, The Democratic Republic of the, Cook Islands, Croatia, Curaçao, Cyprus, Czechia, Côte d'Ivoire, Denmark, Djibouti, Egypt, Equatorial Guinea, Eritrea, Estonia, Eswatini, Ethiopia, Faroe Islands, Finland, France, French Guiana, French Southern Territories, Gabon, Gambia, Georgia, Germany, Ghana, Gibraltar, Greece, Greenland, Guadeloupe, Guernsey, Guinea, Guinea-Bissau, Heard Island and McDonald Islands, Holy See (Vatican City State), Hungary, Iceland, Iran, Iraq, Ireland, Isle of Man, Israel, Italy, Jersey, Jordan, Kazakhstan, Kenya, Kosovo, Kuwait, Kyrgyzstan, Latvia, Lebanon, Lesotho, Liberia, Libya, Liechtenstein, Lithuania, Luxembourg, Madagascar, Malawi, Mali, Malta, Martinique, Mauritania, Mauritius, Mayotte, Moldova, Monaco, Montenegro, Morocco, Mozambique, Namibia, Netherlands, Niger, Nigeria, North Macedonia, Norway, Oman, Palestine, State of, Poland, Portugal, Qatar, Romania, Rwanda, Réunion, Saint Barthélemy, Saint Helena, Ascension and Tristan da Cunha, Saint Martin (French part), Saint Pierre and Miquelon, San Marino, Sao Tome and Principe, Saudi Arabia, Senegal, Serbia, Seychelles, Sierra Leone, Sint Maarten (Dutch part), Slovakia, Slovenia, Somalia, South Africa, South Sudan, Spain, Sudan, Svalbard and Jan Mayen, Sweden, Switzerland, Syrian Arab Republic, Tajikistan, Tanzania, Togo, Tunisia, Turkey, Turkmenistan, Uganda, Ukraine, United Arab Emirates, United Kingdom, Uzbekistan, Western Sahara, Yemen, Zambia, Zimbabwe, Åland Islands",
+      "link": "https://himalayas.app/companies/hercules/jobs/technical-customer-support-engineer-emea-weekend-coverage-7078136095?utm_source=api",
+      "score": 35,
+      "reason": "Geographic and timezone mismatch for weekend coverage, and potential mismatch in expected ticket volume for an entry-level role.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-28",
+      "source": "Himalayas",
+      "summary": "This role is for a Technical Customer Support Engineer with weekend coverage. While it mentions modern web fundamentals and debugging, the core focus is on high-volume customer support and incident management, which doesn't align with the candidate's AI + Full-Stack Developer positioning.",
+      "date_posted": "1798426873",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "The role requires weekend coverage (Thursday to Monday) and the candidate is based in Morocco (UTC+0/+1), which is not compatible with typical EMEA weekend coverage expectations and may lead to timezo",
+      "geographic_scope": "EMEA",
+      "remote_type": "REMOTE",
+      "seniority": "UNKNOWN",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "The role's primary focus on customer support and high ticket volume does not align with the candidate's AI/Full-Stack development aspirations.",
+        "Potential timezone conflicts for weekend coverage from Morocco."
+      ],
+      "recommended_project": "",
+      "application_url": "https://himalayas.app/companies/hercules/jobs/technical-customer-support-engineer-emea-weekend-coverage-7078136095?utm_source=api",
+      "is_new": true
+    },
     {
       "url": "https://jobicy.com/jobs/171835-software-engineer-python-cloud-graduate-level-2",
       "title": "Software Engineer – Python – Cloud – graduate level",
@@ -32,7 +68,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/171835-software-engineer-python-cloud-graduate-level-2",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://de.linkedin.com/jobs/view/junior-full-stack-developer-at-good-in-cart-4505295596&ct=ga&cd=CAIyHGQxMDVhYmIzN2ViNmM0Mzk6Y29tOmZyOlVTOkw&usg=AOvVaw2qK1NSWwcabp821NFiOYw9",
@@ -67,7 +103,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://de.linkedin.com/jobs/view/junior-full-stack-developer-at-good-in-cart-4505295596&ct=ga&cd=CAIyHGQxMDVhYmIzN2ViNmM0Mzk6Y29tOmZyOlVTOkw&usg=AOvVaw2qK1NSWwcabp821NFiOYw9",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.fr/jobs/companies/alta-ares/ml-engineer-internship-paris-491049",
@@ -100,7 +136,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.fr/jobs/companies/alta-ares/ml-engineer-internship-paris-491049",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/172060-safety-engineer-backend-leaning-2",
@@ -133,7 +169,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/172060-safety-engineer-backend-leaning-2",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/ai-scientist-internship-masters-or-phd-paris-454966",
@@ -168,7 +204,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.fr/jobs/companies/mistralai/ai-scientist-internship-masters-or-phd-paris-454966",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/172018-full-stack-web-engineer-python-react-3",
@@ -204,7 +240,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/172018-full-stack-web-engineer-python-react-3",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/172057-full-stack-engineer-15",
@@ -237,7 +273,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/172057-full-stack-engineer-15",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.co.uk/jobs/companies/alertmedia-sourced/sr-ai-ml-engineer-uk-london-123390",
@@ -273,7 +309,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.co.uk/jobs/companies/alertmedia-sourced/sr-ai-ml-engineer-uk-london-123390",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.co.uk/jobs/companies/charlesriverassociates/2027-bachelors-graduates-analyst-european-competition-practice-london-325826",
@@ -309,7 +345,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.co.uk/jobs/companies/charlesriverassociates/2027-bachelors-graduates-analyst-european-competition-practice-london-325826",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://au.linkedin.com/jobs/view/entry-level-data-entry-fully-remote-at-morgan-mai-international-4505285880&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1MR1KtKVdJ9vrJtuPLC8fF",
@@ -345,7 +381,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://au.linkedin.com/jobs/view/entry-level-data-entry-fully-remote-at-morgan-mai-international-4505285880&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1MR1KtKVdJ9vrJtuPLC8fF",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://sg.linkedin.com/jobs/view/data-entry-specialist-entry-level-remote-at-municipality-of-haifa-4505286834&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0MO1I7GRH3q_1ByrIukcNp",
@@ -380,7 +416,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://sg.linkedin.com/jobs/view/data-entry-specialist-entry-level-remote-at-municipality-of-haifa-4505286834&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0MO1I7GRH3q_1ByrIukcNp",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/172089-actuarial-associate-uk-13",
@@ -417,7 +453,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/172089-actuarial-associate-uk-13",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-mama-earth-organics-4506630196&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1dUvPtmjyg9YU6q35GPz3h",
@@ -453,7 +489,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-mama-earth-organics-4506630196&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1dUvPtmjyg9YU6q35GPz3h",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/ostrom/junior-growth-associate-berlin-418509",
@@ -486,7 +522,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.com/jobs/companies/ostrom/junior-growth-associate-berlin-418509",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/172207-full-stack-engineer-16",
@@ -521,7 +557,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/172207-full-stack-engineer-16",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/172214-founding-engineer-3",
@@ -554,7 +590,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/172214-founding-engineer-3",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://himalayas.app/companies/lockheed-martin-corporation/jobs/a-ai-machine-learning-engineering-sr-7108995511?utm_source=api",
@@ -590,7 +626,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://himalayas.app/companies/lockheed-martin-corporation/jobs/a-ai-machine-learning-engineering-sr-7108995511?utm_source=api",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/remote-processing-coordinator-entry-level-start-immediately-at-gad-n-tech-4504741365%3Fposition%3D24%26pageNum%3D0%26refId%3DS30xyK5dyrIdJCZ95wtVlw%253D%253D%26trackingId%3DnN%252FVi%252FKNz2KogvjNJPbVeg%253D%253D&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1GMxNRArR0iI1gqqCwjX6M",
@@ -625,7 +661,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/remote-processing-coordinator-entry-level-start-immediately-at-gad-n-tech-4504741365%3Fposition%3D24%26pageNum%3D0%26refId%3DS30xyK5dyrIdJCZ95wtVlw%253D%253D%26trackingId%3DnN%252FVi%252FKNz2KogvjNJPbVeg%253D%253D&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1GMxNRArR0iI1gqqCwjX6M",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://gr.linkedin.com/jobs/view/entry-level-data-entry-fully-remote-at-municipality-of-haifa-4505509415&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2KUtXGvOrqaAv5uDAThhTn",
@@ -661,7 +697,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://gr.linkedin.com/jobs/view/entry-level-data-entry-fully-remote-at-municipality-of-haifa-4505509415&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2KUtXGvOrqaAv5uDAThhTn",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/graduate-product-designer-2027-london-37678",
@@ -696,7 +732,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/graduate-product-designer-2027-london-37678",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.co.uk/jobs/companies/charlesriverassociates/2027-masters-graduates-consulting-associate-european-competition-practice-london-85648",
@@ -729,7 +765,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.co.uk/jobs/companies/charlesriverassociates/2027-masters-graduates-consulting-associate-european-competition-practice-london-85648",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-clerk-entry-level-remote-at-paize-fietsen-4506603481&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1dt6V7pzWrCFi7-WIWOuIN",
@@ -765,7 +801,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-clerk-entry-level-remote-at-paize-fietsen-4506603481&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1dt6V7pzWrCFi7-WIWOuIN",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://ie.linkedin.com/jobs/view/data-entry-clerk-fully-remote-entry-level-at-municipality-of-haifa-4505284933&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1qEmJHaDTRbXqIS4QT8WAH",
@@ -801,7 +837,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://ie.linkedin.com/jobs/view/data-entry-clerk-fully-remote-entry-level-at-municipality-of-haifa-4505284933&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1qEmJHaDTRbXqIS4QT8WAH",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-assistant-remote-at-municipality-of-haifa-4506644717&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw05_hPMsYrUpd1DbryRBSM4",
@@ -837,7 +873,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-assistant-remote-at-municipality-of-haifa-4506644717&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw05_hPMsYrUpd1DbryRBSM4",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-daughterly-companions-llc-4506644720%3Fposition%3D24%26pageNum%3D0%26refId%3D7OWi68cYZmZoKgFwg08vTg%253D%253D%26trackingId%3DVxQxdl9pDlsqRsmbn%252Fya6Q%253D%253D&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2TUeO6q9Wcd0sFQ3x_gMeG",
@@ -873,7 +909,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-daughterly-companions-llc-4506644720%3Fposition%3D24%26pageNum%3D0%26refId%3D7OWi68cYZmZoKgFwg08vTg%253D%253D%26trackingId%3DVxQxdl9pDlsqRsmbn%252Fya6Q%253D%253D&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2TUeO6q9Wcd0sFQ3x_gMeG",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-clerk-fully-remote-entry-level-at-pixowl-4506645709&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1yYniU-h1mxxYLkxXu1ygz",
@@ -908,7 +944,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-clerk-fully-remote-entry-level-at-pixowl-4506645709&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1yYniU-h1mxxYLkxXu1ygz",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://ae.linkedin.com/jobs/view/entry-level-data-entry-fully-remote-at-torun-symphony-orchestra-4505526467&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2iSa251fUQCJU3eZtmMRRt",
@@ -941,7 +977,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://ae.linkedin.com/jobs/view/entry-level-data-entry-fully-remote-at-torun-symphony-orchestra-4505526467&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2iSa251fUQCJU3eZtmMRRt",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://ie.linkedin.com/jobs/view/entry-level-data-entry-clerk-part-time-remote-at-municipality-of-haifa-4505517833&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2iQ-t6PB9yS9jr08lfqjbh",
@@ -977,7 +1013,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://ie.linkedin.com/jobs/view/entry-level-data-entry-clerk-part-time-remote-at-municipality-of-haifa-4505517833&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2iQ-t6PB9yS9jr08lfqjbh",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-kanta-electric-corp-4506393918&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3bQW0GwYvZAsgwLVgeCdMP",
@@ -1013,7 +1049,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-kanta-electric-corp-4506393918&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3bQW0GwYvZAsgwLVgeCdMP",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://weworkremotely.com/remote-jobs/business-web-solutions-full-stack-development-intern-trainee-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
@@ -178364,10 +178400,10 @@
       "is_new": false
     }
   ],
-  "count": 5245,
+  "count": 5246,
   "keepers": 681,
-  "fresh": 4589,
-  "new_today": 29,
+  "fresh": 4590,
+  "new_today": 1,
   "apply_now": 128,
   "apply": 117,
   "consider": 129,
