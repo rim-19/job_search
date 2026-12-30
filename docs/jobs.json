@@ -1,6 +1,249 @@
 {
-  "generated": "2026-12-29",
+  "generated": "2026-12-30",
   "jobs": [
+    {
+      "url": "https://jobicy.com/jobs/173201-fullstack-python-developer-freelance",
+      "title": "Fullstack Python Developer - freelance",
+      "company": "Lingaro",
+      "location": "Poland",
+      "link": "https://jobicy.com/jobs/173201-fullstack-python-developer-freelance",
+      "score": 25,
+      "reason": "The job is located in Poland, which is outside the candidate's acceptable geographic scope as they cannot relocate and have specific remote work preferences.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-30",
+      "source": "Jobicy",
+      "summary": "This role requires the candidate to be based in Poland, which conflicts with their stated geographic restrictions. The candidate is seeking remote roles worldwide or within Morocco/Africa/MENA/EMEA with specific timezone considerations, or on-site/hybrid roles only in Casablanca or Rabat.",
+      "date_posted": "2026-12-29T18:12:30+00:00",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Geographic mismatch: Role is in Poland, candidate cannot relocate and has specific geographic restrictions.",
+      "geographic_scope": "COUNTRY_SPECIFIC",
+      "remote_type": "UNKNOWN",
+      "seniority": "UNKNOWN",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Geographic location"
+      ],
+      "recommended_project": "",
+      "application_url": "https://jobicy.com/jobs/173201-fullstack-python-developer-freelance",
+      "is_new": true
+    },
+    {
+      "url": "https://himalayas.app/companies/techstars/jobs/backend-engineer?utm_source=api",
+      "title": "Backend Engineer",
+      "company": "Techstars",
+      "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+      "link": "https://himalayas.app/companies/techstars/jobs/backend-engineer?utm_source=api",
+      "score": 20,
+      "reason": "The candidate is not eligible due to the geographic location of the role, which falls outside of her acceptable remote work regions.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-30",
+      "source": "Himalayas",
+      "summary": "This role is for a Backend Engineer at Techstars. The description focuses on data pipelines, cloud infrastructure, and Kubernetes. The candidate's skills in backend development are relevant, but the geographic constraints make this role ineligible.",
+      "date_posted": "1798588766",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Geographic mismatch: Role is based in Americas/Caribbean, candidate cannot relocate and has specific geographic restrictions.",
+      "geographic_scope": "COUNTRY_SPECIFIC",
+      "remote_type": "REMOTE",
+      "seniority": "UNKNOWN",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [],
+      "recommended_project": "",
+      "application_url": "https://himalayas.app/companies/techstars/jobs/backend-engineer?utm_source=api",
+      "is_new": true
+    },
+    {
+      "url": "https://himalayas.app/companies/swissborg/jobs/software-engineer-propr-xyz?utm_source=api",
+      "title": "Software Engineer | Propr.xyz",
+      "company": "SwissBorg",
+      "location": "Switzerland",
+      "link": "https://himalayas.app/companies/swissborg/jobs/software-engineer-propr-xyz?utm_source=api",
+      "score": 15,
+      "reason": "The role explicitly requires 5+ years of production backend experience, making the candidate ineligible.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-30",
+      "source": "Himalayas",
+      "summary": "This role is for a Software Engineer at Propr.xyz, focusing on backend services for a prop firm OS leveraging blockchain. It requires significant experience in trading systems and distributed systems.",
+      "date_posted": "1798588721",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Requires 5+ years of production backend experience, which the candidate does not possess.",
+      "geographic_scope": "COUNTRY_SPECIFIC",
+      "remote_type": "UNKNOWN",
+      "seniority": "SENIOR",
+      "min_years": 5,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Minimum experience requirement of 5+ years."
+      ],
+      "recommended_project": "",
+      "application_url": "https://himalayas.app/companies/swissborg/jobs/software-engineer-propr-xyz?utm_source=api",
+      "is_new": true
+    },
+    {
+      "url": "https://jobicy.com/jobs/173178-full-stack-ai-engineer-3",
+      "title": "Full Stack AI Engineer",
+      "company": "3Y Health",
+      "location": "Canada",
+      "link": "https://jobicy.com/jobs/173178-full-stack-ai-engineer-3",
+      "score": 10,
+      "reason": "The candidate is geographically ineligible for this role as it is located in Canada and they cannot relocate.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-30",
+      "source": "Jobicy",
+      "summary": "This role is in Canada, which conflicts with the candidate's geographic constraints. The candidate is based in Morocco and cannot relocate. Therefore, this opportunity is not a good fit.",
+      "date_posted": "2026-12-29T16:56:12+00:00",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Location mismatch: Job is in Canada, candidate cannot relocate.",
+      "geographic_scope": "UNKNOWN",
+      "remote_type": "UNKNOWN",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Geographic ineligibility"
+      ],
+      "recommended_project": "",
+      "application_url": "https://jobicy.com/jobs/173178-full-stack-ai-engineer-3",
+      "is_new": true
+    },
+    {
+      "url": "https://jobicy.com/jobs/172965-support-engineer-apac-weekends-2",
+      "title": "Support Engineer (APAC - Weekends)",
+      "company": "Supabase",
+      "location": "APAC",
+      "link": "https://jobicy.com/jobs/172965-support-engineer-apac-weekends-2",
+      "score": 10,
+      "reason": "The role requires 3+ years of experience in customer support, which the candidate does not possess. Additionally, the APAC timezone is a significant geographic mismatch.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-30",
+      "source": "Jobicy",
+      "summary": "This role is for a Support Engineer at Supabase, requiring 3+ years of developer support experience and proficiency in SQL. The candidate is an early-career developer with limited support experience and a timezone mismatch.",
+      "date_posted": "2026-12-29T03:17:46+00:00",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Geographic mismatch: Role requires APAC timezone, candidate is UTC+0/+1.",
+      "geographic_scope": "OTHER",
+      "remote_type": "REMOTE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": 3,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Experience requirement (3+ years)",
+        "Geographic timezone (APAC)"
+      ],
+      "recommended_project": "",
+      "application_url": "https://jobicy.com/jobs/172965-support-engineer-apac-weekends-2",
+      "is_new": true
+    },
+    {
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-clerk-fully-remote-entry-level-at-claire-murphy-consulting-limited-4506234098&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2KKAPD9z9n5eByXjfpTsot",
+      "title": "Data Entry Clerk (Fully Remote ) - Entry Level",
+      "company": "Claire Murphy Consulting Limited - LinkedIn",
+      "location": "Remote",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-clerk-fully-remote-entry-level-at-claire-murphy-consulting-limited-4506234098&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2KKAPD9z9n5eByXjfpTsot",
+      "score": 5,
+      "reason": "The candidate is not eligible for this role due to geographic restrictions, as the position is based in the United States and the candidate cannot relocate or work there.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-30",
+      "source": "Google Alert 8",
+      "summary": "This role is for a Data Entry Clerk, which does not align with the candidate's specialization as an AI + Full-Stack Software Developer. The candidate's technical skills and project experience are significantly overqualified for this position.",
+      "date_posted": "2026-12-29T21:19:58Z",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Location mismatch: Role is in the United States, candidate cannot relocate or work there.",
+      "geographic_scope": "US_ONLY",
+      "remote_type": "REMOTE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Technical skills mismatch",
+        "Geographic ineligibility"
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-clerk-fully-remote-entry-level-at-claire-murphy-consulting-limited-4506234098&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2KKAPD9z9n5eByXjfpTsot",
+      "is_new": true
+    },
+    {
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-associate-at-ridgeford-operations-4506218493&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2SNc37uUj0lcxunUHBA5cI",
+      "title": "Data Entry Associate",
+      "company": "Ridgeford Operations — Tampa, FL | LinkedIn Jobs",
+      "location": "Remote",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-associate-at-ridgeford-operations-4506218493&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2SNc37uUj0lcxunUHBA5cI",
+      "score": 5,
+      "reason": "The candidate is not eligible for this role due to geographic restrictions and work authorization requirements.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-30",
+      "source": "Google Alert 8",
+      "summary": "This role is for a Data Entry Associate in Tampa, FL. The candidate is a full-stack developer specializing in AI and is based in Morocco.",
+      "date_posted": "2026-12-29T15:10:05Z",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Geographic mismatch: Role is in Tampa, FL, USA, requiring US work authorization which the candidate does not have.",
+      "geographic_scope": "US_ONLY",
+      "remote_type": "REMOTE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [],
+      "recommended_project": "",
+      "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-associate-at-ridgeford-operations-4506218493&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2SNc37uUj0lcxunUHBA5cI",
+      "is_new": true
+    },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/unpaid-internship-ai-stable-diffusion-generative-ai-image-generation-berlin-291649",
       "title": "Unpaid Internship- AI-Stable diffusion & Generative AI Image generation",
@@ -34,7 +277,7 @@
       ],
       "recommended_project": "Ghazala AI",
       "application_url": "https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/unpaid-internship-ai-stable-diffusion-generative-ai-image-generation-berlin-291649",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.co.uk/jobs/companies/writer/software-engineer-agents-uk-london-342966",
@@ -69,7 +312,7 @@
       ],
       "recommended_project": "Nexus AI",
       "application_url": "https://www.arbeitnow.co.uk/jobs/companies/writer/software-engineer-agents-uk-london-342966",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/Barnaba20285061/status/2137579075245953160&ct=ga&cd=CAIyHDY0YjI5MDU5NTgxMzNlOGE6Y29tOmZyOlVTOkw&usg=AOvVaw2NHq0JM8n9k6IyrhgtDgEF",
@@ -102,7 +345,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/Barnaba20285061/status/2137579075245953160&ct=ga&cd=CAIyHDY0YjI5MDU5NTgxMzNlOGE6Y29tOmZyOlVTOkw&usg=AOvVaw2NHq0JM8n9k6IyrhgtDgEF",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/atrya/internship-founders-associate-berlin-310821",
@@ -138,7 +381,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.com/jobs/companies/atrya/internship-founders-associate-berlin-310821",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://himalayas.app/companies/prc-saltillo/jobs/software-engineer?utm_source=api",
@@ -171,7 +414,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://himalayas.app/companies/prc-saltillo/jobs/software-engineer?utm_source=api",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/drevise/full-stack-product-engineer-berlin-236579",
@@ -206,7 +449,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.com/jobs/companies/drevise/full-stack-product-engineer-berlin-236579",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/172831-techical-support",
@@ -242,7 +485,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/172831-techical-support",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://himalayas.app/companies/concentrix/jobs/net-developer-react-experience-required?utm_source=api",
@@ -275,7 +518,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://himalayas.app/companies/concentrix/jobs/net-developer-react-experience-required?utm_source=api",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://himalayas.app/companies/coalition/jobs/actuarial-analyst-intern-3879985974?utm_source=api",
@@ -308,7 +551,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://himalayas.app/companies/coalition/jobs/actuarial-analyst-intern-3879985974?utm_source=api",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://ie.linkedin.com/jobs/view/entry-level-data-entry-clerk-fully-remote-at-claire-murphy-consulting-limited-4506888762&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3hQt9DbJgyORND8jO73pNe",
@@ -344,7 +587,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://ie.linkedin.com/jobs/view/entry-level-data-entry-clerk-fully-remote-at-claire-murphy-consulting-limited-4506888762&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3hQt9DbJgyORND8jO73pNe",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-client-representative-work-from-home-at-trenkle-agency-4505593918&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1G5dtXzckgQUTg-cn3kpIR",
@@ -379,7 +622,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-client-representative-work-from-home-at-trenkle-agency-4505593918&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1G5dtXzckgQUTg-cn3kpIR",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/become-a-coldwell-banker-real-estate-agent-%25E2%2580%2593-entry-level-and-experienced-at-coldwell-banker-4505029181&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1vrMGmLY_GOJbcjRP9M2Ik",
@@ -414,7 +657,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/become-a-coldwell-banker-real-estate-agent-%25E2%2580%2593-entry-level-and-experienced-at-coldwell-banker-4505029181&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1vrMGmLY_GOJbcjRP9M2Ik",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-part-time-remote-at-wezp-4506818414&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1cfKFEy0oY0sm4kg5XnoQU",
@@ -450,7 +693,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-part-time-remote-at-wezp-4506818414&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1cfKFEy0oY0sm4kg5XnoQU",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-areas-4506813504&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3VNeA53a_uWQjVzWH93jOQ",
@@ -483,7 +726,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-areas-4506813504&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3VNeA53a_uWQjVzWH93jOQ",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://dk.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-claire-murphy-consulting-limited-4505825809&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1v9rhcNM3I5_BDC3u7yy4w",
@@ -518,7 +761,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://dk.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-claire-murphy-consulting-limited-4505825809&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1v9rhcNM3I5_BDC3u7yy4w",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://be.linkedin.com/jobs/view/data-entry-clerk-fully-remote-entry-level-at-claire-murphy-consulting-limited-4505833525&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2qP7aFPQcym8ylDuSZlRmU",
@@ -554,7 +797,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://be.linkedin.com/jobs/view/data-entry-clerk-fully-remote-entry-level-at-claire-murphy-consulting-limited-4505833525&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2qP7aFPQcym8ylDuSZlRmU",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-wezp-4506236012&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw06gt59dGwJqcIvfE5M0yxy",
@@ -590,7 +833,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-wezp-4506236012&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw06gt59dGwJqcIvfE5M0yxy",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-remote-forex-and-crypto-trader-firm-funded-at-maverick-trading-4505075975&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3vhSUjd6mIYO19Cufqhj5q",
@@ -625,7 +868,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-remote-forex-and-crypto-trader-firm-funded-at-maverick-trading-4505075975&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3vhSUjd6mIYO19Cufqhj5q",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.fr/jobs/companies/groupe-fondasol/stage-pfe-ingenieur-geotechnique-f-h-avignon-163044",
@@ -658,7 +901,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.fr/jobs/companies/groupe-fondasol/stage-pfe-ingenieur-geotechnique-f-h-avignon-163044",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-die-unternehmensgef%25C3%25A4hrten-gmbh-4507047491&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2fIEej_Jr58vjvnmfJk1CZ",
@@ -691,7 +934,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-die-unternehmensgef%25C3%25A4hrten-gmbh-4507047491&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2fIEej_Jr58vjvnmfJk1CZ",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-part-time-remote-at-mikro-technik-ltd-4506803804&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1BBvF1oWfBtBLNADxoFX8E",
@@ -726,7 +969,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-part-time-remote-at-mikro-technik-ltd-4506803804&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1BBvF1oWfBtBLNADxoFX8E",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-mikro-technik-ltd-4507062116&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2052Q-C_sA75z86Wu4NrHs",
@@ -762,7 +1005,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-mikro-technik-ltd-4507062116&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2052Q-C_sA75z86Wu4NrHs",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://himalayas.app/companies/hercules/jobs/technical-customer-support-engineer-emea-weekend-coverage-7078136095?utm_source=api",
@@ -179551,10 +179794,10 @@
       "is_new": false
     }
   ],
-  "count": 5279,
+  "count": 5286,
   "keepers": 682,
-  "fresh": 4623,
-  "new_today": 22,
+  "fresh": 4630,
+  "new_today": 7,
   "apply_now": 128,
   "apply": 118,
   "consider": 129,
