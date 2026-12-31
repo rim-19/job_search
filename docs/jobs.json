@@ -1,6 +1,141 @@
 {
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "jobs": [
+    {
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/techary/graduate-developer-orpington-55847",
+      "title": "Graduate Developer",
+      "company": "Techary",
+      "location": "Orpington",
+      "link": "https://www.arbeitnow.co.uk/jobs/companies/techary/graduate-developer-orpington-55847",
+      "score": 40,
+      "reason": "The role is an on-site Graduate Developer position in Orpington, UK, which is not geographically eligible for the candidate and requires UK work authorization.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-31",
+      "source": "Arbeitnow",
+      "summary": "This is a Graduate Developer role at Techary, a company focused on redefining technology procurement and support. The position is based in Orpington, UK, and involves joining the technical operations team.",
+      "date_posted": "1798667718",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Location is Orpington, UK, which requires UK work authorization and is outside the candidate's acceptable geographic scope.",
+      "geographic_scope": "COUNTRY_SPECIFIC",
+      "remote_type": "ONSITE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [],
+      "recommended_project": "",
+      "application_url": "https://www.arbeitnow.co.uk/jobs/companies/techary/graduate-developer-orpington-55847",
+      "is_new": true
+    },
+    {
+      "url": "https://jobicy.com/jobs/173582-demo-engineer",
+      "title": "Demo Engineer",
+      "company": "LaunchDarkly",
+      "location": "USA",
+      "link": "https://jobicy.com/jobs/173582-demo-engineer",
+      "score": 35,
+      "reason": "The role is located in the USA and requires 1-2 years of experience, which is a potential fit for the candidate's skills. However, the geographic location and likely work authorization requirements make this role ineligible.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-31",
+      "source": "Jobicy",
+      "summary": "This role is for an early-career Demo Engineer at LaunchDarkly, focusing on building demo applications and workshops, including AI demos. It requires 1-2 years of software development experience.",
+      "date_posted": "2026-12-30T21:41:51+00:00",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Geographic mismatch: Role is in the USA and likely requires US work authorization, which the candidate cannot obtain.",
+      "geographic_scope": "COUNTRY_SPECIFIC",
+      "remote_type": "ONSITE",
+      "seniority": "EARLY_CAREER",
+      "min_years": 1,
+      "max_years": 2,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Geographic eligibility",
+        "Work authorization"
+      ],
+      "recommended_project": "",
+      "application_url": "https://jobicy.com/jobs/173582-demo-engineer",
+      "is_new": true
+    },
+    {
+      "url": "https://www.arbeitnow.ch/jobs/companies/callista-group-ag/applikationsentwickler-zurich-151634",
+      "title": "Applikationsentwickler",
+      "company": "Callista Group AG",
+      "location": "Zürich, Zürich, Switzerland",
+      "link": "https://www.arbeitnow.ch/jobs/companies/callista-group-ag/applikationsentwickler-zurich-151634",
+      "score": 15,
+      "reason": "The role requires on-site presence in Zurich, Switzerland, which is outside the candidate's geographic constraints. Additionally, the description implies a need for 'erfahrenen' (experienced) developers, suggesting a seniority level beyond junior/early-career.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-31",
+      "source": "Arbeitnow",
+      "summary": "This role is for an experienced Java Full-Stack Developer at Callista Group AG in Zurich, Switzerland. It involves developing and maintaining web applications for investment research, with a focus on Java, Spring Boot, and Angular/TypeScript.",
+      "date_posted": "1798677094",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Geographic mismatch: Role is on-site in Switzerland, candidate cannot relocate.",
+      "geographic_scope": "COUNTRY_SPECIFIC",
+      "remote_type": "ONSITE",
+      "seniority": "MID",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [],
+      "recommended_project": "",
+      "application_url": "https://www.arbeitnow.ch/jobs/companies/callista-group-ag/applikationsentwickler-zurich-151634",
+      "is_new": true
+    },
+    {
+      "url": "https://jobicy.com/jobs/173554-site-reliability-engineer-in-hardware-infrastructure",
+      "title": "Site Reliability Engineer in Hardware Infrastructure",
+      "company": "Nebius",
+      "location": "Europe",
+      "link": "https://jobicy.com/jobs/173554-site-reliability-engineer-in-hardware-infrastructure",
+      "score": 15,
+      "reason": "This role is for an on-site Site Reliability Engineer in Europe, which is geographically ineligible for the candidate. The focus on hardware infrastructure and SRE is also a poor technical fit compared to the candidate's AI and full-stack development specialization.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2026-12-31",
+      "source": "Jobicy",
+      "summary": "The candidate is an AI + Full-Stack Software Developer specializing in AI-first applications. They are seeking junior/entry-level developer roles.",
+      "date_posted": "2026-12-30T19:30:52+00:00",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Role requires on-site presence in Europe and potentially EU work authorization, which the candidate cannot fulfill.",
+      "geographic_scope": "EUROPE",
+      "remote_type": "ONSITE",
+      "seniority": "UNKNOWN",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [],
+      "recommended_project": "",
+      "application_url": "https://jobicy.com/jobs/173554-site-reliability-engineer-in-hardware-infrastructure",
+      "is_new": true
+    },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/bjak/applied-ai-engineer-germany-332783",
       "title": "Applied AI Engineer",
@@ -34,7 +169,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.com/jobs/companies/bjak/applied-ai-engineer-germany-332783",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/it-nunweiler-gmbh/junior-ai-engineer-vollzeit-hannover-27822",
@@ -67,7 +202,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.com/jobs/companies/it-nunweiler-gmbh/junior-ai-engineer-vollzeit-hannover-27822",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/173391-software-engineer-i-remote-eligible-2",
@@ -100,7 +235,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/173391-software-engineer-i-remote-eligible-2",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.co.uk/jobs/companies/adclear/product-engineer-london-441479",
@@ -133,7 +268,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.co.uk/jobs/companies/adclear/product-engineer-london-441479",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/173201-fullstack-python-developer-freelance",
@@ -168,7 +303,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/173201-fullstack-python-developer-freelance",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/bjak/full-stack-engineer-germany-139064",
@@ -201,7 +336,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.com/jobs/companies/bjak/full-stack-engineer-germany-139064",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/bjak/applied-ai-engineer-ai-finance-agent-germany-419228",
@@ -236,7 +371,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.com/jobs/companies/bjak/applied-ai-engineer-ai-finance-agent-germany-419228",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://himalayas.app/companies/techstars/jobs/backend-engineer?utm_source=api",
@@ -269,7 +404,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://himalayas.app/companies/techstars/jobs/backend-engineer?utm_source=api",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://himalayas.app/companies/swissborg/jobs/software-engineer-propr-xyz?utm_source=api",
@@ -304,7 +439,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://himalayas.app/companies/swissborg/jobs/software-engineer-propr-xyz?utm_source=api",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/173386-software-engineer-ii-ai-experience-remote-eligible",
@@ -339,7 +474,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/173386-software-engineer-ii-ai-experience-remote-eligible",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/proxima-fusion-gmbh/software-engineer-simulation-platform-munich-53324",
@@ -372,7 +507,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.com/jobs/companies/proxima-fusion-gmbh/software-engineer-simulation-platform-munich-53324",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobs.ashbyhq.com/resend/7da26fc5-1958-43f2-97dd-7df9a8256119",
@@ -405,7 +540,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://jobs.ashbyhq.com/resend/7da26fc5-1958-43f2-97dd-7df9a8256119",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/173178-full-stack-ai-engineer-3",
@@ -440,7 +575,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/173178-full-stack-ai-engineer-3",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/172965-support-engineer-apac-weekends-2",
@@ -476,7 +611,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/172965-support-engineer-apac-weekends-2",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-management-trainee-%25E2%2580%2593-remote-at-american-income-life-insurance-company-4507324995&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0K9rA5YZZv3FcxFWuAkQfV",
@@ -512,7 +647,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-management-trainee-%25E2%2580%2593-remote-at-american-income-life-insurance-company-4507324995&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0K9rA5YZZv3FcxFWuAkQfV",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/remote-travel-planner-entry-level-at-dream-career-network-4507340006&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0AdX5fhSHvGCdUrAOXYL8r",
@@ -548,7 +683,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/remote-travel-planner-entry-level-at-dream-career-network-4507340006&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0AdX5fhSHvGCdUrAOXYL8r",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/173482-sr-software-engineer-ii-ai-experience-remote-eligible",
@@ -584,7 +719,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/173482-sr-software-engineer-ii-ai-experience-remote-eligible",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/173455-software-engineer-automation-and-integrations-legal-technology",
@@ -617,7 +752,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/173455-software-engineer-automation-and-integrations-legal-technology",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-fully-remote-at-airliner-dispatch-aviation-career-products-4506535494%3Fposition%3D12%26pageNum%3D0%26refId%3D7qP%252FFXwFJa5LEQTAhQ1iiA%253D%253D%26trackingId%3D7BafKxxYQ47pyQEwHyhahg%253D%253D&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2rVPbaagSgR-NO3PmFwaPR",
@@ -653,7 +788,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-fully-remote-at-airliner-dispatch-aviation-career-products-4506535494%3Fposition%3D12%26pageNum%3D0%26refId%3D7qP%252FFXwFJa5LEQTAhQ1iiA%253D%253D%26trackingId%3D7BafKxxYQ47pyQEwHyhahg%253D%253D&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2rVPbaagSgR-NO3PmFwaPR",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-clerk-fully-remote-entry-level-at-claire-murphy-consulting-limited-4506234098&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2KKAPD9z9n5eByXjfpTsot",
@@ -689,7 +824,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-clerk-fully-remote-entry-level-at-claire-murphy-consulting-limited-4506234098&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2KKAPD9z9n5eByXjfpTsot",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-associate-at-ridgeford-operations-4506218493&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2SNc37uUj0lcxunUHBA5cI",
@@ -722,7 +857,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-associate-at-ridgeford-operations-4506218493&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2SNc37uUj0lcxunUHBA5cI",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://nz.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-die-unternehmensgef%25C3%25A4hrten-gmbh-4506286493&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0DH4yURE3iAeOe3qwJQyko",
@@ -758,7 +893,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://nz.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-die-unternehmensgef%25C3%25A4hrten-gmbh-4506286493&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0DH4yURE3iAeOe3qwJQyko",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-elektro-bartels-gmbh-4507324708&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1oWQ5GWIsZGSjoNnqGeO9q",
@@ -794,7 +929,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-elektro-bartels-gmbh-4507324708&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1oWQ5GWIsZGSjoNnqGeO9q",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://nz.linkedin.com/jobs/view/entry-level-data-entry-clerk-fully-remote-at-die-unternehmensgef%25C3%25A4hrten-gmbh-4506291219&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0lr_DacRnEPr2dQ60oFXam",
@@ -830,7 +965,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://nz.linkedin.com/jobs/view/entry-level-data-entry-clerk-fully-remote-at-die-unternehmensgef%25C3%25A4hrten-gmbh-4506291219&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0lr_DacRnEPr2dQ60oFXam",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-business-development-associate-remote-at-globe-life-american-income-division-fisher-organization-4507395090&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3eHsm2683-aPHNpaicHVHE",
@@ -865,7 +1000,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-business-development-associate-remote-at-globe-life-american-income-division-fisher-organization-4507395090&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3eHsm2683-aPHNpaicHVHE",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-specialist-entry-level-remote-at-airliner-dispatch-aviation-career-products-4506531755&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2lalrTD1yQFBwOqv9C_1_T",
@@ -900,7 +1035,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-specialist-entry-level-remote-at-airliner-dispatch-aviation-career-products-4506531755&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2lalrTD1yQFBwOqv9C_1_T",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-specialist-entry-level-remote-at-claire-murphy-consulting-limited-4507381496&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3lxLnqwVsJw803VO9v2lll",
@@ -936,7 +1071,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-specialist-entry-level-remote-at-claire-murphy-consulting-limited-4507381496&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3lxLnqwVsJw803VO9v2lll",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-gootlek-bv-4506521964&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3HGYyhR3wmKLeXm3UKPuAj",
@@ -972,7 +1107,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-gootlek-bv-4506521964&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3HGYyhR3wmKLeXm3UKPuAj",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-remote-data-entry-clerk-full-time-at-die-unternehmensgef%25C3%25A4hrten-gmbh-4507388104&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2pBf5DEtKAK4Klz3GkTAE7",
@@ -1008,7 +1143,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-remote-data-entry-clerk-full-time-at-die-unternehmensgef%25C3%25A4hrten-gmbh-4507388104&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2pBf5DEtKAK4Klz3GkTAE7",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-natick-public-works-dept-4507385363&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0mBrtFB7PVazg5XmfHEahl",
@@ -1044,7 +1179,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-natick-public-works-dept-4507385363&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0mBrtFB7PVazg5XmfHEahl",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/unpaid-internship-ai-stable-diffusion-generative-ai-image-generation-berlin-291649",
@@ -180596,10 +180731,10 @@
       "is_new": false
     }
   ],
-  "count": 5309,
+  "count": 5313,
   "keepers": 682,
-  "fresh": 4652,
-  "new_today": 30,
+  "fresh": 4656,
+  "new_today": 4,
   "apply_now": 128,
   "apply": 118,
   "consider": 129,
