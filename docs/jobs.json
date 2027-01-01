@@ -1,6 +1,253 @@
 {
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "jobs": [
+    {
+      "url": "https://www.arbeitnow.com/jobs/companies/vansprint-gmbh/ai-automation-engineer-darmstadt-328488",
+      "title": "AI Automation Engineer (m/w/d)",
+      "company": "VanSprint GmbH",
+      "location": "Darmstadt",
+      "link": "https://www.arbeitnow.com/jobs/companies/vansprint-gmbh/ai-automation-engineer-darmstadt-328488",
+      "score": 65,
+      "reason": "The role involves AI automation and workflow development, aligning with the candidate's AI/LLM skills and full-stack background, but the location is in Germany, which might require work authorization not explicitly stated as available.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2027-01-01",
+      "source": "Arbeitnow",
+      "summary": "This role focuses on AI automation and workflow development, which aligns well with the candidate's experience in building LLM products and AI agents. The technical requirements for Python/JavaScript, APIs, and LLMs are a strong match.",
+      "date_posted": "1798756230",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "priority": "CONSIDER",
+      "eligible_for_rim": "true",
+      "eligibility_reason": "Candidate is based in Morocco and the role is in Germany, but the job description does not explicitly state a need for EU work authorization, and the candidate's profile suggests openness to remote wo",
+      "geographic_scope": "EMEA",
+      "remote_type": "UNKNOWN",
+      "seniority": "EARLY_CAREER",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Location is in Germany (Darmstadt), which may require work authorization the candidate may not possess for on-site or hybrid roles. Remote work possibility needs clarification regarding work authorization."
+      ],
+      "recommended_project": "HR-Genius",
+      "application_url": "https://www.arbeitnow.com/jobs/companies/vansprint-gmbh/ai-automation-engineer-darmstadt-328488",
+      "is_new": true
+    },
+    {
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/johner-institut-gmbh/werkstudent-oder-pflichtpraktikant-im-bereich-softwareentwicklung-home-office-30851",
+      "title": "Werkstudent oder Pflichtpraktikant (m/w/d) im Bereich Softwareentwicklung",
+      "company": "Johner Institut Gmbh",
+      "location": "Home Office",
+      "link": "https://www.arbeitnow.co.uk/jobs/companies/johner-institut-gmbh/werkstudent-oder-pflichtpraktikant-im-bereich-softwareentwicklung-home-office-30851",
+      "score": 65,
+      "reason": "This is a Pflichtpraktikant (mandatory internship) or Werkstudent (student worker) role, fitting the candidate's early-career profile, but the primary tech stack (Typo3, Quarkus) has limited overlap with her stated skills, and the AI/LLM component is absent.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2027-01-01",
+      "source": "Arbeitnow",
+      "summary": "The role is an internship or student worker position in software development, requiring a student in computer science or a related field. It involves web application development, maintenance, and support, with a focus on Typo3 and React/Quarkus.",
+      "date_posted": "1798752756",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "priority": "CONSIDER",
+      "eligible_for_rim": "true",
+      "eligibility_reason": "Candidate meets geographic and work authorization requirements for remote work in EMEA, provided no EU work authorization is needed.",
+      "geographic_scope": "EMEA",
+      "remote_type": "REMOTE",
+      "seniority": "INTERN",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "required",
+      "gaps": [
+        "Limited overlap with candidate's core AI/LLM skills and preferred backend technologies (Node.js, FastAPI).",
+        "The role requires German language fluency, which is not explicitly stated by the candidate."
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.arbeitnow.co.uk/jobs/companies/johner-institut-gmbh/werkstudent-oder-pflichtpraktikant-im-bereich-softwareentwicklung-home-office-30851",
+      "is_new": true
+    },
+    {
+      "url": "https://www.arbeitnow.com/jobs/companies/rausgegangen-gmbh/fullstack-oder-backend-entwicklerin-koln-106263",
+      "title": "Fullstack Oder Backend Entwickler:in (M/W/D)",
+      "company": "Rausgegangen GmbH",
+      "location": "Köln",
+      "link": "https://www.arbeitnow.com/jobs/companies/rausgegangen-gmbh/fullstack-oder-backend-entwicklerin-koln-106263",
+      "score": 35,
+      "reason": "The job requires on-site presence in Cologne, Germany, which is outside the candidate's geographic constraints. While the tech stack has some overlap, the location is a hard disqualifier.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2027-01-01",
+      "source": "Arbeitnow",
+      "summary": "This role is for an on-site Fullstack or Backend Developer in Cologne, Germany. The company is building an event platform and seeks a developer to contribute to its ticketing system and overall technical development. The role mentions using AI coding tools and supporting junior developers.",
+      "date_posted": "1798752760",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Geographic mismatch: Role is on-site in Cologne, Germany, and the candidate cannot relocate.",
+      "geographic_scope": "COUNTRY_SPECIFIC",
+      "remote_type": "ONSITE",
+      "seniority": "EARLY_CAREER",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [],
+      "recommended_project": "",
+      "application_url": "https://www.arbeitnow.com/jobs/companies/rausgegangen-gmbh/fullstack-oder-backend-entwicklerin-koln-106263",
+      "is_new": true
+    },
+    {
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/%25F0%259F%258C%259F-remote-intake-specialist-%25E2%2580%2593-entry-level-immediate-hiring-at-gaia-x-hub-finland-4505759078&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw34_0U6Pj44q8EVyIKWehhS",
+      "title": "[ REMOTE ] Intake Specialist – Entry Level | Immediate Hiring",
+      "company": "Gaia-X Hub Finland",
+      "location": "Remote",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/%25F0%259F%258C%259F-remote-intake-specialist-%25E2%2580%2593-entry-level-immediate-hiring-at-gaia-x-hub-finland-4505759078&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw34_0U6Pj44q8EVyIKWehhS",
+      "score": 10,
+      "reason": "This role is an Intake Specialist, which is not a technical development role and does not align with the candidate's AI + Full-Stack Software Developer profile. Furthermore, the specified location (United States) makes the candidate geographically ineligible.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2027-01-01",
+      "source": "Google Alert 8",
+      "summary": "The candidate is an AI + Full-Stack Software Developer seeking technical roles. This position is for an Intake Specialist, which is outside their technical domain. The job's location in the United States also makes the candidate ineligible.",
+      "date_posted": "2026-12-31T15:44:29Z",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Location mismatch: The job is in the United States, and the candidate cannot relocate or work in the US.",
+      "geographic_scope": "US_ONLY",
+      "remote_type": "REMOTE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Role type mismatch",
+        "Geographic ineligibility"
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/%25F0%259F%258C%259F-remote-intake-specialist-%25E2%2580%2593-entry-level-immediate-hiring-at-gaia-x-hub-finland-4505759078&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw34_0U6Pj44q8EVyIKWehhS",
+      "is_new": true
+    },
+    {
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-fully-remote-at-fairsquare-4506729554&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1whawlOEZwwigRp2b78qRg",
+      "title": "Entry Level Data Entry (Fully Remote )",
+      "company": "FairSquare — United States | LinkedIn Jobs",
+      "location": "Remote",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-fully-remote-at-fairsquare-4506729554&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1whawlOEZwwigRp2b78qRg",
+      "score": 5,
+      "reason": "This role is for Entry Level Data Entry and is based in the United States, which is geographically ineligible for the candidate. The technical requirements are also not aligned with the candidate's AI and Full-Stack development specialization.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2027-01-01",
+      "source": "Google Alert 8",
+      "summary": "The candidate is an AI + Full-Stack Software Developer specializing in LLM applications. This role is for Entry Level Data Entry in the United States, making it a significant mismatch in terms of specialization and geographic eligibility.",
+      "date_posted": "2026-12-31T15:58:24Z",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Geographic mismatch: Role is US-based and likely requires US work authorization, which the candidate cannot provide.",
+      "geographic_scope": "US_ONLY",
+      "remote_type": "REMOTE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Technical skills mismatch",
+        "Geographic ineligibility"
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-fully-remote-at-fairsquare-4506729554&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1whawlOEZwwigRp2b78qRg",
+      "is_new": true
+    },
+    {
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-fairsquare-4506731482&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1qPo6wv3EDgzV2DN3rL2FU",
+      "title": "Entry-Level Virtual Data Entry Clerk ( Remote )",
+      "company": "FairSquare — United States | LinkedIn Jobs",
+      "location": "Remote",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-fairsquare-4506731482&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1qPo6wv3EDgzV2DN3rL2FU",
+      "score": 0,
+      "reason": "This role is for a Virtual Data Entry Clerk, which does not leverage the candidate's AI and Full-Stack Software Developer skills.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2027-01-01",
+      "source": "Google Alert 8",
+      "summary": "The candidate is an AI + Full-Stack Software Developer with expertise in Python, JavaScript, React, Node.js, and AI/LLM technologies. This role is for a data entry clerk, which is not a technical position.",
+      "date_posted": "2026-12-31T17:15:54Z",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Job title and description do not align with candidate's technical skills or career aspirations.",
+      "geographic_scope": "UNKNOWN",
+      "remote_type": "REMOTE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Technical skill mismatch"
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-fairsquare-4506731482&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1qPo6wv3EDgzV2DN3rL2FU",
+      "is_new": true
+    },
+    {
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-remote-data-entry-clerk-full-time-at-engenharia-r%25C3%25A1dio-4506735314&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1_ydN5MCEWCz_v8s6vnvi6",
+      "title": "Entry-Level Remote Data Entry Clerk (Full-Time)",
+      "company": "Engenharia Rádio - LinkedIn",
+      "location": "Remote",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-remote-data-entry-clerk-full-time-at-engenharia-r%25C3%25A1dio-4506735314&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1_ydN5MCEWCz_v8s6vnvi6",
+      "score": 0,
+      "reason": "This role is for a Data Entry Clerk and is located in the United States, which is outside the candidate's geographic eligibility and does not align with her technical skills or career aspirations as an AI + Full-Stack Software Developer.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2027-01-01",
+      "source": "Google Alert 8",
+      "summary": "The candidate is an AI + Full-Stack Software Developer seeking junior/entry-level developer roles. This position is for a Data Entry Clerk in the United States, making it a poor technical and geographic fit.",
+      "date_posted": "2026-12-31T20:07:13Z",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Geographic mismatch: Role is in the United States, candidate cannot relocate or work in the US.",
+      "geographic_scope": "US_ONLY",
+      "remote_type": "REMOTE",
+      "seniority": "ENTRY_LEVEL",
+      "min_years": null,
+      "max_years": null,
+      "education_requirement": "unspecified",
+      "gaps": [
+        "Technical skills mismatch",
+        "Geographic ineligibility"
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-remote-data-entry-clerk-full-time-at-engenharia-r%25C3%25A1dio-4506735314&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1_ydN5MCEWCz_v8s6vnvi6",
+      "is_new": true
+    },
     {
       "url": "https://www.arbeitnow.co.uk/jobs/companies/techary/graduate-developer-orpington-55847",
       "title": "Graduate Developer",
@@ -32,7 +279,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.co.uk/jobs/companies/techary/graduate-developer-orpington-55847",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/173582-demo-engineer",
@@ -68,7 +315,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/173582-demo-engineer",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://weworkremotely.com/remote-jobs/smartsheet-sr-software-engineer-ii-ai-experience-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
@@ -104,7 +351,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://weworkremotely.com/remote-jobs/smartsheet-sr-software-engineer-ii-ai-experience-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/manex-ai-gmbh/software-engineer-munich-301659",
@@ -141,7 +388,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.com/jobs/companies/manex-ai-gmbh/software-engineer-munich-301659",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.co.uk/jobs/companies/acturis/graduate-technical-business-analyst-application-development-london-426123",
@@ -174,7 +421,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.co.uk/jobs/companies/acturis/graduate-technical-business-analyst-application-development-london-426123",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.ch/jobs/companies/callista-group-ag/applikationsentwickler-zurich-151634",
@@ -207,7 +454,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.ch/jobs/companies/callista-group-ag/applikationsentwickler-zurich-151634",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/173554-site-reliability-engineer-in-hardware-infrastructure",
@@ -240,7 +487,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/173554-site-reliability-engineer-in-hardware-infrastructure",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/173774-web-integrations-support-engineer-2",
@@ -275,7 +522,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/173774-web-integrations-support-engineer-2",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.co.uk/jobs/companies/janestreet/front-end-software-engineer-london-401275",
@@ -308,7 +555,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.co.uk/jobs/companies/janestreet/front-end-software-engineer-london-401275",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.co.uk/jobs/companies/acturis/graduate-technical-business-analyst-london-2026-419884",
@@ -344,7 +591,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.co.uk/jobs/companies/acturis/graduate-technical-business-analyst-london-2026-419884",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.co.uk/jobs/companies/acturis/graduate-technical-business-analyst-insurance-products-london-2026-292661",
@@ -377,7 +624,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.co.uk/jobs/companies/acturis/graduate-technical-business-analyst-insurance-products-london-2026-292661",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/fully-remote-entry-level-data-entry-at-airliner-dispatch-aviation-career-products-4506718679&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2pD56K0lyEDzfM02z7lfrS",
@@ -413,7 +660,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/fully-remote-entry-level-data-entry-at-airliner-dispatch-aviation-career-products-4506718679&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2pD56K0lyEDzfM02z7lfrS",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.co.uk/jobs/companies/acturis/graduate-technical-business-analyst-birmingham-2026-birmingham-494893",
@@ -449,7 +696,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.co.uk/jobs/companies/acturis/graduate-technical-business-analyst-birmingham-2026-birmingham-494893",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-remote-data-entry-clerk-full-time-at-claire-murphy-consulting-limited-4507591971&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3KcKvNu1bQx9L8ytd_q9fk",
@@ -485,7 +732,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-remote-data-entry-clerk-full-time-at-claire-murphy-consulting-limited-4507591971&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3KcKvNu1bQx9L8ytd_q9fk",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-part-time-remote-at-fairsquare-4506578970&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3BOyke6DYVWgbHxmDweUOW",
@@ -521,7 +768,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-part-time-remote-at-fairsquare-4506578970&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3BOyke6DYVWgbHxmDweUOW",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/fully-remote-entry-level-data-entry-at-claire-murphy-consulting-limited-4507801574%3Fposition%3D43%26pageNum%3D0%26refId%3DfUDhLVYWtsgHdt1%252FlWTB%252Bw%253D%253D%26trackingId%3Dsf9ER8uYd%252BQCd5%252FtBXM%252BPA%253D%253D&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1C2JPPYoC2KvTdagw6SUOy",
@@ -557,7 +804,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/fully-remote-entry-level-data-entry-at-claire-murphy-consulting-limited-4507801574%3Fposition%3D43%26pageNum%3D0%26refId%3DfUDhLVYWtsgHdt1%252FlWTB%252Bw%253D%253D%26trackingId%3Dsf9ER8uYd%252BQCd5%252FtBXM%252BPA%253D%253D&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1C2JPPYoC2KvTdagw6SUOy",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-fully-remote-at-claire-murphy-consulting-limited-4507588958&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1c_3dd419cl12scnCHbNdg",
@@ -593,7 +840,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-fully-remote-at-claire-murphy-consulting-limited-4507588958&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1c_3dd419cl12scnCHbNdg",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-fully-remote-at-airliner-dispatch-aviation-career-products-4506727568&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1UKeq47mOVH_SKR50KV43t",
@@ -629,7 +876,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-fully-remote-at-airliner-dispatch-aviation-career-products-4506727568&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1UKeq47mOVH_SKR50KV43t",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/bjak/applied-ai-engineer-germany-332783",
@@ -181226,13 +181473,13 @@
       "is_new": false
     }
   ],
-  "count": 5327,
-  "keepers": 682,
-  "fresh": 4669,
-  "new_today": 18,
+  "count": 5334,
+  "keepers": 684,
+  "fresh": 4676,
+  "new_today": 7,
   "apply_now": 128,
   "apply": 118,
-  "consider": 129,
+  "consider": 131,
   "morocco": 53,
-  "eligible": 364
+  "eligible": 366
 }
