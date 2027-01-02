@@ -1,6 +1,43 @@
 {
-  "generated": "2027-01-01",
+  "generated": "2027-01-02",
   "jobs": [
+    {
+      "url": "https://www.arbeitnow.nl/jobs/companies/robin-radar/frontend-developer-the-hague-374461",
+      "title": "FrontEnd Developer",
+      "company": "Robin Radar",
+      "location": "Delft",
+      "link": "https://www.arbeitnow.nl/jobs/companies/robin-radar/frontend-developer-the-hague-374461",
+      "score": 35,
+      "reason": "The role is located in Delft, Netherlands, which is outside the candidate's acceptable geographic scope and likely requires EU work authorization. Additionally, the description mentions 'at least 5 years of', which conflicts with the candidate's early-career profile.",
+      "cover_note": "",
+      "checklist": [],
+      "status": "Not Applied",
+      "date_scored": "2027-01-02",
+      "source": "Arbeitnow",
+      "summary": "This is a Front-End Developer role at Robin Radar in Delft, Netherlands. The position focuses on building user interfaces for radar technology using React and TypeScript. It requires collaboration with backend developers and a strong understanding of user experience.",
+      "date_posted": "1798850424",
+      "days_since_posted": 0,
+      "freshness": "Fresh",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "priority": "SKIP",
+      "eligible_for_rim": "false",
+      "eligibility_reason": "Geographic mismatch: Role is in Delft, Netherlands, and likely requires EU work authorization, which the candidate does not have.",
+      "geographic_scope": "COUNTRY_SPECIFIC",
+      "remote_type": "ONSITE",
+      "seniority": "JUNIOR",
+      "min_years": null,
+      "max_years": 5,
+      "education_requirement": "required",
+      "gaps": [
+        "Geographic location",
+        "Work authorization",
+        "Experience level mismatch"
+      ],
+      "recommended_project": "",
+      "application_url": "https://www.arbeitnow.nl/jobs/companies/robin-radar/frontend-developer-the-hague-374461",
+      "is_new": true
+    },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/vansprint-gmbh/ai-automation-engineer-darmstadt-328488",
       "title": "AI Automation Engineer (m/w/d)",
@@ -34,7 +71,7 @@
       ],
       "recommended_project": "HR-Genius",
       "application_url": "https://www.arbeitnow.com/jobs/companies/vansprint-gmbh/ai-automation-engineer-darmstadt-328488",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.co.uk/jobs/companies/johner-institut-gmbh/werkstudent-oder-pflichtpraktikant-im-bereich-softwareentwicklung-home-office-30851",
@@ -70,7 +107,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.co.uk/jobs/companies/johner-institut-gmbh/werkstudent-oder-pflichtpraktikant-im-bereich-softwareentwicklung-home-office-30851",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/rockstardevelopers-gmbh/ki-entwickler-fullstack-ki-agenten-und-sprache-in-apps-typescript-oder-python-stuttgart-31040",
@@ -105,7 +142,7 @@
       ],
       "recommended_project": "Nexus AI",
       "application_url": "https://www.arbeitnow.com/jobs/companies/rockstardevelopers-gmbh/ki-entwickler-fullstack-ki-agenten-und-sprache-in-apps-typescript-oder-python-stuttgart-31040",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.fr/jobs/companies/alma/software-frontend-engineer-payment-lifecycle-paris-or-full-remote-france-116480",
@@ -140,7 +177,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.fr/jobs/companies/alma/software-frontend-engineer-payment-lifecycle-paris-or-full-remote-france-116480",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.nl/jobs/companies/the-trainee-company/remote-junior-system-engineer-apeldoorn-191996",
@@ -175,7 +212,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.nl/jobs/companies/the-trainee-company/remote-junior-system-engineer-apeldoorn-191996",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/rausgegangen-gmbh/fullstack-oder-backend-entwicklerin-koln-106263",
@@ -208,7 +245,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.com/jobs/companies/rausgegangen-gmbh/fullstack-oder-backend-entwicklerin-koln-106263",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.com/jobs/companies/netlight/software-engineering-data-and-ai-engineering-it-management-consultant-2026-27-graduate-hamburg-304537",
@@ -241,7 +278,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.com/jobs/companies/netlight/software-engineering-data-and-ai-engineering-it-management-consultant-2026-27-graduate-hamburg-304537",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.nl/jobs/companies/the-trainee-company/junior-beheerder-devops-assen-311846",
@@ -276,7 +313,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.nl/jobs/companies/the-trainee-company/junior-beheerder-devops-assen-311846",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://himalayas.app/companies/micro1/jobs/software-engineer-platform-engineering?utm_source=api",
@@ -311,7 +348,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://himalayas.app/companies/micro1/jobs/software-engineer-platform-engineering?utm_source=api",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.fr/jobs/companies/voodoo/game-developer-junior-profile-0-2-years-experience-paris-285066",
@@ -347,7 +384,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.arbeitnow.fr/jobs/companies/voodoo/game-developer-junior-profile-0-2-years-experience-paris-285066",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://himalayas.app/companies/mira-staffing/jobs/website-developer?utm_source=api",
@@ -382,7 +419,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://himalayas.app/companies/mira-staffing/jobs/website-developer?utm_source=api",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://himalayas.app/companies/decisionpoint-corporation/jobs/ai-ml-engineer?utm_source=api",
@@ -415,7 +452,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://himalayas.app/companies/decisionpoint-corporation/jobs/ai-ml-engineer?utm_source=api",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-accuracy-specialist-entry-level-at-torentify-4507877465&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0t21oakFjjyTTV01Utt0bY",
@@ -448,7 +485,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-accuracy-specialist-entry-level-at-torentify-4507877465&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw0t21oakFjjyTTV01Utt0bY",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/%25F0%259F%258C%259F-remote-intake-specialist-%25E2%2580%2593-entry-level-immediate-hiring-at-gaia-x-hub-finland-4505759078&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw34_0U6Pj44q8EVyIKWehhS",
@@ -484,7 +521,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/%25F0%259F%258C%259F-remote-intake-specialist-%25E2%2580%2593-entry-level-immediate-hiring-at-gaia-x-hub-finland-4505759078&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw34_0U6Pj44q8EVyIKWehhS",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-alcovr-4506726595&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3iDirpt2DHbhTNe8TnGbU5",
@@ -520,7 +557,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-alcovr-4506726595&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3iDirpt2DHbhTNe8TnGbU5",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://himalayas.app/companies/purdue-university/jobs/purdue-global-adjunct-faculty-graduate-addictions-remote-remote-virtual-in-u?utm_source=api",
@@ -556,7 +593,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://himalayas.app/companies/purdue-university/jobs/purdue-global-adjunct-faculty-graduate-addictions-remote-remote-virtual-in-u?utm_source=api",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-assistant-remote-at-airliner-dispatch-aviation-career-products-4506795349&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1vlXFZNfJdcrxILpFUrsNE",
@@ -592,7 +629,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-assistant-remote-at-airliner-dispatch-aviation-career-products-4506795349&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1vlXFZNfJdcrxILpFUrsNE",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/174056-customer-success-engineer-2",
@@ -628,7 +665,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/174056-customer-success-engineer-2",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-fully-remote-at-fairsquare-4506729554&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1whawlOEZwwigRp2b78qRg",
@@ -664,7 +701,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-fully-remote-at-fairsquare-4506729554&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1whawlOEZwwigRp2b78qRg",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/remote-customer-service-reservations-associate-entry-level-at-home-travels-4507867303&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1NjdiC3zv7olxrN4AeEeEc",
@@ -700,7 +737,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/remote-customer-service-reservations-associate-entry-level-at-home-travels-4507867303&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1NjdiC3zv7olxrN4AeEeEc",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-part-time-remote-at-asociatia-cred-4506731480&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1guJVmFnV1AMFg4VC0_cGe",
@@ -733,7 +770,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-data-entry-clerk-part-time-remote-at-asociatia-cred-4506731480&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1guJVmFnV1AMFg4VC0_cGe",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-remote-data-entry-clerk-full-time-at-alcovr-4506721743&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw13h5bDdOJIcn4gIAbGUz21",
@@ -769,7 +806,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-remote-data-entry-clerk-full-time-at-alcovr-4506721743&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw13h5bDdOJIcn4gIAbGUz21",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/remote-intake-specialist-entry-level-start-immediately-at-fannit-contractor-marketing-4506728648&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2KOUfC-oOzLWyGc8ekfX8D",
@@ -805,7 +842,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/remote-intake-specialist-entry-level-start-immediately-at-fannit-contractor-marketing-4506728648&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw2KOUfC-oOzLWyGc8ekfX8D",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/174264-summer-internship-marketing",
@@ -838,7 +875,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/174264-summer-internship-marketing",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://jobicy.com/jobs/174255-summer-internship-business-development",
@@ -871,7 +908,7 @@
       "gaps": [],
       "recommended_project": "",
       "application_url": "https://jobicy.com/jobs/174255-summer-internship-business-development",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-order-entry-clerk-fully-remote-at-airliner-dispatch-aviation-career-products-4506784922&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1e1iTABk34dASpD6M_wvVM",
@@ -907,7 +944,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-order-entry-clerk-fully-remote-at-airliner-dispatch-aviation-career-products-4506784922&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1e1iTABk34dASpD6M_wvVM",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-clerk-fully-remote-entry-level-at-alcovr-4507107058&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3TmmMVnPpgmwGIXD_FWpax",
@@ -943,7 +980,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/data-entry-clerk-fully-remote-entry-level-at-alcovr-4507107058&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw3TmmMVnPpgmwGIXD_FWpax",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-fairsquare-4506731482&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1qPo6wv3EDgzV2DN3rL2FU",
@@ -978,7 +1015,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-virtual-data-entry-clerk-remote-at-fairsquare-4506731482&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1qPo6wv3EDgzV2DN3rL2FU",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-remote-data-entry-clerk-full-time-at-engenharia-r%25C3%25A1dio-4506735314&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1_ydN5MCEWCz_v8s6vnvi6",
@@ -1014,7 +1051,7 @@
       ],
       "recommended_project": "",
       "application_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/jobs/view/entry-level-remote-data-entry-clerk-full-time-at-engenharia-r%25C3%25A1dio-4506735314&ct=ga&cd=CAIyHDc2Zjk3OTY0YTg5ZTRjZDk6Y29tOmZyOlVTOkw&usg=AOvVaw1_ydN5MCEWCz_v8s6vnvi6",
-      "is_new": true
+      "is_new": false
     },
     {
       "url": "https://www.arbeitnow.co.uk/jobs/companies/techary/graduate-developer-orpington-55847",
@@ -182241,10 +182278,10 @@
       "is_new": false
     }
   ],
-  "count": 5356,
+  "count": 5357,
   "keepers": 685,
-  "fresh": 4698,
-  "new_today": 29,
+  "fresh": 4699,
+  "new_today": 1,
   "apply_now": 128,
   "apply": 118,
   "consider": 132,
